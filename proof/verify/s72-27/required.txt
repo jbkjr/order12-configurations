@@ -1,0 +1,3 @@
+mask 137481169751 maps 16 outer 19694 inner 162143 original 13 required nonoriginal 7766 representatives 590
+mask 26048737627 maps 12 outer 22770 inner 345583 original 13 required nonoriginal 21270 representatives 1999
+mask 137758794071 maps 39 outer 15288 inner 309231 original 13 required nonoriginal 215449 representatives 5545

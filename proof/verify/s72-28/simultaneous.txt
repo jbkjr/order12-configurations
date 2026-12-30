@@ -1,0 +1,47 @@
+residual 17255653719 0 0
+lift 70330115359 pairs ((10, 13), (14, 30)) support 1030255275744 size 31 options [16, 16] valid 128 distinct 64
+residual 17256440151 0 2
+lift 181479170327 pairs ((0, 33), (1, 37)) support 1064061341419 size 31 options [32, 32] valid 512 distinct 128
+residual 4311756631 2 0
+residual 4311757279 2 0
+residual 343882736411 0 1
+lift 274928591127 pairs ((1, 18), (2, 16)) support 815993396974 size 30 options [16, 32] valid 256 distinct 32
+residual 137994708759 1 1
+lift 52569879 pairs ((0, 1), (4, 8)) support 1098922187227 size 30 options [16, 16] valid 128 distinct 64
+lift 59231 pairs ((4, 9),) support 1099511569072 size 30 options [32] valid 32 distinct 8
+lift 17458803035 pairs ((0, 4), (6, 34)) support 1099232694005 size 32 options [16, 32] valid 512 distinct 128
+residual 4311759263 2 0
+lift 8598333303 pairs ((1, 8),) support 1090913294730 size 30 options [32] valid 32 distinct 8
+residual 25786802455 1 0
+lift 8632148791 pairs ((0, 4), (1, 8)) support 1056519739867 size 30 options [8, 8] valid 64 distinct 64
+residual 209871159 0 0
+lift 137457968919 pairs ((0, 4), (1, 9)) support 962053657339 size 31 options [16, 16] valid 128 distinct 64
+residual 274928460055 1 1
+residual 554126303519 1 0
+residual 4347406103 1 0
+residual 274928656663 1 1
+residual 4311755583 2 0
+lift 8632148767 pairs ((8, 33), (18, 25)) support 1099503228384 size 31 options [8, 8] valid 48 distinct 48
+residual 2709664023 1 1
+residual 275020653015 1 1
+residual 43234910615 0 1
+residual 2793546007 1 1
+residual 4311755135 2 0
+residual 4311754175 2 0
+residual 283518329111 1 0
+residual 283518198047 1 0
+lift 8632148823 pairs ((1, 8), (2, 9)) support 1056519741326 size 30 options [16, 16] valid 128 distinct 64
+residual 103616111903 1 0
+residual 584400855319 0 0
+lift 52572447 pairs ((24, 25),) support 1099509386976 size 30 options [8] valid 8 distinct 8
+residual 8606773535 2 0
+residual 8598335319 2 0
+lift 292202492187 pairs ((0, 8), (1, 12)) support 807309137383 size 30 options [16, 16] valid 128 distinct 128
+lift 137482216215 pairs ((0, 13), (1, 20)) support 962030464235 size 31 options [32, 16] valid 256 distinct 128
+lift 8633197335 pairs ((0, 13), (8, 33)) support 1099468373481 size 32 options [16, 16] valid 192 distinct 96
+residual 346030219547 0 0
+lift 275431907607 pairs ((1, 18), (8, 24)) support 824095678442 size 30 options [16, 16] valid 192 distinct 24
+residual 4311754111 2 0
+residual 413282587 2 0
+lift 42991887127 pairs ((0, 4), (1, 8)) support 1056519739867 size 30 options [8, 8] valid 64 distinct 64
+Counter({'zero': 577, 'repeat': 183, 'open': 29, 'size30': 10, 'size31': 5, 'size32': 2, 'plane': 1})

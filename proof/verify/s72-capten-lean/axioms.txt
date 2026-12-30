@@ -1,0 +1,5 @@
+'CapTen.nonExceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapTen.localCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapTen.countBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapTen.globalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapTen.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+anchor [17, 25, 36] raw 5045 split 4799 disjoint names 84
+control rows 5045 nodes 7892 solution 1 148 1889 5018 3300 3835 4320 2051 4769 2980 4491
+split rows 4799 nodes 1482560 solution 0
+base 113 layer counts 6 6 6 6
+tested 216 Counter({126: 216})
+base 1352 layer counts 6 6 6 6
+tested 216 Counter({126: 216})
+base 2244 layer counts 6 6 6 3
+tested 108 Counter({127: 108})
+base 4674 layer counts 6 6 6 6
+tested 216 Counter({126: 216})
+total 756
+cases 756 initial_empty 752 resolutions 254664 maximum 63666 tests 263742 most_extra 12 open 0
+limits primary_nodes 485943 secondary_nodes 23 witnessed_stops 4987 node_stops_with_witness 0

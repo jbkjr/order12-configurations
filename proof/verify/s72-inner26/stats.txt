@@ -1,0 +1,13 @@
+34485592919 group 8 outer 19547 inner 405988 reps 50943 rule 14 selected 6012 avg_low 28605 avg_high 22338
+5414986583 group 4 outer 20379 inner 414674 reps 103711 rule 79 selected 11345 avg_low 61914 avg_high 41797
+172118532439 group 39 outer 26208 inner 1087739 reps 27935 rule -1 selected 10807 avg_low 10807 avg_high 17128
+47851287 group 1 outer 20196 inner 411809 reps 411809 rule 81 selected 22467 avg_low 243752 avg_high 168057
+34406802199 group 2 outer 22059 inner 531102 reps 265618 rule 58 selected 17006 avg_low 178169 avg_high 87449
+1120543575 group 1 outer 20451 inner 413726 reps 413726 rule 123 selected 22312 avg_low 248401 avg_high 165325
+137758794583 group 3 outer 22113 inner 541134 reps 180414 rule 50 selected 31018 avg_low 104183 avg_high 76231
+1120544087 group 8 outer 18174 inner 212348 reps 26763 rule 18 selected 4650 avg_low 9664 avg_high 17099
+1254499095 group 4 outer 19416 inner 314984 reps 79011 rule 127 selected 6103 avg_low 50186 avg_high 28825
+8884674903 group 2 outer 19440 inner 298632 reps 149594 rule 42 selected 6544 avg_low 73503 avg_high 76091
+137482218327 group 12 outer 39684 inner 471972 reps 39845 rule 71 selected 5403 avg_low 33071 avg_high 6774
+26048868699 group 16 outer 43925 inner 664150 reps 42716 rule -2 selected 5247 avg_low 37469 avg_high 5247
+8599646039 group 144 outer 28602 inner 133844 reps 1228 rule 82 selected 159 avg_low 1141 avg_high 577

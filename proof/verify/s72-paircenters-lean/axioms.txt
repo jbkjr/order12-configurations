@@ -1,0 +1,2 @@
+'PairCenters.opposite_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCenters.zero_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]

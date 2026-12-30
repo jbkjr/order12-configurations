@@ -1,0 +1,110 @@
+exact-cover and paired-root positive and negative controls passed
+id 0 partitions 15174 with singleton 10368 four-roots 27 first 35 first partitions 864 first resolutions 135006 failed@43=120330 failed@2=14226 failed@12=360 failed@19=30 failed@32=6 failed@55=36 failed@57=12 failed@56=6 EXCLUDED
+id 1 partitions 14346 with singleton 9324 four-roots 27 first 35 first partitions 720 first resolutions 20808 failed@43=19260 failed@56=1530 failed@66=18 EXCLUDED
+id 2 partitions 14094 with singleton 9288 four-roots 27 first 57 first partitions 810 first resolutions 51870 failed@64=48654 failed@74=2550 failed@88=648 failed@98=18 EXCLUDED
+id 3 partitions 13806 with singleton 8784 four-roots 27 first 35 first partitions 720 first resolutions 20808 failed@43=19260 failed@55=1533 failed@57=15 EXCLUDED
+id 4 partitions 13806 with singleton 8784 four-roots 27 first 35 first partitions 720 first resolutions 20808 failed@43=19260 failed@2=1533 failed@12=15 EXCLUDED
+id 5 partitions 14346 with singleton 9324 four-roots 27 first 35 first partitions 720 first resolutions 20808 failed@43=19260 failed@56=1530 failed@66=18 EXCLUDED
+id 6 partitions 14355 with singleton 9225 four-roots 27 first 56 first partitions 783 first resolutions 21600 failed@66=20682 failed@73=594 failed@35=324 EXCLUDED
+id 7 partitions 14355 with singleton 9225 four-roots 27 first 87 first partitions 783 first resolutions 21600 failed@100=20682 failed@110=594 failed@35=324 EXCLUDED
+id 8 partitions 13653 with singleton 8577 four-roots 27 first 86 first partitions 756 first resolutions 20475 failed@99=19581 failed@112=432 failed@56=438 failed@66=6 failed@35=15 failed@43=3 EXCLUDED
+id 9 partitions 13644 with singleton 8622 four-roots 27 first 35 first partitions 666 first resolutions 7461 failed@43=6156 failed@87=936 failed@100=99 failed@110=78 failed@86=189 failed@56=3 EXCLUDED
+id 10 partitions 13653 with singleton 8577 four-roots 27 first 55 first partitions 756 first resolutions 20475 failed@65=19581 failed@75=432 failed@87=438 failed@100=6 failed@35=15 failed@43=3 EXCLUDED
+id 11 partitions 13644 with singleton 8622 four-roots 27 first 35 first partitions 666 first resolutions 7461 failed@43=6156 failed@56=936 failed@66=99 failed@73=78 failed@55=189 failed@87=3 EXCLUDED
+id 12 partitions 14094 with singleton 9288 four-roots 27 first 2 first partitions 738 first resolutions 21894 failed@19=21153 failed@55=741 EXCLUDED
+id 13 partitions 13734 with singleton 8658 four-roots 27 first 35 first partitions 720 first resolutions 17748 failed@43=15894 failed@55=1812 failed@65=36 failed@75=6 EXCLUDED
+id 14 partitions 14094 with singleton 9288 four-roots 27 first 12 first partitions 738 first resolutions 21894 failed@32=21153 failed@86=741 EXCLUDED
+id 15 partitions 13734 with singleton 8658 four-roots 27 first 35 first partitions 720 first resolutions 17748 failed@43=15894 failed@86=1812 failed@99=36 failed@112=6 EXCLUDED
+id 16 partitions 13734 with singleton 8658 four-roots 27 first 12 first partitions 720 first resolutions 11847 failed@32=11337 failed@35=489 failed@43=9 failed@116=3 failed@57=9 EXCLUDED
+id 17 partitions 13734 with singleton 8658 four-roots 27 first 2 first partitions 720 first resolutions 11847 failed@19=11337 failed@35=489 failed@43=9 failed@79=3 failed@88=9 EXCLUDED
+id 18 partitions 13815 with singleton 8685 four-roots 27 first 2 first partitions 738 first resolutions 21894 failed@19=21153 failed@79=387 failed@35=315 failed@43=33 failed@56=6 EXCLUDED
+id 19 partitions 13734 with singleton 8604 four-roots 27 first 35 first partitions 702 first resolutions 11223 failed@43=8964 failed@56=2139 failed@66=57 failed@73=18 failed@87=12 failed@100=9 failed@110=6 failed@12=18 EXCLUDED
+id 20 partitions 13653 with singleton 8577 four-roots 27 first 86 first partitions 720 first resolutions 11847 failed@99=11337 failed@112=234 failed@12=276 EXCLUDED
+id 21 partitions 13815 with singleton 8685 four-roots 27 first 86 first partitions 738 first resolutions 21894 failed@99=21153 failed@112=387 failed@35=315 failed@43=33 failed@87=6 EXCLUDED
+id 22 partitions 13410 with singleton 8388 four-roots 27 first 35 first partitions 702 first resolutions 11223 failed@43=8964 failed@12=2211 failed@32=48 EXCLUDED
+id 23 partitions 13653 with singleton 8577 four-roots 27 first 2 first partitions 720 first resolutions 11847 failed@19=11337 failed@79=234 failed@55=276 EXCLUDED
+id 24 partitions 13815 with singleton 8685 four-roots 27 first 55 first partitions 738 first resolutions 21894 failed@65=21153 failed@75=387 failed@35=315 failed@43=33 failed@56=6 EXCLUDED
+id 25 partitions 13653 with singleton 8577 four-roots 27 first 55 first partitions 720 first resolutions 11847 failed@65=11337 failed@75=234 failed@2=276 EXCLUDED
+id 26 partitions 13653 with singleton 8577 four-roots 27 first 12 first partitions 720 first resolutions 11847 failed@32=11337 failed@116=234 failed@86=276 EXCLUDED
+id 27 partitions 13410 with singleton 8388 four-roots 27 first 35 first partitions 702 first resolutions 11223 failed@43=8964 failed@2=2211 failed@19=48 EXCLUDED
+id 28 partitions 13815 with singleton 8685 four-roots 27 first 12 first partitions 738 first resolutions 21894 failed@32=21153 failed@116=387 failed@35=315 failed@43=33 failed@87=6 EXCLUDED
+id 29 partitions 13734 with singleton 8604 four-roots 27 first 35 first partitions 702 first resolutions 11223 failed@43=8964 failed@56=2139 failed@66=57 failed@73=18 failed@87=12 failed@100=9 failed@110=6 failed@2=18 EXCLUDED
+id 30 partitions 14355 with singleton 9225 four-roots 27 first 56 first partitions 783 first resolutions 21600 failed@66=20682 failed@73=594 failed@35=324 EXCLUDED
+id 31 partitions 13644 with singleton 8622 four-roots 27 first 35 first partitions 666 first resolutions 7461 failed@43=6156 failed@56=936 failed@66=99 failed@73=78 failed@2=189 failed@87=3 EXCLUDED
+id 32 partitions 13653 with singleton 8577 four-roots 27 first 12 first partitions 756 first resolutions 20475 failed@32=19581 failed@116=432 failed@56=438 failed@66=6 failed@35=15 failed@43=3 EXCLUDED
+id 33 partitions 13653 with singleton 8577 four-roots 27 first 2 first partitions 756 first resolutions 20475 failed@19=19581 failed@79=432 failed@87=438 failed@100=6 failed@35=15 failed@43=3 EXCLUDED
+id 34 partitions 13644 with singleton 8622 four-roots 27 first 35 first partitions 666 first resolutions 7461 failed@43=6156 failed@87=936 failed@100=99 failed@110=78 failed@12=189 failed@56=3 EXCLUDED
+id 35 partitions 14355 with singleton 9225 four-roots 27 first 87 first partitions 783 first resolutions 21600 failed@100=20682 failed@110=594 failed@35=324 EXCLUDED
+id 36 partitions 14346 with singleton 9324 four-roots 27 first 56 first partitions 720 first resolutions 20808 failed@110=19260 failed@35=1530 failed@43=18 EXCLUDED
+id 37 partitions 15174 with singleton 10368 four-roots 27 first 56 first partitions 864 first resolutions 135006 failed@110=120330 failed@4=14226 failed@9=360 failed@27=30 failed@29=6 failed@36=36 failed@41=12 failed@35=6 EXCLUDED
+id 38 partitions 13806 with singleton 8784 four-roots 27 first 56 first partitions 720 first resolutions 20808 failed@110=19260 failed@4=1533 failed@9=15 EXCLUDED
+id 39 partitions 14346 with singleton 9324 four-roots 27 first 56 first partitions 720 first resolutions 20808 failed@110=19260 failed@35=1530 failed@43=18 EXCLUDED
+id 40 partitions 14094 with singleton 9288 four-roots 27 first 36 first partitions 810 first resolutions 51870 failed@47=48306 failed@68=3186 failed@78=372 failed@81=6 EXCLUDED
+id 41 partitions 13806 with singleton 8784 four-roots 27 first 56 first partitions 720 first resolutions 20808 failed@110=19260 failed@36=1521 failed@41=27 EXCLUDED
+id 42 partitions 14355 with singleton 9225 four-roots 27 first 35 first partitions 783 first resolutions 21600 failed@73=20682 failed@100=594 failed@56=324 EXCLUDED
+id 43 partitions 14355 with singleton 9225 four-roots 27 first 43 first partitions 783 first resolutions 21600 failed@66=20682 failed@87=594 failed@56=324 EXCLUDED
+id 44 partitions 13653 with singleton 8577 four-roots 27 first 49 first partitions 756 first resolutions 20475 failed@62=19581 failed@85=432 failed@35=438 failed@73=6 failed@56=15 failed@110=3 EXCLUDED
+id 45 partitions 13644 with singleton 8622 four-roots 27 first 56 first partitions 666 first resolutions 7461 failed@110=6156 failed@43=936 failed@66=99 failed@87=78 failed@49=189 failed@35=3 EXCLUDED
+id 46 partitions 13653 with singleton 8577 four-roots 27 first 41 first partitions 756 first resolutions 20475 failed@72=19581 failed@95=432 failed@43=438 failed@66=6 failed@56=15 failed@110=3 EXCLUDED
+id 47 partitions 13644 with singleton 8622 four-roots 27 first 56 first partitions 666 first resolutions 7461 failed@110=6156 failed@35=936 failed@73=99 failed@100=78 failed@41=189 failed@43=3 EXCLUDED
+id 48 partitions 13644 with singleton 8622 four-roots 27 first 56 first partitions 666 first resolutions 7461 failed@110=6156 failed@43=936 failed@66=99 failed@87=78 failed@9=189 failed@35=3 EXCLUDED
+id 49 partitions 14355 with singleton 9225 four-roots 27 first 43 first partitions 783 first resolutions 21600 failed@66=20682 failed@87=594 failed@56=324 EXCLUDED
+id 50 partitions 13644 with singleton 8622 four-roots 27 first 56 first partitions 666 first resolutions 7461 failed@110=6156 failed@35=936 failed@73=99 failed@100=78 failed@4=189 failed@43=3 EXCLUDED
+id 51 partitions 14355 with singleton 9225 four-roots 27 first 35 first partitions 783 first resolutions 21600 failed@73=20682 failed@100=594 failed@56=324 EXCLUDED
+id 52 partitions 13653 with singleton 8577 four-roots 27 first 4 first partitions 756 first resolutions 20475 failed@29=19581 failed@103=432 failed@43=438 failed@66=6 failed@56=15 failed@110=3 EXCLUDED
+id 53 partitions 13653 with singleton 8577 four-roots 27 first 9 first partitions 756 first resolutions 20475 failed@27=19581 failed@90=432 failed@35=438 failed@73=6 failed@56=15 failed@110=3 EXCLUDED
+id 54 partitions 13653 with singleton 8577 four-roots 27 first 49 first partitions 720 first resolutions 11847 failed@62=11337 failed@85=234 failed@9=276 EXCLUDED
+id 55 partitions 13815 with singleton 8685 four-roots 27 first 49 first partitions 738 first resolutions 21894 failed@62=21153 failed@85=387 failed@56=315 failed@110=33 failed@43=6 EXCLUDED
+id 56 partitions 13815 with singleton 8685 four-roots 27 first 4 first partitions 738 first resolutions 21894 failed@29=21153 failed@103=387 failed@56=315 failed@110=33 failed@35=6 EXCLUDED
+id 57 partitions 13734 with singleton 8604 four-roots 27 first 56 first partitions 702 first resolutions 11223 failed@110=8964 failed@35=2139 failed@43=60 failed@66=21 failed@73=9 failed@87=6 failed@100=6 failed@9=18 EXCLUDED
+id 58 partitions 13653 with singleton 8577 four-roots 27 first 4 first partitions 720 first resolutions 11847 failed@29=11337 failed@103=234 failed@41=276 EXCLUDED
+id 59 partitions 13410 with singleton 8388 four-roots 27 first 56 first partitions 702 first resolutions 11223 failed@110=8964 failed@9=2211 failed@27=48 EXCLUDED
+id 60 partitions 13734 with singleton 8604 four-roots 27 first 56 first partitions 702 first resolutions 11223 failed@110=8964 failed@35=2139 failed@43=60 failed@66=21 failed@73=9 failed@87=6 failed@100=6 failed@4=18 EXCLUDED
+id 61 partitions 13815 with singleton 8685 four-roots 27 first 9 first partitions 738 first resolutions 21894 failed@27=21153 failed@90=387 failed@56=315 failed@110=33 failed@43=6 EXCLUDED
+id 62 partitions 13410 with singleton 8388 four-roots 27 first 56 first partitions 702 first resolutions 11223 failed@110=8964 failed@4=2211 failed@29=48 EXCLUDED
+id 63 partitions 13653 with singleton 8577 four-roots 27 first 9 first partitions 720 first resolutions 11847 failed@27=11337 failed@90=234 failed@49=276 EXCLUDED
+id 64 partitions 13653 with singleton 8577 four-roots 27 first 41 first partitions 720 first resolutions 11847 failed@72=11337 failed@95=234 failed@4=276 EXCLUDED
+id 65 partitions 13815 with singleton 8685 four-roots 27 first 41 first partitions 738 first resolutions 21894 failed@72=21153 failed@95=387 failed@56=315 failed@110=33 failed@35=6 EXCLUDED
+id 66 partitions 13734 with singleton 8658 four-roots 27 first 49 first partitions 720 first resolutions 11847 failed@56=11700 failed@62=135 failed@85=3 failed@36=9 EXCLUDED
+id 67 partitions 14094 with singleton 9288 four-roots 27 first 9 first partitions 738 first resolutions 21894 failed@27=21153 failed@49=741 EXCLUDED
+id 68 partitions 13734 with singleton 8658 four-roots 27 first 4 first partitions 720 first resolutions 11847 failed@29=11337 failed@56=498 failed@103=3 failed@47=9 EXCLUDED
+id 69 partitions 13734 with singleton 8658 four-roots 27 first 9 first partitions 720 first resolutions 11847 failed@27=11337 failed@56=498 failed@90=3 failed@36=9 EXCLUDED
+id 70 partitions 14094 with singleton 9288 four-roots 27 first 4 first partitions 738 first resolutions 21894 failed@29=21153 failed@41=741 EXCLUDED
+id 71 partitions 13734 with singleton 8658 four-roots 27 first 41 first partitions 720 first resolutions 11847 failed@56=11700 failed@72=135 failed@95=3 failed@47=9 EXCLUDED
+id 72 partitions 14346 with singleton 9324 four-roots 27 first 66 first partitions 720 first resolutions 20808 failed@100=19260 failed@35=1530 failed@43=18 EXCLUDED
+id 73 partitions 15174 with singleton 10368 four-roots 27 first 66 first partitions 864 first resolutions 135006 failed@100=120330 failed@7=14226 failed@11=360 failed@21=30 failed@26=6 failed@37=36 failed@40=12 failed@35=6 EXCLUDED
+id 74 partitions 13806 with singleton 8784 four-roots 27 first 66 first partitions 720 first resolutions 20808 failed@100=19260 failed@7=1533 failed@11=15 EXCLUDED
+id 75 partitions 14346 with singleton 9324 four-roots 27 first 66 first partitions 720 first resolutions 20808 failed@100=19260 failed@35=1530 failed@43=18 EXCLUDED
+id 76 partitions 14094 with singleton 9288 four-roots 27 first 40 first partitions 810 first resolutions 51870 failed@48=48306 failed@54=3396 failed@71=162 failed@84=6 EXCLUDED
+id 77 partitions 13806 with singleton 8784 four-roots 27 first 66 first partitions 720 first resolutions 20808 failed@100=19260 failed@37=1533 failed@40=15 EXCLUDED
+id 78 partitions 14355 with singleton 9225 four-roots 27 first 35 first partitions 783 first resolutions 21600 failed@56=20682 failed@87=594 failed@66=324 EXCLUDED
+id 79 partitions 14355 with singleton 9225 four-roots 27 first 43 first partitions 783 first resolutions 21600 failed@73=20682 failed@110=594 failed@66=324 EXCLUDED
+id 80 partitions 13653 with singleton 8577 four-roots 27 first 45 first partitions 756 first resolutions 20475 failed@76=19581 failed@105=432 failed@35=438 failed@56=6 failed@66=15 failed@100=3 EXCLUDED
+id 81 partitions 13644 with singleton 8622 four-roots 27 first 66 first partitions 666 first resolutions 7461 failed@100=6156 failed@43=936 failed@73=99 failed@110=78 failed@45=189 failed@35=3 EXCLUDED
+id 82 partitions 13653 with singleton 8577 four-roots 27 first 37 first partitions 756 first resolutions 20475 failed@59=19581 failed@82=432 failed@43=438 failed@73=6 failed@66=15 failed@100=3 EXCLUDED
+id 83 partitions 13644 with singleton 8622 four-roots 27 first 66 first partitions 666 first resolutions 7461 failed@100=6156 failed@35=936 failed@56=99 failed@87=78 failed@37=189 failed@43=3 EXCLUDED
+id 84 partitions 13644 with singleton 8622 four-roots 27 first 66 first partitions 666 first resolutions 7461 failed@100=6156 failed@43=936 failed@73=99 failed@110=78 failed@7=189 failed@35=3 EXCLUDED
+id 85 partitions 14355 with singleton 9225 four-roots 27 first 43 first partitions 783 first resolutions 21600 failed@73=20682 failed@110=594 failed@66=324 EXCLUDED
+id 86 partitions 13644 with singleton 8622 four-roots 27 first 66 first partitions 666 first resolutions 7461 failed@100=6156 failed@35=936 failed@56=99 failed@87=78 failed@11=189 failed@43=3 EXCLUDED
+id 87 partitions 14355 with singleton 9225 four-roots 27 first 35 first partitions 783 first resolutions 21600 failed@56=20682 failed@87=594 failed@66=324 EXCLUDED
+id 88 partitions 13653 with singleton 8577 four-roots 27 first 11 first partitions 756 first resolutions 20475 failed@26=19581 failed@89=432 failed@43=438 failed@73=6 failed@66=15 failed@100=3 EXCLUDED
+id 89 partitions 13653 with singleton 8577 four-roots 27 first 7 first partitions 756 first resolutions 20475 failed@21=19581 failed@115=432 failed@35=438 failed@56=6 failed@66=15 failed@100=3 EXCLUDED
+id 90 partitions 13653 with singleton 8577 four-roots 27 first 45 first partitions 720 first resolutions 11847 failed@76=11337 failed@105=234 failed@7=276 EXCLUDED
+id 91 partitions 13815 with singleton 8685 four-roots 27 first 45 first partitions 738 first resolutions 21894 failed@76=21153 failed@105=387 failed@66=315 failed@100=33 failed@43=6 EXCLUDED
+id 92 partitions 13815 with singleton 8685 four-roots 27 first 11 first partitions 738 first resolutions 21894 failed@26=21153 failed@89=387 failed@66=315 failed@100=33 failed@35=6 EXCLUDED
+id 93 partitions 13734 with singleton 8604 four-roots 27 first 66 first partitions 702 first resolutions 11223 failed@100=8964 failed@35=2139 failed@43=60 failed@56=21 failed@73=9 failed@87=6 failed@110=6 failed@7=18 EXCLUDED
+id 94 partitions 13653 with singleton 8577 four-roots 27 first 11 first partitions 720 first resolutions 11847 failed@26=11337 failed@89=234 failed@37=276 EXCLUDED
+id 95 partitions 13410 with singleton 8388 four-roots 27 first 66 first partitions 702 first resolutions 11223 failed@100=8964 failed@7=2211 failed@21=48 EXCLUDED
+id 96 partitions 13734 with singleton 8604 four-roots 27 first 66 first partitions 702 first resolutions 11223 failed@100=8964 failed@35=2139 failed@43=60 failed@56=21 failed@73=9 failed@87=6 failed@110=6 failed@11=18 EXCLUDED
+id 97 partitions 13815 with singleton 8685 four-roots 27 first 7 first partitions 738 first resolutions 21894 failed@21=21153 failed@115=387 failed@66=315 failed@100=33 failed@43=6 EXCLUDED
+id 98 partitions 13410 with singleton 8388 four-roots 27 first 66 first partitions 702 first resolutions 11223 failed@100=8964 failed@11=2211 failed@26=48 EXCLUDED
+id 99 partitions 13653 with singleton 8577 four-roots 27 first 7 first partitions 720 first resolutions 11847 failed@21=11337 failed@115=234 failed@45=276 EXCLUDED
+id 100 partitions 13653 with singleton 8577 four-roots 27 first 37 first partitions 720 first resolutions 11847 failed@59=11337 failed@82=234 failed@11=276 EXCLUDED
+id 101 partitions 13815 with singleton 8685 four-roots 27 first 37 first partitions 738 first resolutions 21894 failed@59=21153 failed@82=387 failed@66=315 failed@100=33 failed@35=6 EXCLUDED
+id 102 partitions 13734 with singleton 8658 four-roots 27 first 45 first partitions 720 first resolutions 11847 failed@66=11700 failed@76=135 failed@105=3 failed@40=9 EXCLUDED
+id 103 partitions 14094 with singleton 9288 four-roots 27 first 7 first partitions 738 first resolutions 21894 failed@21=21153 failed@45=741 EXCLUDED
+id 104 partitions 13734 with singleton 8658 four-roots 27 first 11 first partitions 720 first resolutions 11847 failed@26=11337 failed@66=489 failed@89=12 failed@48=9 EXCLUDED
+id 105 partitions 13734 with singleton 8658 four-roots 27 first 7 first partitions 720 first resolutions 11847 failed@21=11337 failed@66=489 failed@100=9 failed@115=3 failed@40=9 EXCLUDED
+id 106 partitions 14094 with singleton 9288 four-roots 27 first 11 first partitions 738 first resolutions 21894 failed@26=21153 failed@37=741 EXCLUDED
+id 107 partitions 13734 with singleton 8658 four-roots 27 first 37 first partitions 720 first resolutions 11847 failed@59=11337 failed@66=498 failed@82=3 failed@48=9 EXCLUDED
+excluded 108

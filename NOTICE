@@ -1,0 +1,6 @@
+Induced configurations of PG(3,3) in a projective plane of order twelve
+Jack Koch, 2026. AI-assisted verification software and original computational records.
+
+External dependencies include nauty by Brendan McKay and Adolfo Piperno,
+Lean and Mathlib. Their sources are not distributed in this release.
+The affine obstruction cited in the paper is due to Tejasvi Singh Tomar.

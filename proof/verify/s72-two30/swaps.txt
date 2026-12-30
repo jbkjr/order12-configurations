@@ -1,0 +1,76 @@
+swap mask 0
+roots 12 14 19
+root 12 trace 458753 partitions 1171 resolutions 199297 nodes 1352208
+root 14 trace 688136 partitions 1171 resolutions 199297 nodes 1354540
+root 19 trace 2179080 partitions 1171 resolutions 199297 nodes 1352716
+edges 2344
+edges 2338
+edges 2338
+triangles 0
+excluded
+swap mask 1
+roots 12 14 19
+root 12 trace 458753 partitions 1024 resolutions 1210 nodes 12904
+root 14 trace 688136 partitions 1022 resolutions 1739 nodes 17288
+root 19 trace 2179080 partitions 1022 resolutions 1739 nodes 17334
+edges 0
+edges 0
+edges 0
+excluded by empty pair relation
+excluded
+swap mask 2
+roots 12 14 19
+root 12 trace 458753 partitions 1019 resolutions 1130 nodes 11870
+root 14 trace 688136 partitions 1013 resolutions 1124 nodes 26246
+root 19 trace 2179080 partitions 1014 resolutions 1310 nodes 18067
+edges 0
+edges 0
+edges 0
+excluded by empty pair relation
+excluded
+swap mask 3
+roots 12 14 19
+root 12 trace 458753 partitions 872 resolutions 0 nodes 288
+root 14 trace 688136 partitions 1014 resolutions 1310 nodes 18217
+root 19 trace 2179080 partitions 1013 resolutions 1124 nodes 26416
+excluded by empty resolution domain
+excluded
+swap mask 4
+roots 12 14 19
+root 12 trace 459776 partitions 872 resolutions 0 nodes 288
+root 14 trace 688136 partitions 1014 resolutions 1310 nodes 18215
+root 19 trace 2179080 partitions 1013 resolutions 1124 nodes 26419
+excluded by empty resolution domain
+excluded
+swap mask 5
+roots 12 14 19
+root 12 trace 459776 partitions 1019 resolutions 1130 nodes 11871
+root 14 trace 688136 partitions 1013 resolutions 1124 nodes 26244
+root 19 trace 2179080 partitions 1014 resolutions 1310 nodes 18068
+edges 0
+edges 0
+edges 0
+excluded by empty pair relation
+excluded
+swap mask 6
+roots 12 14 19
+root 12 trace 459776 partitions 1024 resolutions 1210 nodes 12902
+root 14 trace 688136 partitions 1022 resolutions 1739 nodes 17292
+root 19 trace 2179080 partitions 1022 resolutions 1739 nodes 17335
+edges 0
+edges 0
+edges 0
+excluded by empty pair relation
+excluded
+swap mask 7
+roots 12 14 19
+root 12 trace 459776 partitions 1171 resolutions 199297 nodes 1352223
+root 14 trace 688136 partitions 1171 resolutions 199297 nodes 1354519
+root 19 trace 2179080 partitions 1171 resolutions 199297 nodes 1352674
+edges 2344
+edges 2338
+edges 2338
+triangles 0
+excluded
+excluded 8 of 8
+Elapsed 30.56 s, peak child RSS 165412864 bytes

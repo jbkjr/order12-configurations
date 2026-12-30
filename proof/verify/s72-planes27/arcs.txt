@@ -1,0 +1,27 @@
+159605143 names 128 total 130 rows 10324 root 102 size 648 nodes 571603 covers 63666 29:2070 32:186 73:30 78:22 94:18 99:18 30:18 97:18 89:18 112:18 37:0 tests 335302 result excluded
+209871287 names 128 total 130 rows 10806 root 30 size 670 nodes 577741 covers 63834 32:2070 41:12 62:6 70:6 75:0 tests 296331 result excluded
+310438175 names 128 total 128 rows 10456 root 42 size 742 nodes 638614 covers 72214 44:2070 34:282 36:0 tests 409250 result excluded
+327311671 names 128 total 130 rows 9880 root 102 size 702 nodes 623175 covers 71970 30:2070 77:282 99:48 58:0 tests 344855 result excluded
+2764185887 names 125 total 127 rows 12302 root 42 size 842 nodes 949347 covers 88694 51:2099 69:186 71:30 80:0 tests 1676147 result excluded
+3032621335 names 125 total 128 rows 12196 root 62 size 848 nodes 711050 covers 70688 67:195 68:12 79:0 tests 743515 result excluded
+3267502367 names 126 total 126 rows 12302 root 42 size 808 nodes 906781 covers 99642 51:2076 61:186 89:18 43:18 52:18 64:1 69:0 tests 1252856 result excluded
+4311757311 names 119 total 125 rows 16830 root 38 size 1007 nodes 2825338 covers 251708 40:4987 42:308 48:108 49:25 50:2 56:0 tests 22355308 result excluded
+4311759327 names 117 total 126 rows 14023 root 36 size 840 nodes 1580016 covers 152590 40:2908 47:597 48:25 54:1 57:0 tests 8991339 result excluded
+9806438807 names 128 total 130 rows 9936 root 39 size 740 nodes 669692 covers 80828 47:2100 65:282 68:0 tests 360281 result excluded
+17255653727 names 128 total 128 rows 9970 root 49 size 724 nodes 609810 covers 65126 53:2070 70:282 98:3 52:2 67:0 tests 385294 result excluded
+17255653847 names 128 total 129 rows 10261 root 99 size 688 nodes 579907 covers 63666 48:2070 69:186 90:48 58:22 59:18 52:0 tests 353461 result excluded
+17792524631 names 128 total 128 rows 9797 root 61 size 720 nodes 645556 covers 71970 73:64 83:12 101:0 tests 502321 result excluded
+25786835223 names 125 total 128 rows 12448 root 56 size 802 nodes 673109 covers 74682 64:2072 72:186 110:18 36:0 tests 467889 result excluded
+34670272823 names 128 total 130 rows 9790 root 96 size 648 nodes 571039 covers 63666 100:2070 103:186 68:48 78:0 tests 271637 result excluded
+34670666039 names 128 total 130 rows 9634 root 52 size 696 nodes 609464 covers 71970 69:160 78:12 95:0 tests 430107 result excluded
+51590096151 names 126 total 130 rows 9312 root 36 size 684 nodes 622302 covers 74074 73:2070 87:282 110:0 tests 247160 result excluded
+51850010935 names 128 total 130 rows 10342 root 100 size 648 nodes 567679 covers 63666 12:2070 61:282 66:48 69:18 96:18 103:18 59:18 79:18 95:18 87:18 50:0 tests 350054 result excluded
+58032414999 names 128 total 130 rows 10172 root 67 size 672 nodes 569641 covers 63666 68:2070 69:186 71:18 16:18 80:0 tests 298738 result excluded
+68761969015 names 128 total 128 rows 9914 root 41 size 719 nodes 602936 covers 65050 42:2070 49:186 58:18 53:0 tests 361754 result excluded
+68765754167 names 128 total 130 rows 9396 root 38 size 692 nodes 620148 covers 75872 90:172 94:24 58:0 tests 437382 result excluded
+155231330591 names 128 total 128 rows 9878 root 63 size 732 nodes 634817 covers 71970 68:2070 72:282 77:0 tests 436150 result excluded
+275062743351 names 128 total 130 rows 10152 root 40 size 716 nodes 674732 covers 82718 48:89 50:14 65:1 75:0 tests 525188 result excluded
+554126307615 names 126 total 126 rows 12618 root 56 size 822 nodes 916590 covers 96528 70:288 73:18 83:0 tests 1197714 result excluded
+584425955639 names 128 total 130 rows 9676 root 108 size 662 nodes 573915 covers 63666 115:2070 78:282 89:1 85:0 tests 283141 result excluded
+721571833111 names 128 total 130 rows 9880 root 79 size 688 nodes 550468 covers 63666 48:2070 74:186 7:18 44:0 tests 215346 result excluded
+910583423255 names 126 total 130 rows 9128 root 68 size 680 nodes 613679 covers 71970 77:2070 89:0 tests 334236 result excluded

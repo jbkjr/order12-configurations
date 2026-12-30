@@ -1,0 +1,5 @@
+base 113 layer options 6 6 6 6 accepted 216 distinct 216 degree failures 0
+base 1352 layer options 6 6 6 6 accepted 216 distinct 216 degree failures 0
+base 2244 layer options 6 6 6 3 accepted 108 distinct 108 degree failures 0
+base 4674 layer options 6 6 6 6 accepted 216 distinct 216 degree failures 0
+PASS 756 tables 756 distinct within base-line cases

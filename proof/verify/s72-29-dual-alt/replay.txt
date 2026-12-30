@@ -1,0 +1,121 @@
+d0-base.json 9bde8dc48f4b2961491d23df1be10c860bfd1e29de098d2da9b81c9c7d0cbdf7
+d1-base.json 2a59e785d59f4a344edc7053247fa65cf3e92f5dc362367748731b0cc5f1975f
+price2.json 3868eda51ee8622842bfad31875885b0473c070565438516067633594dc466e7
+price3.json f75a45ea9db1fbc5b59555ba83a0a85ea876956e2123e0f5a60d3c92ec7b0a30
+deleted mask 4311756567
+trace sizes 0..4 0 9 28 60 33
+restoration maximum: partitions / with singleton
+1: 3240 / 72
+2: 12480 / 8736
+3: 5472 / 4608
+4: 17352 / 17160
+5: 14472 / 14376
+6: 7488 / 7008
+7: 2994 / 2850
+8: 648 / 648
+9: 152 / 80
+10: 384 / 360
+11: 24 / 24
+13: 11 / 11
+limit 11, partitions 64706, with singleton 55922, nodes 1381713
+step 1, tested 64706, removed 64706, equal 0, minimum 0, target -999124
+restoration control, min charge over restorable pencils -57718188
+deleted mask 4311754047
+trace sizes 0..4 1 7 28 62 32
+restoration maximum: partitions / with singleton
+1: 576 / 0
+2: 6240 / 2376
+3: 8916 / 7332
+4: 24246 / 22512
+5: 18750 / 18228
+6: 3000 / 2676
+7: 4494 / 4392
+8: 1230 / 1188
+9: 81 / 81
+10: 386 / 380
+11: 54 / 54
+13: 11 / 11
+limit 11, partitions 67973, with singleton 59219, nodes 1150400
+step 1, tested 67973, removed 67973, equal 0, minimum 0, target -998768
+restoration control, min charge over restorable pencils -499988
+deleted mask 2238839
+trace sizes 0..4 3 3 28 66 30
+restoration maximum: partitions / with singleton
+2: 1296 / 0
+3: 10058 / 3996
+4: 12420 / 9258
+5: 18072 / 12606
+6: 2154 / 1626
+7: 3565 / 2294
+8: 797 / 652
+10: 422 / 271
+11: 18 / 18
+13: 11 / 7
+limit 11, partitions 48802, with singleton 30721, nodes 890961
+step 1, tested 48802, removed 7, equal 0, minimum 0, target 770000204
+step 2, tested 48795, removed 75, equal 0, minimum 0, target 767364134
+step 3, tested 48720, removed 455, equal 0, minimum 0, target 793229504
+step 4, tested 48265, removed 629, equal 0, minimum 0, target 841070841
+step 5, tested 47636, removed 47, equal 0, minimum 0, target 609764774
+step 6, tested 47589, removed 3, equal 0, minimum 0, target 999801560
+step 7, tested 47586, removed 10, equal 0, minimum 0, target 458152506
+step 8, tested 47576, removed 3, equal 0, minimum 0, target 644674749
+step 9, tested 47573, removed 1314, equal 0, minimum 0, target 679291790
+step 10, tested 46259, removed 3747, equal 0, minimum 0, target 976817671
+step 11, tested 42512, removed 15, equal 0, minimum 0, target 793621683
+step 12, tested 42497, removed 1044, equal 0, minimum 0, target 397761427
+step 13, tested 41453, removed 1062, equal 0, minimum 0, target 262066765
+step 14, tested 40391, removed 228, equal 0, minimum 0, target 504088497
+step 15, tested 40163, removed 2769, equal 0, minimum 0, target 954239305
+step 16, tested 37394, removed 222, equal 0, minimum 0, target 945544665
+step 17, tested 37172, removed 36, equal 0, minimum 0, target 982172399
+step 18, tested 37136, removed 54, equal 0, minimum 0, target 939741433
+step 19, tested 37082, removed 2124, equal 0, minimum 0, target 946929070
+step 20, tested 34958, removed 528, equal 0, minimum 0, target 888797106
+step 21, tested 34430, removed 1284, equal 0, minimum 0, target 907492006
+step 22, tested 33146, removed 144, equal 0, minimum 0, target 921309055
+step 23, tested 33002, removed 90, equal 0, minimum 0, target 895336335
+step 24, tested 32912, removed 282, equal 0, minimum 0, target 930590144
+step 25, tested 32630, removed 24, equal 0, minimum 0, target 918689596
+step 26, tested 32606, removed 12, equal 0, minimum 0, target 846890591
+step 27, tested 32594, removed 2097, equal 0, minimum 0, target 852432166
+step 28, tested 30497, removed 144, equal 0, minimum 0, target 889732831
+step 29, tested 30353, removed 18, equal 0, minimum 0, target 874844063
+step 30, tested 30335, removed 3, equal 0, minimum 0, target 500000002
+step 31, tested 30332, removed 4566, equal 0, minimum 0, target 694688174
+step 32, tested 25766, removed 2280, equal 0, minimum 0, target 712859537
+step 33, tested 23486, removed 234, equal 0, minimum 0, target 638488388
+step 34, tested 23252, removed 2052, equal 0, minimum 0, target 825171450
+step 35, tested 21200, removed 72, equal 0, minimum 0, target 509721142
+step 36, tested 21128, removed 108, equal 0, minimum 0, target 690284747
+step 37, tested 21020, removed 18, equal 0, minimum 0, target 995629677
+step 38, tested 21002, removed 6, equal 0, minimum 0, target 975001541
+step 39, tested 20996, removed 21, equal 0, minimum 0, target 981625900
+step 40, tested 20975, removed 102, equal 0, minimum 0, target 871984899
+step 41, tested 20873, removed 2, equal 0, minimum 0, target 564393933
+step 42, tested 20871, removed 20871, equal 0, minimum 0, target -999235
+final-vector control, minimum without earlier restrictions -6999993
+deleted mask 4311757215
+trace sizes 0..4 2 4 31 61 32
+restoration maximum: partitions / with singleton
+2: 1296 / 144
+3: 14220 / 7482
+4: 30888 / 24378
+5: 22383 / 17604
+6: 6435 / 4500
+7: 4002 / 2994
+8: 1008 / 954
+9: 99 / 54
+10: 428 / 349
+11: 27 / 27
+13: 11 / 10
+limit 11, partitions 80786, with singleton 58486, nodes 1152363
+step 1, tested 80786, removed 53863, equal 0, minimum 0, target 175346661
+step 2, tested 26923, removed 4329, equal 0, minimum 0, target 617264632
+step 3, tested 22594, removed 72, equal 0, minimum 0, target 900218960
+step 4, tested 22522, removed 366, equal 0, minimum 0, target 602532046
+step 5, tested 22156, removed 3, equal 0, minimum 0, target 660812492
+step 6, tested 22153, removed 3666, equal 0, minimum 0, target 503213169
+step 7, tested 18487, removed 4, equal 0, minimum 0, target 511997785
+step 8, tested 18483, removed 18483, equal 0, minimum 0, target -999192
+final-vector control, minimum without earlier restrictions -300613614

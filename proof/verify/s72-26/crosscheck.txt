@@ -1,0 +1,11 @@
+for26.in matches for26.in byte-for-byte, SHA-256 bc6a50e828261eb39d723d2e27b5f952281234704335eeba10fe500971a7198f
+ordered.in matches for26ord.in byte-for-byte, SHA-256 1bf88191f8899a0056123dc3c65a3aa7350a92be8062e20d323ddb947d207081
+maps.txt matches map26 byte-for-byte, SHA-256 3008155013bd868ea664b5b09ddf14091d55a8b4748656fd35ee2f1927cfd3bc
+reps.in matches r26.in byte-for-byte, SHA-256 8b2e78f54e354641a27006af7d4cf9e00bd793c3eccec3b8d00ed4ac64b7de85
+all 553 raw IDs and 366 representative IDs checked
+p26-pilot.log compared by ID, inputs 366, closed 348, earlier limits {'nodes': 12, 'solutions': 6}
+big26.log compared by ID, inputs 18, closed 15, earlier limits {'nodes': 3}
+hard26.log compared by ID, inputs 3, closed 3, earlier limits {}
+representative 65 complete with 1,181,316 first covers
+final summary {'cases': 366, 'initial_empty': 9, 'resolutions': 4134441, 'maximum': 1181316, 'tests': 4210598, 'most_extra': 20, 'open': 0}
+final caps {'primary_nodes': 9971231, 'secondary_nodes': 638, 'witnessed_stops': 73280, 'node_stops_with_witness': 0}

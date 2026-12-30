@@ -1,0 +1,13 @@
+verified coordinate data 8598335319 12 planes 2
+verified coordinate data 413282587 12 planes 3
+residual 2793546007 min 2 max 7
+residual 4311754111 min 2 max 9
+residual 4311755135 min 2 max 9
+residual 4311755583 min 2 max 9
+residual 4311757279 min 2 max 9
+residual 4311759263 min 2 max 9
+residual 8606773535 min 2 max 7
+residual 25786802455 min 2 max 7
+residual 103616111903 min 2 max 7
+residual 554126303519 min 3 max 6
+all 330 joint checks matched

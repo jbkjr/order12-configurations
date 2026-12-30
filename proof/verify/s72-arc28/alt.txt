@@ -1,0 +1,3 @@
+all 10692 67020 12 576
+orbit sizes and counts [(24, 1), (36, 1), (72, 4), (96, 2), (144, 27), (192, 2), (288, 52), (576, 82)]
+All other partitions excluded

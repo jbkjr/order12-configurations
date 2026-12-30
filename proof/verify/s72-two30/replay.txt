@@ -1,0 +1,28 @@
+control with 81 resolutions across two bitset words
+edges 1296
+triangles 1296
+control PG(2,3) minus a line and one affine point
+root 0 trace 416 partitions 1 resolutions 1 nodes 2
+root 2 trace 832 partitions 1 resolutions 1 nodes 2
+root 4 trace 1664 partitions 1 resolutions 1 nodes 2
+edges 1
+edges 1
+edges 1
+triangles 1
+coordinate star
+root 14 trace 10617856 partitions 900 resolutions 156030 nodes 1104238
+root 15 trace 12648512 partitions 900 resolutions 156030 nodes 1103759
+root 17 trace 34209856 partitions 900 resolutions 156030 nodes 1102978
+edges 2308
+edges 2308
+edges 2308
+triangles 0
+coordinate path
+root 27 trace 155191296 partitions 1171 resolutions 199297 nodes 1349266
+root 28 trace 202375296 partitions 1171 resolutions 199297 nodes 1350308
+root 51 trace 4296148992 partitions 1171 resolutions 199297 nodes 1357371
+edges 2326
+edges 2332
+edges 2340
+triangles 0
+Elapsed 59.63 s, peak child RSS 178323456 bytes

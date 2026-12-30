@@ -1,0 +1,26 @@
+deleted 59223 assignments 1352078 valid 32 distinct 8
+deleted 8598333271 assignments 1352078 valid 32 distinct 8
+deleted 4311753151 assignments 1352078 valid 16 distinct 8
+deleted 144847131 assignments 1352078 valid 8 distinct 8
+table 19
+root 14 trace 2690 partitions 734 resolutions 994 nodes 14030
+root 17 trace 4673 partitions 735 resolutions 1092 nodes 11569
+edges 0
+empty pair 14 17
+table 21
+root 14 trace 2690 partitions 732 resolutions 1750 nodes 22824
+root 17 trace 4680 partitions 717 resolutions 834 nodes 9560
+edges 0
+empty pair 14 17
+table 35
+root 35 trace 2105474 partitions 756 resolutions 1818 nodes 24330
+root 36 trace 2113601 partitions 714 resolutions 1160 nodes 17870
+edges 0
+empty pair 35 36
+table 37
+root 35 trace 2105474 partitions 612 resolutions 0 nodes 5047
+empty root 35
+table 38
+root 35 trace 2107424 partitions 468 resolutions 0 nodes 477
+empty root 35
+PASS

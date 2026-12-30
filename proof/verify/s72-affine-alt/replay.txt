@@ -1,0 +1,25 @@
+geometry lines=117 mixed_classes=14580 pure_transversal_classes=2241 alignment_orbits=15
+0123/0132 orbit=18 first_root=30 first_menu=450 resolutions=3096 after_31=288 after_32=288 after_33=0 last=33 nodes=99829 capped_local_checks=0 verdict=excluded
+0123/0231 orbit=24 first_root=27 first_menu=450 resolutions=3096 after_28=288 after_29=288 after_30=0 last=30 nodes=100815 capped_local_checks=0 verdict=excluded
+0123/1032 orbit=9 first_root=0 first_menu=450 resolutions=1656 after_1=90 after_2=90 after_3=0 last=3 nodes=59030 capped_local_checks=0 verdict=excluded
+0123/1230 orbit=18 first_root=0 first_menu=450 resolutions=1341 after_1=126 after_2=117 after_3=0 last=3 nodes=68866 capped_local_checks=0 verdict=excluded
+0132/0213 orbit=72 first_root=18 first_menu=423 resolutions=1386 after_19=324 after_20=207 after_30=126 after_31=102 after_32=84 after_21=0 last=21 nodes=72243 capped_local_checks=0 verdict=excluded
+0132/1023 orbit=18 first_root=18 first_menu=324 resolutions=108 after_19=0 last=19 nodes=12506 capped_local_checks=0 verdict=excluded
+0132/1203 orbit=144 first_root=27 first_menu=324 resolutions=108 after_28=0 last=28 nodes=13118 capped_local_checks=0 verdict=excluded
+0132/2301 orbit=72 first_root=6 first_menu=423 resolutions=675 after_7=135 after_8=135 after_9=0 last=9 nodes=29223 capped_local_checks=0 verdict=excluded
+0231/0312 orbit=8 first_root=3 first_menu=486 resolutions=1647 after_4=252 after_5=252 after_6=0 last=6 nodes=66732 capped_local_checks=0 verdict=excluded
+0231/1032 orbit=72 first_root=6 first_menu=360 resolutions=639 after_7=108 after_8=54 after_27=0 last=27 nodes=20045 capped_local_checks=0 verdict=excluded
+0231/1203 orbit=24 first_root=3 first_menu=360 resolutions=639 after_4=108 after_5=54 after_15=12 after_16=6 after_17=0 last=17 nodes=21263 capped_local_checks=0 verdict=excluded
+0231/1302 orbit=72 first_root=27 first_menu=360 resolutions=639 after_28=108 after_29=54 after_24=0 last=24 nodes=20574 capped_local_checks=0 verdict=excluded
+1032/2301 orbit=6 first_root=0 first_menu=423 resolutions=630 after_1=225 after_2=225 after_3=0 last=3 nodes=37457 capped_local_checks=0 verdict=excluded
+1032/2310 orbit=18 first_root=0 first_menu=423 resolutions=675 after_1=135 after_2=135 after_3=0 last=3 nodes=30722 capped_local_checks=0 verdict=excluded
+nonuniform_excluded=575 remaining=0
+aligned mixed_classes=7776
+aligned root=0 candidates=648 resolutions=63666 nodes=642452
+aligned root=3 candidates=648 resolutions=63666 nodes=642791
+aligned root=8 candidates=648 resolutions=63666 nodes=642876
+aligned root_pair=0,3 compatible=2556
+aligned root_pair=0,8 compatible=2556
+aligned root_pair=3,8 compatible=2556
+aligned compatibility_triangles=0
+PASS all 576 alignments, aligned case under the parallel-class implication

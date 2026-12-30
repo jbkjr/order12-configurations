@@ -1,0 +1,8 @@
+PG(2,3) singleton-plane check: good nine-sets, rejected nine-sets (13, 702)
+Groupings reject concurrence ≥6 and <13: {6: (5, 21), 7: (3, 15), 8: (4, 10), 9: (2, 6), 10: (3, 3), 11: (1, 1), 12: (None, 0)}
+Local (concurrence vector, pair contribution) {9: [((0, 0, 0, 0, 0, 0, 0, 0, 3, 3), 6)], 10: [((1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 0)], 12: [((0, 0, 0, 0, 3, 3, 3, 3, 3, 3), 18)], 13: [((1, 1, 1, 1, 1, 1, 4, 4, 4, 4), 24)]}
+Exterior populations [(0, 117, 0, 10), (1, 115, 2, 9), (2, 113, 4, 8), (3, 111, 6, 7), (4, 109, 8, 6), (5, 107, 10, 5), (6, 105, 12, 4), (7, 103, 14, 3), (8, 101, 16, 2), (9, 99, 18, 1), (10, 97, 20, 0)]
+Maximum concurrence pairs 420 required 780
+Control: allowing sixfold concurrency permits exactly 780 pairs in the arithmetic relaxation.
+Control: allowing 13-fold concurrency permits exactly 780 pairs in the arithmetic relaxation.
+Control: omitting the empty-line pair moment permits exactly 780 pairs.

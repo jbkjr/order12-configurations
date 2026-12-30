@@ -1,0 +1,7 @@
+axis 113 off-arc positions [9, 10]
+base 113 layer counts 6 6 6 1
+axis 1352 off-arc positions [5, 9]
+base 1352 layer counts 6 6 6 1
+axis 4674 off-arc positions [5, 10]
+base 4674 layer counts 6 6 6 1
+all 108

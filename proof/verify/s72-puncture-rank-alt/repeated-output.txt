@@ -1,0 +1,28 @@
+n checked zero_coordinate repeated_opposition accepted accepted_with_opposition ten_cap star_only path_only both extra
+4 1 1 0 0 0 0 0 0 0 0
+5 36 36 0 0 0 0 0 0 0 0
+6 630 630 0 0 0 0 0 0 0 0
+7 7140 7140 0 0 0 0 0 0 0 0
+8 58905 58772 130 3 0 0 0 3 0 0
+9 376992 375224 1756 12 0 0 12 0 0 0
+10 1947792 1922484 24344 964 768 24 16 156 0 768
+accepted_dimension n=8 dimension=2 count=3
+accepted_dimension n=9 dimension=2 count=12
+accepted_dimension n=10 dimension=1 count=24
+accepted_dimension n=10 dimension=2 count=768
+accepted_dimension n=10 dimension=3 count=172
+extra_with_isolated_pairs pairs=3 count=768
+canonical_lex_mask=4311754519 ordered_bases=3456 basis_transforms=27648 distinct_images_containing_axes=768 distinct_extra_cases=768
+extra_outside_orbit=0 orbit_images_not_extra=0
+control repeated_opposition n=10 assignments=59049 kernel_words=9 status=repeated_opposition templates=0 cap=0 opposite_pairs=5
+  points 1000 0100 0010 0001 0011 0012 0101 0110 1111 1222
+  opposition center 0100 partners 1000 0101
+control canonical_under_no_opposition n=10 assignments=59049 kernel_words=9 status=opposite_pair templates=0 cap=0
+  points 1000 0100 0010 0001 0011 0111 0112 0120 1102 1201
+  opposite pair 0100 0112
+control canonical_under_repeated_opposition n=10 assignments=59049 kernel_words=9 status=accepted templates=0 cap=0 opposite_pairs=3
+  points 1000 0100 0010 0001 0011 0111 0112 0120 1102 1201
+  isolated pair 0100 0112
+  isolated pair 0010 0111
+  isolated pair 0001 0120
+PASS

@@ -1,0 +1,3 @@
+'ExteriorPrices.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExteriorPrices.no_negative_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExteriorPrices.feature_total' depends on axioms: [propext, Classical.choice, Quot.sound]

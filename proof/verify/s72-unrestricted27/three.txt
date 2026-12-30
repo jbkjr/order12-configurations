@@ -1,0 +1,4 @@
+343882738459 c sizes Counter({3: 45, 2: 36, 4: 27, 1: 9})
+Counter({'choice3': 504, 'choice2': 216, 'point2': 54, 'point3': 18})
+209871167 c sizes Counter({3: 63, 4: 21, 2: 18, 1: 15})
+Counter({'choice3': 504, 'choice2': 216, 'point2': 54, 'point3': 18})

@@ -1,0 +1,333 @@
+3fbdfd5ec601ff20f61493ba6a1ea144cd0732a43ac894e09f27053395a56096  ../s72-twoarc/build/test29all.in
+exact-cover and paired-root positive and negative controls passed
+8598335319 case 0 partitions 9778 with singleton 5164 four-roots 32 first 90 first partitions 430 first resolutions 674 failed@64=674 EXCLUDED
+8598335319 case 1 partitions 11014 with singleton 4810 four-roots 33 first 89 first partitions 462 first resolutions 50 failed@102=50 EXCLUDED
+8598335319 case 2 partitions 9520 with singleton 4787 four-roots 32 first 2 first partitions 484 first resolutions 62 failed@12=62 EXCLUDED
+8598335319 case 3 partitions 9611 with singleton 4746 four-roots 32 first 91 first partitions 455 first resolutions 94 failed@114=94 EXCLUDED
+8598335319 case 4 partitions 8498 with singleton 4952 four-roots 31 first 69 first partitions 390 first resolutions 122 failed@83=122 EXCLUDED
+8598335319 case 5 partitions 8432 with singleton 4934 four-roots 31 first 69 first partitions 420 first resolutions 68 failed@83=68 EXCLUDED
+8598335319 case 6 partitions 8358 with singleton 5076 four-roots 31 first 2 first partitions 396 first resolutions 124 failed@12=124 EXCLUDED
+8598335319 case 7 partitions 11036 with singleton 4510 four-roots 33 first 2 first partitions 540 first resolutions 427 failed@12=427 EXCLUDED
+8598335319 case 8 partitions 11102 with singleton 4630 four-roots 33 first 2 first partitions 550 first resolutions 324 failed@12=322 failed@15=2 EXCLUDED
+8598335319 case 9 partitions 9515 with singleton 4710 four-roots 32 first 15 first partitions 474 first resolutions 81 failed@89=81 EXCLUDED
+8598335319 case 10 partitions 9768 with singleton 5004 four-roots 32 first 15 first partitions 410 first resolutions 64 failed@89=64 EXCLUDED
+8598335319 case 11 partitions 11250 with singleton 5364 four-roots 33 first 2 first partitions 692 first resolutions 13568 failed@12=13532 failed@14=36 EXCLUDED
+8598335319 case 12 partitions 9582 with singleton 4764 four-roots 32 first 90 first partitions 454 first resolutions 96 failed@14=96 EXCLUDED
+8598335319 case 13 partitions 9674 with singleton 5056 four-roots 32 first 2 first partitions 494 first resolutions 400 failed@12=400 EXCLUDED
+8598335319 case 14 partitions 8382 with singleton 4776 four-roots 31 first 69 first partitions 434 first resolutions 62 failed@83=62 EXCLUDED
+8598335319 case 15 partitions 8486 with singleton 5142 four-roots 31 first 2 first partitions 416 first resolutions 150 failed@12=150 EXCLUDED
+8598335319 case 16 partitions 9206 with singleton 6036 four-roots 31 first 2 first partitions 276 first resolutions 24 failed@12=24 EXCLUDED
+8598335319 case 17 partitions 9578 with singleton 4702 four-roots 32 first 90 first partitions 434 first resolutions 48 failed@28=48 EXCLUDED
+8598335319 case 18 partitions 11131 with singleton 4610 four-roots 33 first 23 first partitions 497 first resolutions 263 failed@61=263 EXCLUDED
+8598335319 case 19 partitions 9583 with singleton 4645 four-roots 32 first 87 first partitions 447 first resolutions 312 failed@69=312 EXCLUDED
+8598335319 case 20 partitions 9610 with singleton 4772 four-roots 32 first 87 first partitions 433 first resolutions 183 failed@2=183 EXCLUDED
+8598335319 case 21 partitions 9559 with singleton 4631 four-roots 32 first 112 first partitions 443 first resolutions 337 failed@90=337 EXCLUDED
+8598335319 case 22 partitions 9666 with singleton 4773 four-roots 32 first 90 first partitions 427 first resolutions 57 failed@112=57 EXCLUDED
+8598335319 case 23 partitions 11123 with singleton 4480 four-roots 33 first 28 first partitions 510 first resolutions 1366 failed@54=1338 failed@87=3 failed@22=25 EXCLUDED
+8598335319 case 24 partitions 9645 with singleton 4724 four-roots 32 first 28 first partitions 453 first resolutions 151 failed@91=151 EXCLUDED
+8598335319 case 25 partitions 9626 with singleton 4781 four-roots 32 first 28 first partitions 443 first resolutions 226 failed@91=224 failed@62=2 EXCLUDED
+8598335319 case 26 partitions 9556 with singleton 4657 four-roots 32 first 22 first partitions 459 first resolutions 197 failed@28=197 EXCLUDED
+8598335319 case 27 partitions 9602 with singleton 4652 four-roots 32 first 28 first partitions 443 first resolutions 491 failed@2=490 failed@87=1 EXCLUDED
+8598335319 case 28 partitions 9592 with singleton 4692 four-roots 32 first 62 first partitions 443 first resolutions 83 failed@22=83 EXCLUDED
+8598335319 case 29 partitions 9740 with singleton 4785 four-roots 32 first 28 first partitions 434 first resolutions 163 failed@112=163 EXCLUDED
+8598335319 case 30 partitions 9611 with singleton 4678 four-roots 32 first 112 first partitions 438 first resolutions 220 failed@91=220 EXCLUDED
+8598335319 case 31 partitions 9560 with singleton 4651 four-roots 32 first 28 first partitions 452 first resolutions 235 failed@70=235 EXCLUDED
+8598335319 case 32 partitions 11094 with singleton 4543 four-roots 33 first 70 first partitions 497 first resolutions 334 failed@87=334 EXCLUDED
+8598335319 case 33 partitions 9558 with singleton 4682 four-roots 32 first 28 first partitions 446 first resolutions 111 failed@70=111 EXCLUDED
+8598335319 case 34 partitions 9788 with singleton 5086 four-roots 32 first 2 first partitions 421 first resolutions 71 failed@28=68 failed@70=3 EXCLUDED
+8598335319 case 35 partitions 9598 with singleton 4625 four-roots 32 first 28 first partitions 445 first resolutions 513 failed@70=508 failed@112=5 EXCLUDED
+8598335319 case 36 partitions 9668 with singleton 4813 four-roots 32 first 91 first partitions 444 first resolutions 227 failed@99=227 EXCLUDED
+8598335319 case 37 partitions 9625 with singleton 4698 four-roots 32 first 99 first partitions 444 first resolutions 264 failed@28=264 EXCLUDED
+8598335319 case 38 partitions 9603 with singleton 4585 four-roots 32 first 28 first partitions 454 first resolutions 715 failed@99=699 failed@2=16 EXCLUDED
+8598335319 case 39 partitions 11202 with singleton 4623 four-roots 33 first 23 first partitions 521 first resolutions 415 failed@91=415 EXCLUDED
+8598335319 case 40 partitions 9571 with singleton 4659 four-roots 32 first 22 first partitions 464 first resolutions 208 failed@28=208 EXCLUDED
+8598335319 case 41 partitions 9624 with singleton 4691 four-roots 32 first 110 first partitions 435 first resolutions 208 failed@91=208 EXCLUDED
+8598335319 case 42 partitions 9635 with singleton 4745 four-roots 32 first 90 first partitions 435 first resolutions 94 failed@22=94 EXCLUDED
+8598335319 case 43 partitions 11073 with singleton 4663 four-roots 33 first 22 first partitions 487 first resolutions 208 failed@28=208 EXCLUDED
+8598335319 case 44 partitions 8168 with singleton 4738 four-roots 31 first 2 first partitions 412 first resolutions 92 failed@24=92 EXCLUDED
+8598335319 case 45 partitions 8301 with singleton 4730 four-roots 31 first 45 first partitions 404 first resolutions 62 failed@90=62 EXCLUDED
+8598335319 case 46 partitions 8411 with singleton 4911 four-roots 31 first 112 first partitions 362 first resolutions 79 failed@2=78 failed@45=1 EXCLUDED
+8598335319 case 47 partitions 8380 with singleton 4845 four-roots 31 first 112 first partitions 385 first resolutions 199 failed@45=199 EXCLUDED
+8598335319 case 48 partitions 8356 with singleton 4738 four-roots 31 first 2 first partitions 406 first resolutions 177 failed@112=177 EXCLUDED
+8598335319 case 49 partitions 8411 with singleton 4816 four-roots 31 first 45 first partitions 347 first resolutions 0 EXCLUDED
+8598335319 case 50 partitions 9620 with singleton 4624 four-roots 32 first 54 first partitions 459 first resolutions 741 failed@87=731 failed@2=10 EXCLUDED
+8598335319 case 51 partitions 9654 with singleton 4701 four-roots 32 first 54 first partitions 449 first resolutions 155 failed@102=155 EXCLUDED
+8598335319 case 52 partitions 8390 with singleton 4882 four-roots 31 first 21 first partitions 376 first resolutions 34 failed@62=34 EXCLUDED
+8598335319 case 53 partitions 8403 with singleton 4837 four-roots 31 first 87 first partitions 366 first resolutions 351 failed@21=351 EXCLUDED
+8598335319 case 54 partitions 8444 with singleton 4808 four-roots 31 first 2 first partitions 408 first resolutions 131 failed@87=131 EXCLUDED
+8598335319 case 55 partitions 8347 with singleton 4800 four-roots 31 first 21 first partitions 394 first resolutions 45 failed@62=45 EXCLUDED
+8598335319 case 56 partitions 9621 with singleton 4673 four-roots 32 first 62 first partitions 437 first resolutions 112 failed@112=112 EXCLUDED
+8598335319 case 57 partitions 9601 with singleton 4650 four-roots 32 first 62 first partitions 444 first resolutions 82 failed@2=82 EXCLUDED
+8598335319 case 58 partitions 11106 with singleton 4476 four-roots 33 first 70 first partitions 519 first resolutions 1256 failed@112=1206 failed@2=50 EXCLUDED
+8598335319 case 59 partitions 8286 with singleton 4896 four-roots 31 first 2 first partitions 408 first resolutions 142 failed@99=142 EXCLUDED
+8598335319 case 60 partitions 11119 with singleton 4470 four-roots 33 first 99 first partitions 511 first resolutions 1232 failed@2=1232 EXCLUDED
+8598335319 case 61 partitions 8421 with singleton 4812 four-roots 31 first 2 first partitions 382 first resolutions 138 failed@99=132 failed@69=6 EXCLUDED
+8598335319 case 62 partitions 9765 with singleton 4872 four-roots 32 first 99 first partitions 441 first resolutions 161 failed@112=161 EXCLUDED
+8598335319 case 63 partitions 9700 with singleton 4831 four-roots 32 first 2 first partitions 484 first resolutions 233 failed@79=233 EXCLUDED
+8598335319 case 64 partitions 9594 with singleton 4669 four-roots 32 first 110 first partitions 440 first resolutions 129 failed@2=129 EXCLUDED
+8598335319 case 65 partitions 8651 with singleton 5262 four-roots 31 first 2 first partitions 356 first resolutions 12 failed@110=12 EXCLUDED
+8598335319 case 66 partitions 9722 with singleton 4813 four-roots 32 first 21 first partitions 441 first resolutions 68 failed@2=68 EXCLUDED
+8598335319 case 67 partitions 11055 with singleton 5004 four-roots 33 first 86 first partitions 489 first resolutions 132 failed@99=132 EXCLUDED
+8598335319 case 68 partitions 11070 with singleton 4974 four-roots 33 first 2 first partitions 570 first resolutions 670 failed@14=670 EXCLUDED
+8598335319 case 69 partitions 7347 with singleton 4788 four-roots 30 first 64 first partitions 360 first resolutions 0 EXCLUDED
+8598335319 case 70 partitions 7567 with singleton 5136 four-roots 30 first 64 first partitions 384 first resolutions 734 failed@88=722 failed@57=12 EXCLUDED
+8598335319 case 71 partitions 8505 with singleton 6204 four-roots 30 first 64 first partitions 426 first resolutions 0 EXCLUDED
+8598335319 case 72 partitions 8541 with singleton 4916 four-roots 31 first 32 first partitions 378 first resolutions 108 failed@38=108 EXCLUDED
+8598335319 case 73 partitions 8592 with singleton 5218 four-roots 31 first 32 first partitions 352 first resolutions 38 failed@70=38 EXCLUDED
+8598335319 case 74 partitions 7273 with singleton 4686 four-roots 30 first 90 first partitions 342 first resolutions 0 EXCLUDED
+8598335319 case 75 partitions 7185 with singleton 4494 four-roots 30 first 45 first partitions 268 first resolutions 0 EXCLUDED
+8598335319 case 76 partitions 8019 with singleton 4644 four-roots 30 first 45 first partitions 144 first resolutions 0 EXCLUDED
+8598335319 case 77 partitions 8328 with singleton 4834 four-roots 31 first 33 first partitions 404 first resolutions 96 failed@61=96 EXCLUDED
+8598335319 case 78 partitions 8332 with singleton 4794 four-roots 31 first 45 first partitions 398 first resolutions 78 failed@90=78 EXCLUDED
+8598335319 case 79 partitions 9530 with singleton 4710 four-roots 32 first 33 first partitions 494 first resolutions 522 failed@40=522 EXCLUDED
+8598335319 case 80 partitions 9583 with singleton 4623 four-roots 32 first 56 first partitions 456 first resolutions 559 failed@99=551 failed@33=8 EXCLUDED
+8598335319 case 81 partitions 11034 with singleton 4458 four-roots 33 first 18 first partitions 532 first resolutions 266 failed@33=266 EXCLUDED
+8598335319 case 82 partitions 9512 with singleton 4530 four-roots 32 first 33 first partitions 452 first resolutions 557 failed@37=547 failed@75=7 failed@110=3 EXCLUDED
+8598335319 case 83 partitions 8381 with singleton 4830 four-roots 31 first 33 first partitions 389 first resolutions 171 failed@37=171 EXCLUDED
+8598335319 case 84 partitions 8309 with singleton 4738 four-roots 31 first 33 first partitions 380 first resolutions 385 failed@92=359 failed@45=26 EXCLUDED
+8598335319 case 85 partitions 9614 with singleton 4713 four-roots 32 first 90 first partitions 469 first resolutions 262 failed@33=262 EXCLUDED
+8598335319 case 86 partitions 9527 with singleton 4636 four-roots 32 first 33 first partitions 464 first resolutions 136 failed@61=136 EXCLUDED
+8598335319 case 87 partitions 7098 with singleton 4602 four-roots 30 first 27 first partitions 333 first resolutions 0 EXCLUDED
+8598335319 case 88 partitions 7209 with singleton 5094 four-roots 30 first 64 first partitions 288 first resolutions 0 EXCLUDED
+8598335319 case 89 partitions 7383 with singleton 4860 four-roots 30 first 8 first partitions 378 first resolutions 204 failed@69=204 EXCLUDED
+8598335319 case 90 partitions 6183 with singleton 3834 four-roots 30 first 45 first partitions 288 first resolutions 0 EXCLUDED
+8598335319 case 91 partitions 9593 with singleton 4588 four-roots 32 first 56 first partitions 451 first resolutions 634 failed@99=588 failed@21=46 EXCLUDED
+8598335319 case 92 partitions 7536 with singleton 4962 four-roots 30 first 64 first partitions 363 first resolutions 0 EXCLUDED
+8598335319 case 93 partitions 7353 with singleton 5004 four-roots 30 first 64 first partitions 288 first resolutions 0 EXCLUDED
+8598335319 case 94 partitions 11110 with singleton 4536 four-roots 33 first 28 first partitions 502 first resolutions 1264 failed@42=1232 failed@75=32 EXCLUDED
+8598335319 case 95 partitions 11012 with singleton 4386 four-roots 33 first 28 first partitions 509 first resolutions 1491 failed@42=1461 failed@54=30 EXCLUDED
+8598335319 case 96 partitions 11054 with singleton 4389 four-roots 33 first 89 first partitions 506 first resolutions 1477 failed@18=1443 failed@65=31 failed@92=3 EXCLUDED
+8598335319 case 97 partitions 9576 with singleton 4600 four-roots 32 first 81 first partitions 479 first resolutions 196 failed@42=196 EXCLUDED
+8598335319 case 98 partitions 11114 with singleton 4426 four-roots 33 first 30 first partitions 522 first resolutions 1544 failed@42=1522 failed@61=22 EXCLUDED
+8598335319 case 99 partitions 11216 with singleton 4420 four-roots 33 first 28 first partitions 534 first resolutions 1751 failed@42=1731 failed@56=20 EXCLUDED
+8598335319 case 100 partitions 7902 with singleton 4878 four-roots 30 first 57 first partitions 333 first resolutions 0 EXCLUDED
+8598335319 case 101 partitions 10848 with singleton 4842 four-roots 33 first 55 first partitions 639 first resolutions 4815 failed@65=4815 EXCLUDED
+8598335319 case 102 partitions 11100 with singleton 4914 four-roots 33 first 55 first partitions 585 first resolutions 1221 failed@65=1221 EXCLUDED
+413282587 case 0 partitions 13284 with singleton 702 four-roots 39 first 98 first partitions 702 first resolutions 0 EXCLUDED
+413282587 case 1 partitions 13980 with singleton 1392 four-roots 39 first 35 first partitions 956 first resolutions 4732 failed@72=4732 EXCLUDED
+413282587 case 2 partitions 12984 with singleton 798 four-roots 39 first 98 first partitions 786 first resolutions 310 failed@111=310 EXCLUDED
+413282587 case 3 partitions 13410 with singleton 1116 four-roots 39 first 42 first partitions 927 first resolutions 3157 failed@46=3157 EXCLUDED
+413282587 case 4 partitions 12798 with singleton 702 four-roots 39 first 98 first partitions 846 first resolutions 810 failed@111=810 EXCLUDED
+413282587 case 5 partitions 12870 with singleton 990 four-roots 39 first 99 first partitions 810 first resolutions 1494 failed@112=1494 EXCLUDED
+413282587 case 6 partitions 12813 with singleton 1261 four-roots 39 first 54 first partitions 647 first resolutions 297 failed@89=297 EXCLUDED
+413282587 case 7 partitions 12976 with singleton 1392 four-roots 39 first 54 first partitions 636 first resolutions 268 failed@69=268 EXCLUDED
+413282587 case 8 partitions 12762 with singleton 1117 four-roots 39 first 54 first partitions 689 first resolutions 586 failed@101=585 failed@69=1 EXCLUDED
+413282587 case 9 partitions 12874 with singleton 1104 four-roots 39 first 54 first partitions 720 first resolutions 1086 failed@69=1086 EXCLUDED
+413282587 case 10 partitions 12630 with singleton 1003 four-roots 39 first 63 first partitions 709 first resolutions 578 failed@99=578 EXCLUDED
+413282587 case 11 partitions 12719 with singleton 1010 four-roots 39 first 63 first partitions 716 first resolutions 824 failed@99=824 EXCLUDED
+413282587 case 12 partitions 12617 with singleton 989 four-roots 39 first 63 first partitions 691 first resolutions 457 failed@112=457 EXCLUDED
+413282587 case 13 partitions 12560 with singleton 973 four-roots 39 first 63 first partitions 714 first resolutions 653 failed@112=653 EXCLUDED
+413282587 case 14 partitions 12816 with singleton 1012 four-roots 39 first 63 first partitions 680 first resolutions 470 failed@99=470 EXCLUDED
+413282587 case 15 partitions 12670 with singleton 989 four-roots 39 first 63 first partitions 696 first resolutions 454 failed@99=454 EXCLUDED
+413282587 case 16 partitions 13318 with singleton 1056 four-roots 39 first 72 first partitions 902 first resolutions 3222 failed@87=3220 failed@93=2 EXCLUDED
+413282587 case 17 partitions 12934 with singleton 876 four-roots 39 first 98 first partitions 842 first resolutions 1884 failed@111=1884 EXCLUDED
+413282587 case 18 partitions 12987 with singleton 888 four-roots 39 first 42 first partitions 890 first resolutions 2401 failed@87=2401 EXCLUDED
+413282587 case 19 partitions 12831 with singleton 942 four-roots 39 first 99 first partitions 840 first resolutions 2542 failed@112=2542 EXCLUDED
+413282587 case 20 partitions 12606 with singleton 1162 four-roots 39 first 54 first partitions 644 first resolutions 230 failed@77=230 EXCLUDED
+413282587 case 21 partitions 12618 with singleton 1054 four-roots 39 first 54 first partitions 682 first resolutions 405 failed@125=405 EXCLUDED
+413282587 case 22 partitions 12748 with singleton 1047 four-roots 39 first 54 first partitions 714 first resolutions 655 failed@51=655 EXCLUDED
+413282587 case 23 partitions 12698 with singleton 1168 four-roots 39 first 54 first partitions 653 first resolutions 241 failed@69=241 EXCLUDED
+413282587 case 24 partitions 12621 with singleton 1062 four-roots 39 first 54 first partitions 682 first resolutions 397 failed@125=397 EXCLUDED
+413282587 case 25 partitions 12562 with singleton 1007 four-roots 39 first 63 first partitions 726 first resolutions 657 failed@99=657 EXCLUDED
+413282587 case 26 partitions 12686 with singleton 1084 four-roots 39 first 63 first partitions 736 first resolutions 2060 failed@99=2060 EXCLUDED
+413282587 case 27 partitions 12567 with singleton 975 four-roots 39 first 63 first partitions 721 first resolutions 706 failed@112=706 EXCLUDED
+413282587 case 28 partitions 12586 with singleton 1015 four-roots 39 first 63 first partitions 746 first resolutions 1431 failed@99=1431 EXCLUDED
+413282587 case 29 partitions 12614 with singleton 973 four-roots 39 first 63 first partitions 731 first resolutions 672 failed@99=672 EXCLUDED
+413282587 case 30 partitions 12564 with singleton 1030 four-roots 39 first 108 first partitions 692 first resolutions 362 failed@124=362 EXCLUDED
+413282587 case 31 partitions 12419 with singleton 1038 four-roots 39 first 108 first partitions 700 first resolutions 601 failed@124=601 EXCLUDED
+413282587 case 32 partitions 12497 with singleton 988 four-roots 39 first 108 first partitions 696 first resolutions 335 failed@124=335 EXCLUDED
+413282587 case 33 partitions 12402 with singleton 1010 four-roots 39 first 108 first partitions 674 first resolutions 314 failed@98=314 EXCLUDED
+413282587 case 34 partitions 12623 with singleton 1045 four-roots 39 first 125 first partitions 753 first resolutions 1203 failed@63=1203 EXCLUDED
+413282587 case 35 partitions 12550 with singleton 1106 four-roots 39 first 125 first partitions 727 first resolutions 560 failed@63=560 EXCLUDED
+413282587 case 36 partitions 12714 with singleton 1086 four-roots 39 first 125 first partitions 780 first resolutions 2464 failed@58=2464 EXCLUDED
+413282587 case 37 partitions 12568 with singleton 1208 four-roots 39 first 125 first partitions 728 first resolutions 808 failed@58=808 EXCLUDED
+413282587 case 38 partitions 12571 with singleton 1006 four-roots 39 first 112 first partitions 673 first resolutions 247 failed@63=247 EXCLUDED
+413282587 case 39 partitions 12626 with singleton 1093 four-roots 39 first 112 first partitions 659 first resolutions 201 failed@58=201 EXCLUDED
+413282587 case 40 partitions 12564 with singleton 1066 four-roots 39 first 112 first partitions 646 first resolutions 154 failed@58=154 EXCLUDED
+413282587 case 41 partitions 12592 with singleton 1116 four-roots 39 first 112 first partitions 665 first resolutions 252 failed@58=252 EXCLUDED
+413282587 case 42 partitions 12664 with singleton 1029 four-roots 39 first 112 first partitions 663 first resolutions 181 failed@58=181 EXCLUDED
+413282587 case 43 partitions 12637 with singleton 992 four-roots 39 first 112 first partitions 696 first resolutions 317 failed@58=317 EXCLUDED
+413282587 case 44 partitions 12734 with singleton 1053 four-roots 39 first 125 first partitions 774 first resolutions 1711 failed@63=1711 EXCLUDED
+413282587 case 45 partitions 12682 with singleton 1018 four-roots 39 first 125 first partitions 768 first resolutions 1351 failed@63=1351 EXCLUDED
+413282587 case 46 partitions 12818 with singleton 1156 four-roots 39 first 58 first partitions 763 first resolutions 389 failed@63=389 EXCLUDED
+413282587 case 47 partitions 12639 with singleton 991 four-roots 39 first 111 first partitions 693 first resolutions 367 failed@58=367 EXCLUDED
+413282587 case 48 partitions 12613 with singleton 1019 four-roots 39 first 111 first partitions 682 first resolutions 353 failed@63=353 EXCLUDED
+413282587 case 49 partitions 12690 with singleton 1028 four-roots 39 first 111 first partitions 660 first resolutions 146 failed@58=146 EXCLUDED
+413282587 case 50 partitions 12615 with singleton 1030 four-roots 39 first 111 first partitions 671 first resolutions 241 failed@58=241 EXCLUDED
+413282587 case 51 partitions 12615 with singleton 1003 four-roots 39 first 111 first partitions 685 first resolutions 294 failed@58=294 EXCLUDED
+413282587 case 52 partitions 12794 with singleton 1008 four-roots 39 first 58 first partitions 748 first resolutions 2638 failed@61=2638 EXCLUDED
+413282587 case 53 partitions 12708 with singleton 999 four-roots 39 first 58 first partitions 728 first resolutions 988 failed@125=988 EXCLUDED
+413282587 case 54 partitions 12480 with singleton 1002 four-roots 39 first 58 first partitions 688 first resolutions 284 failed@98=284 EXCLUDED
+413282587 case 55 partitions 12451 with singleton 1032 four-roots 39 first 58 first partitions 707 first resolutions 500 failed@111=500 EXCLUDED
+413282587 case 56 partitions 12537 with singleton 984 four-roots 39 first 58 first partitions 708 first resolutions 436 failed@98=436 EXCLUDED
+413282587 case 57 partitions 12753 with singleton 846 four-roots 39 first 51 first partitions 885 first resolutions 2780 failed@55=2780 EXCLUDED
+413282587 case 58 partitions 12584 with singleton 982 four-roots 39 first 58 first partitions 692 first resolutions 450 failed@88=450 EXCLUDED
+413282587 case 59 partitions 12601 with singleton 1016 four-roots 39 first 58 first partitions 711 first resolutions 617 failed@125=617 EXCLUDED
+413282587 case 60 partitions 12446 with singleton 1138 four-roots 39 first 58 first partitions 716 first resolutions 888 failed@87=887 failed@115=1 EXCLUDED
+413282587 case 61 partitions 12450 with singleton 974 four-roots 39 first 58 first partitions 723 first resolutions 722 failed@111=722 EXCLUDED
+413282587 case 62 partitions 12516 with singleton 1002 four-roots 39 first 58 first partitions 698 first resolutions 334 failed@112=334 EXCLUDED
+413282587 case 63 partitions 12631 with singleton 1016 four-roots 39 first 125 first partitions 759 first resolutions 1165 failed@53=1165 EXCLUDED
+413282587 case 64 partitions 12589 with singleton 999 four-roots 39 first 125 first partitions 737 first resolutions 754 failed@53=754 EXCLUDED
+413282587 case 65 partitions 12573 with singleton 1007 four-roots 39 first 125 first partitions 735 first resolutions 673 failed@64=673 EXCLUDED
+413282587 case 66 partitions 12642 with singleton 998 four-roots 39 first 125 first partitions 734 first resolutions 774 failed@53=774 EXCLUDED
+413282587 case 67 partitions 12541 with singleton 1109 four-roots 39 first 112 first partitions 662 first resolutions 266 failed@46=266 EXCLUDED
+413282587 case 68 partitions 12610 with singleton 985 four-roots 39 first 112 first partitions 702 first resolutions 373 failed@64=373 EXCLUDED
+413282587 case 69 partitions 12468 with singleton 1056 four-roots 39 first 112 first partitions 648 first resolutions 214 failed@53=214 EXCLUDED
+413282587 case 70 partitions 12548 with singleton 995 four-roots 39 first 112 first partitions 676 first resolutions 226 failed@64=226 EXCLUDED
+413282587 case 71 partitions 12574 with singleton 1042 four-roots 39 first 125 first partitions 719 first resolutions 577 failed@53=577 EXCLUDED
+413282587 case 72 partitions 12456 with singleton 1052 four-roots 39 first 125 first partitions 712 first resolutions 360 failed@53=360 EXCLUDED
+413282587 case 73 partitions 12536 with singleton 1000 four-roots 39 first 111 first partitions 691 first resolutions 397 failed@53=397 EXCLUDED
+413282587 case 74 partitions 12650 with singleton 1230 four-roots 39 first 111 first partitions 670 first resolutions 380 failed@40=380 EXCLUDED
+413282587 case 75 partitions 12666 with singleton 1024 four-roots 39 first 111 first partitions 716 first resolutions 864 failed@53=864 EXCLUDED
+413282587 case 76 partitions 12616 with singleton 972 four-roots 39 first 112 first partitions 703 first resolutions 429 failed@53=429 EXCLUDED
+413282587 case 77 partitions 12584 with singleton 970 four-roots 39 first 112 first partitions 676 first resolutions 242 failed@53=242 EXCLUDED
+413282587 case 78 partitions 12674 with singleton 1010 four-roots 39 first 111 first partitions 714 first resolutions 1050 failed@53=1050 EXCLUDED
+413282587 case 79 partitions 13062 with singleton 936 four-roots 39 first 64 first partitions 870 first resolutions 3844 failed@108=3844 EXCLUDED
+413282587 case 80 partitions 13062 with singleton 936 four-roots 39 first 46 first partitions 876 first resolutions 2732 failed@65=2732 EXCLUDED
+413282587 case 81 partitions 12296 with singleton 1067 four-roots 39 first 38 first partitions 700 first resolutions 186 failed@64=186 EXCLUDED
+413282587 case 82 partitions 12427 with singleton 1107 four-roots 39 first 38 first partitions 693 first resolutions 160 failed@64=160 EXCLUDED
+413282587 case 83 partitions 12209 with singleton 1035 four-roots 39 first 64 first partitions 711 first resolutions 297 failed@38=297 EXCLUDED
+413282587 case 84 partitions 12309 with singleton 1047 four-roots 39 first 64 first partitions 740 first resolutions 694 failed@38=694 EXCLUDED
+413282587 case 85 partitions 12261 with singleton 1085 four-roots 39 first 64 first partitions 696 first resolutions 236 failed@38=236 EXCLUDED
+413282587 case 86 partitions 12230 with singleton 1057 four-roots 39 first 64 first partitions 715 first resolutions 391 failed@38=391 EXCLUDED
+413282587 case 87 partitions 12175 with singleton 1087 four-roots 39 first 38 first partitions 740 first resolutions 570 failed@64=570 EXCLUDED
+413282587 case 88 partitions 12272 with singleton 1098 four-roots 39 first 38 first partitions 728 first resolutions 345 failed@64=345 EXCLUDED
+413282587 case 89 partitions 12125 with singleton 1085 four-roots 39 first 64 first partitions 731 first resolutions 593 failed@125=593 EXCLUDED
+413282587 case 90 partitions 12328 with singleton 1109 four-roots 39 first 111 first partitions 725 first resolutions 392 failed@38=392 EXCLUDED
+413282587 case 91 partitions 12317 with singleton 1077 four-roots 39 first 111 first partitions 690 first resolutions 196 failed@38=196 EXCLUDED
+413282587 case 92 partitions 12312 with singleton 1134 four-roots 39 first 111 first partitions 715 first resolutions 260 failed@38=260 EXCLUDED
+413282587 case 93 partitions 12350 with singleton 1099 four-roots 39 first 111 first partitions 726 first resolutions 414 failed@38=414 EXCLUDED
+413282587 case 94 partitions 12215 with singleton 1055 four-roots 39 first 111 first partitions 707 first resolutions 253 failed@38=253 EXCLUDED
+413282587 case 95 partitions 12264 with singleton 1052 four-roots 39 first 111 first partitions 753 first resolutions 625 failed@38=625 EXCLUDED
+413282587 case 96 partitions 12280 with singleton 1043 four-roots 39 first 38 first partitions 708 first resolutions 353 failed@111=353 EXCLUDED
+413282587 case 97 partitions 12304 with singleton 1037 four-roots 39 first 111 first partitions 685 first resolutions 199 failed@38=199 EXCLUDED
+413282587 case 98 partitions 12204 with singleton 1036 four-roots 39 first 111 first partitions 714 first resolutions 280 failed@38=280 EXCLUDED
+413282587 case 99 partitions 12237 with singleton 1048 four-roots 39 first 111 first partitions 719 first resolutions 379 failed@64=379 EXCLUDED
+413282587 case 100 partitions 12166 with singleton 1007 four-roots 39 first 111 first partitions 701 first resolutions 231 failed@38=231 EXCLUDED
+413282587 case 101 partitions 12175 with singleton 1025 four-roots 39 first 38 first partitions 733 first resolutions 581 failed@64=581 EXCLUDED
+413282587 case 102 partitions 12280 with singleton 1031 four-roots 39 first 103 first partitions 712 first resolutions 139 failed@38=139 EXCLUDED
+413282587 case 103 partitions 12385 with singleton 1082 four-roots 39 first 103 first partitions 689 first resolutions 111 failed@38=111 EXCLUDED
+413282587 case 104 partitions 12298 with singleton 1106 four-roots 39 first 103 first partitions 690 first resolutions 130 failed@38=130 EXCLUDED
+413282587 case 105 partitions 12297 with singleton 1040 four-roots 39 first 103 first partitions 712 first resolutions 147 failed@38=147 EXCLUDED
+413282587 case 106 partitions 12321 with singleton 990 four-roots 39 first 38 first partitions 716 first resolutions 293 failed@103=293 EXCLUDED
+413282587 case 107 partitions 12261 with singleton 996 four-roots 39 first 122 first partitions 689 first resolutions 144 failed@103=144 EXCLUDED
+413282587 case 108 partitions 12281 with singleton 1026 four-roots 39 first 122 first partitions 688 first resolutions 142 failed@103=142 EXCLUDED
+413282587 case 109 partitions 12247 with singleton 1052 four-roots 39 first 103 first partitions 696 first resolutions 157 failed@122=157 EXCLUDED
+413282587 case 110 partitions 12350 with singleton 1075 four-roots 39 first 122 first partitions 683 first resolutions 141 failed@103=141 EXCLUDED
+413282587 case 111 partitions 12316 with singleton 1012 four-roots 39 first 103 first partitions 717 first resolutions 247 failed@122=246 failed@38=1 EXCLUDED
+413282587 case 112 partitions 12281 with singleton 1054 four-roots 39 first 38 first partitions 747 first resolutions 610 failed@103=610 EXCLUDED
+413282587 case 113 partitions 12294 with singleton 1052 four-roots 39 first 103 first partitions 730 first resolutions 296 failed@38=296 EXCLUDED
+413282587 case 114 partitions 12229 with singleton 1122 four-roots 39 first 103 first partitions 721 first resolutions 324 failed@88=324 EXCLUDED
+413282587 case 115 partitions 12279 with singleton 1069 four-roots 39 first 103 first partitions 754 first resolutions 551 failed@88=551 EXCLUDED
+413282587 case 116 partitions 12267 with singleton 998 four-roots 39 first 122 first partitions 697 first resolutions 222 failed@38=222 EXCLUDED
+413282587 case 117 partitions 12246 with singleton 981 four-roots 39 first 122 first partitions 702 first resolutions 236 failed@38=236 EXCLUDED
+413282587 case 118 partitions 12233 with singleton 1026 four-roots 39 first 103 first partitions 718 first resolutions 226 failed@38=226 EXCLUDED
+413282587 case 119 partitions 12277 with singleton 1030 four-roots 39 first 122 first partitions 686 first resolutions 150 failed@103=150 EXCLUDED
+413282587 case 120 partitions 12301 with singleton 1016 four-roots 39 first 122 first partitions 720 first resolutions 408 failed@38=408 EXCLUDED
+413282587 case 121 partitions 12365 with singleton 1055 four-roots 39 first 68 first partitions 707 first resolutions 249 failed@38=249 EXCLUDED
+413282587 case 122 partitions 12295 with singleton 1019 four-roots 39 first 68 first partitions 701 first resolutions 163 failed@38=163 EXCLUDED
+413282587 case 123 partitions 12304 with singleton 984 four-roots 39 first 38 first partitions 719 first resolutions 342 failed@68=342 EXCLUDED
+413282587 case 124 partitions 12264 with singleton 1013 four-roots 39 first 68 first partitions 717 first resolutions 219 failed@38=219 EXCLUDED
+413282587 case 125 partitions 12297 with singleton 1019 four-roots 39 first 68 first partitions 701 first resolutions 176 failed@38=176 EXCLUDED
+413282587 case 126 partitions 12327 with singleton 1084 four-roots 39 first 68 first partitions 693 first resolutions 147 failed@38=147 EXCLUDED
+413282587 case 127 partitions 12310 with singleton 1106 four-roots 39 first 68 first partitions 711 first resolutions 361 failed@125=361 EXCLUDED
+413282587 case 128 partitions 12250 with singleton 1046 four-roots 39 first 68 first partitions 709 first resolutions 273 failed@125=273 EXCLUDED
+413282587 case 129 partitions 12299 with singleton 1053 four-roots 39 first 125 first partitions 732 first resolutions 263 failed@68=263 EXCLUDED
+413282587 case 130 partitions 12302 with singleton 1083 four-roots 39 first 68 first partitions 726 first resolutions 448 failed@125=448 EXCLUDED
+413282587 case 131 partitions 12333 with singleton 1078 four-roots 39 first 68 first partitions 725 first resolutions 331 failed@125=331 EXCLUDED
+413282587 case 132 partitions 12396 with singleton 1168 four-roots 39 first 68 first partitions 702 first resolutions 324 failed@125=324 EXCLUDED
+413282587 case 133 partitions 12338 with singleton 1088 four-roots 39 first 68 first partitions 682 first resolutions 117 failed@111=117 EXCLUDED
+413282587 case 134 partitions 12239 with singleton 1011 four-roots 39 first 111 first partitions 706 first resolutions 223 failed@68=223 EXCLUDED
+413282587 case 135 partitions 12294 with singleton 1049 four-roots 39 first 68 first partitions 705 first resolutions 126 failed@111=126 EXCLUDED
+413282587 case 136 partitions 12224 with singleton 1041 four-roots 39 first 68 first partitions 701 first resolutions 141 failed@111=141 EXCLUDED
+413282587 case 137 partitions 12281 with singleton 1029 four-roots 39 first 111 first partitions 698 first resolutions 211 failed@68=211 EXCLUDED
+413282587 case 138 partitions 12298 with singleton 1009 four-roots 39 first 111 first partitions 697 first resolutions 179 failed@38=179 EXCLUDED
+413282587 case 139 partitions 12274 with singleton 995 four-roots 39 first 111 first partitions 726 first resolutions 332 failed@68=332 EXCLUDED
+413282587 case 140 partitions 12239 with singleton 1014 four-roots 39 first 68 first partitions 721 first resolutions 288 failed@111=288 EXCLUDED
+413282587 case 141 partitions 12213 with singleton 1025 four-roots 39 first 38 first partitions 724 first resolutions 340 failed@104=340 EXCLUDED
+413282587 case 142 partitions 12366 with singleton 1076 four-roots 39 first 38 first partitions 717 first resolutions 269 failed@104=269 EXCLUDED
+413282587 case 143 partitions 12216 with singleton 1052 four-roots 39 first 38 first partitions 733 first resolutions 600 failed@104=600 EXCLUDED
+413282587 case 144 partitions 12332 with singleton 1047 four-roots 39 first 38 first partitions 714 first resolutions 266 failed@104=266 EXCLUDED
+413282587 case 145 partitions 12242 with singleton 1013 four-roots 39 first 104 first partitions 751 first resolutions 562 failed@38=562 EXCLUDED
+413282587 case 146 partitions 12201 with singleton 1007 four-roots 39 first 122 first partitions 723 first resolutions 326 failed@104=326 EXCLUDED
+413282587 case 147 partitions 12278 with singleton 1083 four-roots 39 first 104 first partitions 736 first resolutions 410 failed@122=410 EXCLUDED
+413282587 case 148 partitions 12267 with singleton 1065 four-roots 39 first 38 first partitions 747 first resolutions 761 failed@104=761 EXCLUDED
+413282587 case 149 partitions 12238 with singleton 1055 four-roots 39 first 122 first partitions 728 first resolutions 388 failed@104=388 EXCLUDED
+413282587 case 150 partitions 12192 with singleton 1018 four-roots 39 first 104 first partitions 719 first resolutions 328 failed@38=328 EXCLUDED
+413282587 case 151 partitions 12266 with singleton 1016 four-roots 39 first 104 first partitions 745 first resolutions 663 failed@38=663 EXCLUDED
+413282587 case 152 partitions 12235 with singleton 1052 four-roots 39 first 88 first partitions 724 first resolutions 312 failed@104=312 EXCLUDED
+413282587 case 153 partitions 12222 with singleton 1016 four-roots 39 first 104 first partitions 721 first resolutions 390 failed@88=390 EXCLUDED
+413282587 case 154 partitions 12207 with singleton 1018 four-roots 39 first 104 first partitions 720 first resolutions 328 failed@88=328 EXCLUDED
+413282587 case 155 partitions 12264 with singleton 1015 four-roots 39 first 38 first partitions 717 first resolutions 428 failed@122=428 EXCLUDED
+413282587 case 156 partitions 12278 with singleton 1056 four-roots 39 first 38 first partitions 748 first resolutions 809 failed@104=809 EXCLUDED
+413282587 case 157 partitions 12220 with singleton 1054 four-roots 39 first 38 first partitions 722 first resolutions 456 failed@125=456 EXCLUDED
+413282587 case 158 partitions 12156 with singleton 1056 four-roots 39 first 125 first partitions 731 first resolutions 460 failed@38=460 EXCLUDED
+413282587 case 159 partitions 12152 with singleton 1047 four-roots 39 first 38 first partitions 725 first resolutions 556 failed@125=556 EXCLUDED
+413282587 case 160 partitions 12135 with singleton 1061 four-roots 39 first 125 first partitions 733 first resolutions 458 failed@38=458 EXCLUDED
+413282587 case 161 partitions 12206 with singleton 994 four-roots 39 first 38 first partitions 724 first resolutions 371 failed@103=371 EXCLUDED
+413282587 case 162 partitions 12279 with singleton 992 four-roots 39 first 38 first partitions 734 first resolutions 359 failed@103=359 EXCLUDED
+413282587 case 163 partitions 12170 with singleton 1055 four-roots 39 first 103 first partitions 727 first resolutions 305 failed@88=305 EXCLUDED
+413282587 case 164 partitions 12232 with singleton 1015 four-roots 39 first 103 first partitions 744 first resolutions 520 failed@38=520 EXCLUDED
+413282587 case 165 partitions 12255 with singleton 978 four-roots 39 first 38 first partitions 715 first resolutions 303 failed@88=303 EXCLUDED
+413282587 case 166 partitions 12325 with singleton 1049 four-roots 39 first 68 first partitions 707 first resolutions 172 failed@38=172 EXCLUDED
+413282587 case 167 partitions 12262 with singleton 990 four-roots 39 first 68 first partitions 738 first resolutions 358 failed@38=358 EXCLUDED
+413282587 case 168 partitions 12288 with singleton 1056 four-roots 39 first 68 first partitions 711 first resolutions 239 failed@125=239 EXCLUDED
+413282587 case 169 partitions 12241 with singleton 1030 four-roots 39 first 68 first partitions 722 first resolutions 248 failed@38=248 EXCLUDED
+413282587 case 170 partitions 12308 with singleton 1123 four-roots 39 first 68 first partitions 705 first resolutions 188 failed@125=188 EXCLUDED
+413282587 case 171 partitions 12267 with singleton 1040 four-roots 39 first 38 first partitions 703 first resolutions 264 failed@104=264 EXCLUDED
+413282587 case 172 partitions 12209 with singleton 1031 four-roots 39 first 38 first partitions 732 first resolutions 576 failed@104=576 EXCLUDED
+413282587 case 173 partitions 12231 with singleton 1003 four-roots 39 first 38 first partitions 718 first resolutions 258 failed@104=258 EXCLUDED
+413282587 case 174 partitions 12205 with singleton 1011 four-roots 39 first 104 first partitions 717 first resolutions 261 failed@38=261 EXCLUDED
+413282587 case 175 partitions 12271 with singleton 975 four-roots 39 first 111 first partitions 698 first resolutions 248 failed@38=248 EXCLUDED
+413282587 case 176 partitions 12266 with singleton 1028 four-roots 39 first 64 first partitions 716 first resolutions 343 failed@111=343 EXCLUDED
+413282587 case 177 partitions 12227 with singleton 987 four-roots 39 first 111 first partitions 706 first resolutions 230 failed@38=230 EXCLUDED
+413282587 case 178 partitions 12219 with singleton 1011 four-roots 39 first 64 first partitions 727 first resolutions 369 failed@38=369 EXCLUDED
+413282587 case 179 partitions 12300 with singleton 1043 four-roots 39 first 111 first partitions 694 first resolutions 232 failed@64=232 EXCLUDED
+413282587 case 180 partitions 12429 with singleton 1132 four-roots 39 first 111 first partitions 718 first resolutions 463 failed@64=463 EXCLUDED
+413282587 case 181 partitions 12213 with singleton 1027 four-roots 39 first 111 first partitions 714 first resolutions 217 failed@64=217 EXCLUDED
+413282587 case 182 partitions 12308 with singleton 1065 four-roots 39 first 64 first partitions 751 first resolutions 658 failed@111=658 EXCLUDED
+413282587 case 183 partitions 12261 with singleton 1045 four-roots 39 first 64 first partitions 718 first resolutions 337 failed@76=337 EXCLUDED
+413282587 case 184 partitions 12317 with singleton 1074 four-roots 39 first 64 first partitions 714 first resolutions 397 failed@76=397 EXCLUDED
+413282587 case 185 partitions 12216 with singleton 1020 four-roots 39 first 64 first partitions 705 first resolutions 257 failed@76=257 EXCLUDED
+413282587 case 186 partitions 12285 with singleton 1021 four-roots 39 first 76 first partitions 717 first resolutions 354 failed@64=354 EXCLUDED
+413282587 case 187 partitions 12300 with singleton 1065 four-roots 39 first 112 first partitions 706 first resolutions 217 failed@64=217 EXCLUDED
+413282587 case 188 partitions 12138 with singleton 1020 four-roots 39 first 64 first partitions 728 first resolutions 492 failed@112=492 EXCLUDED
+413282587 case 189 partitions 12244 with singleton 1009 four-roots 39 first 112 first partitions 710 first resolutions 221 failed@64=221 EXCLUDED
+413282587 case 190 partitions 12251 with singleton 1036 four-roots 39 first 76 first partitions 711 first resolutions 254 failed@64=254 EXCLUDED
+413282587 case 191 partitions 12325 with singleton 1072 four-roots 39 first 76 first partitions 712 first resolutions 457 failed@64=457 EXCLUDED
+413282587 case 192 partitions 12182 with singleton 1016 four-roots 39 first 76 first partitions 723 first resolutions 323 failed@64=323 EXCLUDED
+413282587 case 193 partitions 12347 with singleton 1048 four-roots 39 first 76 first partitions 689 first resolutions 180 failed@125=180 EXCLUDED
+413282587 case 194 partitions 12287 with singleton 1017 four-roots 39 first 112 first partitions 710 first resolutions 278 failed@76=278 EXCLUDED
+413282587 case 195 partitions 12237 with singleton 1012 four-roots 39 first 76 first partitions 705 first resolutions 197 failed@64=197 EXCLUDED
+413282587 case 196 partitions 12265 with singleton 996 four-roots 39 first 112 first partitions 705 first resolutions 207 failed@76=207 EXCLUDED
+413282587 case 197 partitions 12239 with singleton 1015 four-roots 39 first 122 first partitions 702 first resolutions 169 failed@103=169 EXCLUDED
+413282587 case 198 partitions 12234 with singleton 1017 four-roots 39 first 103 first partitions 706 first resolutions 226 failed@122=226 EXCLUDED
+413282587 case 199 partitions 12321 with singleton 1039 four-roots 39 first 122 first partitions 697 first resolutions 173 failed@103=173 EXCLUDED
+413282587 case 200 partitions 12233 with singleton 1006 four-roots 39 first 122 first partitions 718 first resolutions 252 failed@103=252 EXCLUDED
+413282587 case 201 partitions 12255 with singleton 1006 four-roots 39 first 76 first partitions 718 first resolutions 298 failed@103=298 EXCLUDED
+413282587 case 202 partitions 12332 with singleton 1000 four-roots 39 first 122 first partitions 717 first resolutions 341 failed@103=341 EXCLUDED
+413282587 case 203 partitions 12361 with singleton 1035 four-roots 39 first 63 first partitions 774 first resolutions 986 failed@76=986 EXCLUDED
+413282587 case 204 partitions 12246 with singleton 1025 four-roots 39 first 76 first partitions 724 first resolutions 326 failed@125=326 EXCLUDED
+413282587 case 205 partitions 12377 with singleton 1075 four-roots 39 first 76 first partitions 732 first resolutions 743 failed@63=743 EXCLUDED
+413282587 case 206 partitions 12220 with singleton 1031 four-roots 39 first 76 first partitions 707 first resolutions 326 failed@125=326 EXCLUDED
+413282587 case 207 partitions 12264 with singleton 990 four-roots 39 first 98 first partitions 714 first resolutions 220 failed@108=220 EXCLUDED
+413282587 case 208 partitions 12301 with singleton 1000 four-roots 39 first 76 first partitions 729 first resolutions 319 failed@98=319 EXCLUDED
+413282587 case 209 partitions 12234 with singleton 1017 four-roots 39 first 76 first partitions 689 first resolutions 132 failed@63=132 EXCLUDED
+413282587 case 210 partitions 12285 with singleton 1082 four-roots 39 first 76 first partitions 691 first resolutions 324 failed@63=324 EXCLUDED
+413282587 case 211 partitions 12175 with singleton 1008 four-roots 39 first 76 first partitions 679 first resolutions 158 failed@63=158 EXCLUDED
+413282587 case 212 partitions 12300 with singleton 1014 four-roots 39 first 98 first partitions 707 first resolutions 249 failed@76=249 EXCLUDED
+413282587 case 213 partitions 12380 with singleton 1055 four-roots 39 first 76 first partitions 690 first resolutions 159 failed@98=159 EXCLUDED
+413282587 case 214 partitions 12184 with singleton 1007 four-roots 39 first 76 first partitions 718 first resolutions 295 failed@98=295 EXCLUDED
+413282587 case 215 partitions 12270 with singleton 1015 four-roots 39 first 76 first partitions 709 first resolutions 204 failed@98=204 EXCLUDED
+413282587 case 216 partitions 12256 with singleton 1036 four-roots 39 first 63 first partitions 714 first resolutions 402 failed@112=402 EXCLUDED
+413282587 case 217 partitions 12180 with singleton 982 four-roots 39 first 63 first partitions 709 first resolutions 278 failed@76=278 EXCLUDED
+413282587 case 218 partitions 12205 with singleton 1003 four-roots 39 first 76 first partitions 687 first resolutions 185 failed@63=185 EXCLUDED
+413282587 case 219 partitions 12164 with singleton 986 four-roots 39 first 76 first partitions 690 first resolutions 193 failed@98=193 EXCLUDED
+413282587 case 220 partitions 12270 with singleton 1050 four-roots 39 first 76 first partitions 676 first resolutions 139 failed@98=139 EXCLUDED
+413282587 case 221 partitions 12216 with singleton 1011 four-roots 39 first 63 first partitions 737 first resolutions 586 failed@125=586 EXCLUDED
+413282587 case 222 partitions 12284 with singleton 1016 four-roots 39 first 108 first partitions 734 first resolutions 419 failed@122=419 EXCLUDED
+413282587 case 223 partitions 12327 with singleton 1015 four-roots 39 first 122 first partitions 715 first resolutions 267 failed@108=267 EXCLUDED
+413282587 case 224 partitions 12312 with singleton 1030 four-roots 39 first 76 first partitions 715 first resolutions 316 failed@64=316 EXCLUDED
+413282587 case 225 partitions 12362 with singleton 1072 four-roots 39 first 76 first partitions 694 first resolutions 189 failed@112=189 EXCLUDED
+413282587 case 226 partitions 12367 with singleton 1056 four-roots 39 first 76 first partitions 686 first resolutions 174 failed@122=174 EXCLUDED
+excluded counts 103 227

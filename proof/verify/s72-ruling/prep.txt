@@ -1,0 +1,7 @@
+deleted lines [0, 47, 121] unrestricted partitions 65040 originals 12
+anchor 72 positions [12, 15, 29, 34] rows 1917 disjoint 78
+anchor 40 positions [10, 19, 25, 31] rows 1872 disjoint 78
+anchor 42 positions [11, 20, 27, 31] rows 1872 disjoint 78
+anchor 43 positions [7, 16, 28, 31] rows 1872 disjoint 78
+anchor 44 positions [9, 18, 29, 31] rows 1833 disjoint 78
+anchor 5 positions [5, 9, 10] rows 4235 disjoint 90

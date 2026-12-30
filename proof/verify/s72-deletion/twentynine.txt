@@ -1,0 +1,9 @@
+geometry 4311756567 8191 4311752768 visible directions [3, 5, 6, 7, 12]
+pair 59223 1 8 3 30
+geometry 4311754047 8191 4311752768 visible directions [6, 7, 9, 11, 12]
+pair 8598333271 1 8 3 30
+pair 4311753151 7 8 3 30
+pair 144847131 23 27 3 30
+geometry 2238839 8191 2236420 visible directions [3, 7, 9, 10, 12]
+geometry 4311757215 8191 4311752768 visible directions [5, 6, 9, 10, 11]
+Counter({'zero': 350, 'repeat': 43, 'geometry': 4, 'lift': 4, 'affine': 1})

@@ -1,0 +1,4 @@
+209871167 quadratic (1, 0, 0, 2, 1, 0, 2, 1, 2, 1) sides 2 ten 54 all 0
+209871167 quadratic (1, 0, 0, 2, 1, 0, 2, 1, 2, 1) sides 3 ten 18 all 0
+343882738459 quadratic (1, 1, 0, 0, 0, 2, 2, 1, 1, 1) sides 2 ten 54 all 0
+343882738459 quadratic (1, 1, 0, 0, 0, 2, 2, 1, 1, 1) sides 3 ten 18 all 0

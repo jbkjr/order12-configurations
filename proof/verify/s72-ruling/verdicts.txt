@@ -1,0 +1,7 @@
+first 72 resolutions 1359357 nodes 5872335
+next 40 slots 9 candidates 1872 before 1359357 after 10834 nodes 19022640
+next 42 slots 9 candidates 1872 before 10834 after 326 nodes 158061
+next 43 slots 9 candidates 1872 before 326 after 47 nodes 5003
+next 44 slots 9 candidates 1833 before 47 after 19 nodes 819
+next 5 slots 10 candidates 4235 before 19 after 0 nodes 815
+EXCLUDED

@@ -1,0 +1,96 @@
+exact-cover and paired-root positive and negative controls passed
+representative 0 partitions 7201 with singleton 2175 four-roots 38 first 42 first partitions 227 first resolutions 0 EXCLUDED
+representative 1 partitions 7305 with singleton 2242 four-roots 38 first 125 first partitions 239 first resolutions 0 EXCLUDED
+representative 2 partitions 6300 with singleton 2043 four-roots 38 first 42 first partitions 417 first resolutions 4 failed@20=4 EXCLUDED
+representative 3 partitions 7432 with singleton 2744 four-roots 38 first 69 first partitions 443 first resolutions 13 failed@87=13 EXCLUDED
+representative 4 partitions 6289 with singleton 2079 four-roots 38 first 88 first partitions 415 first resolutions 0 EXCLUDED
+representative 5 partitions 6209 with singleton 2070 four-roots 38 first 125 first partitions 409 first resolutions 1 failed@88=1 EXCLUDED
+representative 6 partitions 7312 with singleton 2271 four-roots 38 first 20 first partitions 259 first resolutions 0 EXCLUDED
+representative 7 partitions 6484 with singleton 3294 four-roots 33 first 71 first partitions 250 first resolutions 1 failed@43=1 EXCLUDED
+representative 8 partitions 6492 with singleton 3648 four-roots 33 first 51 first partitions 248 first resolutions 0 EXCLUDED
+representative 9 partitions 5932 with singleton 3098 four-roots 33 first 116 first partitions 350 first resolutions 1 failed@92=1 EXCLUDED
+representative 10 partitions 7432 with singleton 4296 four-roots 33 first 79 first partitions 500 first resolutions 52 failed@101=52 EXCLUDED
+representative 12 partitions 5940 with singleton 3128 four-roots 33 first 51 first partitions 348 first resolutions 0 EXCLUDED
+representative 14 partitions 7317 with singleton 2645 four-roots 38 first 119 first partitions 440 first resolutions 4 failed@75=4 EXCLUDED
+representative 15 partitions 6330 with singleton 1963 four-roots 38 first 24 first partitions 402 first resolutions 0 EXCLUDED
+representative 16 partitions 7303 with singleton 2098 four-roots 38 first 117 first partitions 251 first resolutions 0 EXCLUDED
+representative 17 partitions 6245 with singleton 1958 four-roots 38 first 97 first partitions 419 first resolutions 4 failed@117=4 EXCLUDED
+representative 18 partitions 7330 with singleton 2180 four-roots 38 first 24 first partitions 228 first resolutions 0 EXCLUDED
+representative 19 partitions 7388 with singleton 2223 four-roots 38 first 112 first partitions 270 first resolutions 0 EXCLUDED
+representative 20 partitions 6311 with singleton 1985 four-roots 38 first 24 first partitions 427 first resolutions 0 EXCLUDED
+representative 21 partitions 7055 with singleton 2194 four-roots 37 first 41 first partitions 238 first resolutions 0 EXCLUDED
+representative 22 partitions 7131 with singleton 2284 four-roots 37 first 124 first partitions 252 first resolutions 0 EXCLUDED
+representative 23 partitions 6447 with singleton 2044 four-roots 37 first 24 first partitions 339 first resolutions 0 EXCLUDED
+representative 24 partitions 8028 with singleton 2948 four-roots 37 first 31 first partitions 510 first resolutions 1 failed@76=1 EXCLUDED
+representative 25 partitions 6438 with singleton 2060 four-roots 37 first 41 first partitions 372 first resolutions 0 EXCLUDED
+representative 26 partitions 6408 with singleton 2052 four-roots 37 first 124 first partitions 365 first resolutions 0 EXCLUDED
+representative 27 partitions 7258 with singleton 2222 four-roots 37 first 24 first partitions 214 first resolutions 0 EXCLUDED
+representative 28 partitions 7349 with singleton 2242 four-roots 37 first 44 first partitions 266 first resolutions 0 EXCLUDED
+representative 29 partitions 7361 with singleton 2260 four-roots 37 first 124 first partitions 312 first resolutions 0 EXCLUDED
+representative 30 partitions 6711 with singleton 2060 four-roots 37 first 36 first partitions 391 first resolutions 382 failed@87=382 EXCLUDED
+representative 33 partitions 6687 with singleton 2048 four-roots 37 first 35 first partitions 386 first resolutions 432 failed@45=432 EXCLUDED
+representative 34 partitions 8217 with singleton 2898 four-roots 37 first 36 first partitions 462 first resolutions 0 EXCLUDED
+representative 35 partitions 7066 with singleton 2868 four-roots 37 first 119 first partitions 422 first resolutions 0 EXCLUDED
+representative 36 partitions 6400 with singleton 2328 four-roots 37 first 119 first partitions 414 first resolutions 0 EXCLUDED
+representative 37 partitions 6418 with singleton 2264 four-roots 37 first 25 first partitions 377 first resolutions 0 EXCLUDED
+representative 38 partitions 7092 with singleton 2416 four-roots 37 first 25 first partitions 251 first resolutions 0 EXCLUDED
+representative 39 partitions 7826 with singleton 2756 four-roots 37 first 69 first partitions 474 first resolutions 0 EXCLUDED
+representative 40 partitions 7100 with singleton 2420 four-roots 37 first 13 first partitions 282 first resolutions 0 EXCLUDED
+representative 41 partitions 6462 with singleton 2268 four-roots 37 first 13 first partitions 396 first resolutions 0 EXCLUDED
+representative 42 partitions 6948 with singleton 2080 four-roots 37 first 99 first partitions 236 first resolutions 0 EXCLUDED
+representative 43 partitions 6794 with singleton 2458 four-roots 37 first 86 first partitions 380 first resolutions 0 EXCLUDED
+representative 44 partitions 5909 with singleton 1798 four-roots 37 first 54 first partitions 350 first resolutions 0 EXCLUDED
+representative 45 partitions 7109 with singleton 2123 four-roots 37 first 69 first partitions 198 first resolutions 0 EXCLUDED
+representative 46 partitions 5938 with singleton 1783 four-roots 37 first 54 first partitions 394 first resolutions 0 EXCLUDED
+representative 47 partitions 5910 with singleton 1783 four-roots 37 first 69 first partitions 379 first resolutions 0 EXCLUDED
+representative 48 partitions 7085 with singleton 2195 four-roots 37 first 20 first partitions 210 first resolutions 0 EXCLUDED
+representative 49 partitions 7312 with singleton 2288 four-roots 37 first 21 first partitions 335 first resolutions 1 failed@32=1 EXCLUDED
+representative 50 partitions 7180 with singleton 2272 four-roots 37 first 109 first partitions 297 first resolutions 1 failed@112=1 EXCLUDED
+representative 51 partitions 6620 with singleton 2132 four-roots 37 first 116 first partitions 402 first resolutions 2 failed@96=2 EXCLUDED
+representative 54 partitions 6568 with singleton 2108 four-roots 37 first 115 first partitions 406 first resolutions 442 failed@21=442 EXCLUDED
+representative 55 partitions 7940 with singleton 3140 four-roots 37 first 115 first partitions 442 first resolutions 0 EXCLUDED
+representative 56 partitions 13764 with singleton 1128 four-roots 39 first 23 first partitions 834 first resolutions 297 failed@42=297 EXCLUDED
+representative 58 partitions 13980 with singleton 1392 four-roots 39 first 37 first partitions 956 first resolutions 4732 failed@64=4732 EXCLUDED
+representative 62 partitions 15120 with singleton 1944 four-roots 39 first 13 first partitions 1060 first resolutions 175442 failed@15=173248 failed@23=1998 failed@29=166 failed@37=30 EXCLUDED
+representative 63 partitions 7369 with singleton 2250 four-roots 37 first 25 first partitions 248 first resolutions 0 EXCLUDED
+representative 64 partitions 6594 with singleton 1989 four-roots 37 first 124 first partitions 387 first resolutions 0 EXCLUDED
+representative 65 partitions 7340 with singleton 2189 four-roots 37 first 14 first partitions 265 first resolutions 0 EXCLUDED
+representative 66 partitions 6494 with singleton 1947 four-roots 37 first 96 first partitions 403 first resolutions 531 failed@68=531 EXCLUDED
+representative 67 partitions 7356 with singleton 2291 four-roots 37 first 124 first partitions 244 first resolutions 0 EXCLUDED
+representative 68 partitions 7717 with singleton 2656 four-roots 37 first 49 first partitions 458 first resolutions 1 failed@82=1 EXCLUDED
+representative 69 partitions 6515 with singleton 1958 four-roots 37 first 25 first partitions 380 first resolutions 0 EXCLUDED
+representative 70 partitions 10248 with singleton 4698 four-roots 33 first 63 first partitions 498 first resolutions 0 EXCLUDED
+representative 71 partitions 10218 with singleton 4716 four-roots 33 first 11 first partitions 552 first resolutions 0 EXCLUDED
+representative 72 partitions 10164 with singleton 4830 four-roots 33 first 63 first partitions 648 first resolutions 3915 failed@82=3915 EXCLUDED
+representative 74 partitions 6757 with singleton 1970 four-roots 37 first 120 first partitions 387 first resolutions 0 EXCLUDED
+representative 75 partitions 7399 with singleton 2160 four-roots 37 first 43 first partitions 286 first resolutions 0 EXCLUDED
+representative 76 partitions 6711 with singleton 1964 four-roots 37 first 30 first partitions 434 first resolutions 0 EXCLUDED
+representative 77 partitions 7389 with singleton 2178 four-roots 37 first 30 first partitions 327 first resolutions 0 EXCLUDED
+representative 86 partitions 10179 with singleton 3492 four-roots 37 first 71 first partitions 724 first resolutions 63666 failed@81=61596 failed@48=2054 failed@67=16 EXCLUDED
+representative 88 partitions 7559 with singleton 2103 four-roots 38 first 108 first partitions 318 first resolutions 0 EXCLUDED
+representative 89 partitions 7555 with singleton 2152 four-roots 38 first 89 first partitions 310 first resolutions 0 EXCLUDED
+representative 90 partitions 6918 with singleton 1987 four-roots 38 first 55 first partitions 394 first resolutions 0 EXCLUDED
+representative 91 partitions 7686 with singleton 2112 four-roots 38 first 55 first partitions 288 first resolutions 0 EXCLUDED
+representative 92 partitions 6879 with singleton 1993 four-roots 38 first 83 first partitions 424 first resolutions 450 failed@89=450 EXCLUDED
+representative 93 partitions 6835 with singleton 1992 four-roots 38 first 83 first partitions 423 first resolutions 475 failed@121=475 EXCLUDED
+representative 94 partitions 8284 with singleton 2845 four-roots 38 first 105 first partitions 512 first resolutions 8 failed@83=8 EXCLUDED
+representative 95 partitions 13680 with singleton 1116 four-roots 39 first 54 first partitions 820 first resolutions 1133 failed@59=1133 EXCLUDED
+representative 96 partitions 13632 with singleton 1308 four-roots 39 first 54 first partitions 933 first resolutions 11200 failed@59=11200 EXCLUDED
+representative 97 partitions 13716 with singleton 1128 four-roots 39 first 42 first partitions 810 first resolutions 1692 failed@110=1692 EXCLUDED
+representative 102 partitions 12800 with singleton 1416 four-roots 39 first 65 first partitions 842 first resolutions 2525 failed@69=2525 EXCLUDED
+representative 103 partitions 13608 with singleton 1608 four-roots 39 first 42 first partitions 920 first resolutions 9430 failed@58=9425 failed@61=5 EXCLUDED
+representative 105 partitions 13106 with singleton 1518 four-roots 39 first 120 first partitions 696 first resolutions 848 failed@39=848 EXCLUDED
+representative 106 partitions 12682 with singleton 1430 four-roots 39 first 21 first partitions 780 first resolutions 1231 failed@31=1231 EXCLUDED
+representative 108 partitions 12962 with singleton 1486 four-roots 39 first 21 first partitions 671 first resolutions 174 failed@30=174 EXCLUDED
+representative 117 partitions 13632 with singleton 1308 four-roots 39 first 61 first partitions 928 first resolutions 5948 failed@84=5948 EXCLUDED
+representative 118 partitions 13464 with singleton 984 four-roots 39 first 53 first partitions 784 first resolutions 258 failed@57=258 EXCLUDED
+representative 119 partitions 13212 with singleton 1032 four-roots 39 first 53 first partitions 887 first resolutions 2427 failed@57=2427 EXCLUDED
+representative 122 partitions 13164 with singleton 984 four-roots 39 first 53 first partitions 854 first resolutions 2120 failed@57=2120 EXCLUDED
+representative 124 partitions 7541 with singleton 2122 four-roots 38 first 73 first partitions 291 first resolutions 0 EXCLUDED
+representative 125 partitions 7465 with singleton 2125 four-roots 38 first 58 first partitions 264 first resolutions 0 EXCLUDED
+representative 126 partitions 6776 with singleton 1937 four-roots 38 first 45 first partitions 439 first resolutions 516 failed@66=516 EXCLUDED
+representative 127 partitions 7494 with singleton 2121 four-roots 38 first 125 first partitions 296 first resolutions 0 EXCLUDED
+representative 128 partitions 6721 with singleton 1907 four-roots 38 first 48 first partitions 388 first resolutions 2 failed@42=2 EXCLUDED
+representative 129 partitions 6735 with singleton 1908 four-roots 38 first 73 first partitions 407 first resolutions 1 failed@45=1 EXCLUDED
+representative 130 partitions 8184 with singleton 2624 four-roots 38 first 45 first partitions 513 first resolutions 27 failed@50=27 EXCLUDED
+checked 94 representatives

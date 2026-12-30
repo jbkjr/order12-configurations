@@ -1,0 +1,39 @@
+size checked zero repeated unopposed isolated
+4 1 1 0 0 0
+5 36 36 0 0 0
+6 630 630 0 0 0
+7 7140 7140 0 0 0
+8 58905 58772 130 3 0
+9 376992 375224 1756 12 0
+10 1947792 1922484 24344 196 768
+11 8347680 7961856 377888 2568 5368
+total_checked=10739176
+control mask=8211 nullity=0 kernel_words=1 status=0
+control mask=17448313087 nullity=3 kernel_words=27 status=1 opposite_pairs= 7,13 7,28 7,34
+control mask=4311754519 nullity=2 kernel_words=9 status=2 opposite_pairs= 0,10 1,8 4,9
+control mask=59223 nullity=3 kernel_words=27 status=2 opposite_pairs= 1,8 2,6 4,9
+quadratics mask=59223 pair=1,8 constraints_rank=7 nullity=3 count=27 equal_nonzero_count=18 support_size=30 support_mask=1099511568778 outside_support=58997
+orbit mask=59223 ordered_bases=4752 projective_maps=38016 distinct_images=1056 images_outside_census=0
+control mask=8598333271 nullity=3 kernel_words=27 status=2 opposite_pairs= 1,8
+quadratics mask=8598333271 pair=1,8 constraints_rank=7 nullity=3 count=27 equal_nonzero_count=18 support_size=30 support_mask=1090913294730 outside_support=8598333045
+orbit mask=8598333271 ordered_bases=4968 projective_maps=39744 distinct_images=552 images_outside_census=0
+control mask=4311753151 nullity=3 kernel_words=27 status=2 opposite_pairs= 7,8
+quadratics mask=4311753151 pair=7,8 constraints_rank=7 nullity=3 count=27 equal_nonzero_count=18 support_size=30 support_mask=1095199874944 outside_support=4311752831
+orbit mask=4311753151 ordered_bases=4968 projective_maps=39744 distinct_images=3312 images_outside_census=0
+control mask=144847131 nullity=3 kernel_words=27 status=2 opposite_pairs= 23,27
+quadratics mask=144847131 pair=23,27 constraints_rank=7 nullity=3 count=27 equal_nonzero_count=18 support_size=30 support_mask=1099509386976 outside_support=2240799
+orbit mask=144847131 ordered_bases=6048 projective_maps=48384 distinct_images=448 images_outside_census=0
+control mask=4311756567 nullity=3 kernel_words=27 status=2 opposite_pairs=
+geometry mask=4311756567 line=4311752768 visible_at_infinity= 3 5 6 7 12
+orbit mask=4311756567 ordered_bases=5184 projective_maps=41472 distinct_images=144 images_outside_census=0
+control mask=4311754047 nullity=3 kernel_words=27 status=2 opposite_pairs=
+geometry mask=4311754047 line=4311752768 visible_at_infinity= 6 7 9 11 12
+orbit mask=4311754047 ordered_bases=4896 projective_maps=39168 distinct_images=816 images_outside_census=0
+control mask=2238839 nullity=3 kernel_words=27 status=2 opposite_pairs=
+geometry mask=2238839 line=2236420 visible_at_infinity= 3 7 9 10 12
+orbit mask=2238839 ordered_bases=4536 projective_maps=36288 distinct_images=504 images_outside_census=0
+control mask=4311757215 nullity=3 kernel_words=27 status=2 opposite_pairs=
+geometry mask=4311757215 line=4311752768 visible_at_infinity= 5 6 9 10 11
+orbit mask=4311757215 ordered_bases=4968 projective_maps=39744 distinct_images=1104 images_outside_census=0
+survivors=7936 orbit_union=7936 census_only=0 orbit_only=0 images_shared_by_classes=0
+PASS

@@ -1,0 +1,5 @@
+Verified all 27 trace tables, 54 qualifying planes, three exceptional base and layer cases.
+base 113 layer options 6 6 6 1 accepted 36 distinct 36 degree failures 0
+base 1352 layer options 6 6 6 1 accepted 36 distinct 36 degree failures 0
+base 4674 layer options 6 6 6 1 accepted 36 distinct 36 degree failures 0
+PASS 108 tables 108 distinct within base-line cases

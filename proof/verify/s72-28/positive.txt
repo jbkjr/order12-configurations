@@ -1,0 +1,34 @@
+positive 17255653719 34 profile 1 0 8 4
+positive 17256440151 34 profile 0 2 7 4
+pencils 17256440151 (2, 0, 0, 0) (3, 0, 0, 0) (3, 0, 0, 0) (3, 0, 0, 0) (3, 0, 0, 0) (6, 0, 0, 0)
+positive 4311756631 13 profile 1 0 8 4
+residual 4311757279
+positive 343882736411 0 profile 0 2 7 4
+pencils 343882736411 (0, 2, 2, 0) (0, 1, 1, 0) (0, 1, 1, 0) (0, 1, 1, 0) (0, 1, 1, 0) (0, 2, 2, 0)
+positive 137994708759 2 profile 0 5 1 7
+residual 4311759263
+residual 25786802455
+residual 209871159
+positive 274928460055 1 profile 0 3 5 5
+residual 554126303519
+positive 4347406103 2 profile 0 5 1 7
+positive 274928656663 2 profile 0 5 1 7
+residual 4311755583
+positive 2709664023 2 profile 1 3 2 7
+positive 275020653015 2 profile 0 5 1 7
+positive 43234910615 1 profile 0 2 7 4
+pencils 43234910615 (0, 2, 2, 0) (0, 1, 1, 0) (0, 1, 1, 0) (0, 1, 1, 0) (0, 1, 1, 0) (0, 2, 2, 0)
+residual 2793546007
+residual 4311755135
+positive 4311754175 1 profile 2 1 3 7
+positive 283518329111 2 profile 0 5 1 7
+positive 283518198047 2 profile 1 3 2 7
+residual 103616111903
+positive 584400855319 0 profile 0 2 7 4
+pencils 584400855319 (0, 1, 1, 0) (0, 1, 1, 0) (0, 2, 2, 0) (0, 2, 2, 0) (0, 1, 1, 0) (0, 1, 1, 0)
+residual 8606773535
+residual 8598335319
+positive 346030219547 36 profile 1 0 8 4
+residual 4311754111
+residual 413282587
+Counter({'residual': 13, 'shape': 12, 'six': 4})

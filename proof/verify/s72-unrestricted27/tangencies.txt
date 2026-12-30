@@ -1,0 +1,5 @@
+17524875607 Counter({'placements': 162, 'secondary1': 161, 'possible': 6, 'none': 1})
+51648684375 Counter({'placements': 48, 'none': 48, 'possible': 25})
+43234976151 Counter({'possible': 6, 'placements': 2, 'none': 2})
+343884833563 Counter({'possible': 6, 'placements': 4, 'none': 4})
+Counter({'placements': 216, 'secondary1': 161, 'possible': 81, 'none': 55})

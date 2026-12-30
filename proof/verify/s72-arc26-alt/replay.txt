@@ -1,0 +1,3041 @@
+build/base.in: OK
+build/primary-reference.txt: OK
+mask 4311759359 named 117 meeting 123 menu 24667 first 36 covers 851660 first_nodes 6564312
+  anchor 48 851660->222790 nodes 85062906
+  anchor 84 222790->60148 nodes 22409039
+  anchor 54 60148->17116 nodes 6037905
+  anchor 71 17116->5128 nodes 1718708
+  anchor 40 5128->396 nodes 994920
+  anchor 107 396->30 nodes 80710
+  anchor 78 30->18 nodes 11192
+  anchor 68 18->6 nodes 8851
+  anchor 81 6->4 nodes 2249
+  anchor 94 4->2 nodes 2577
+  anchor 47 2->2 nodes 1467
+  residual 0 second 48 choices 1 survivors 0 third_limits 0
+  residual 1 second 48 choices 1 survivors 0 third_limits 0
+result 4311759359 primary 851660 pairwise 2 remaining 0 verdict excluded cpu 10.1791
+mask 59391 named 117 meeting 123 menu 23181 first 28 covers 1040490 first_nodes 7854456
+  anchor 92 1040490->342460 nodes 109517157
+  anchor 82 342460->113362 nodes 35288822
+  anchor 36 113362->7538 nodes 20831854
+  anchor 29 7538->639 nodes 1442982
+  anchor 46 639->137 nodes 131159
+  anchor 105 137->78 nodes 14975
+  anchor 45 78->66 nodes 21428
+  anchor 104 66->54 nodes 28266
+  anchor 81 54->51 nodes 19786
+  anchor 38 51->39 nodes 13624
+  anchor 94 39->39 nodes 13107
+  residual 0 second 36 choices 3 survivors 0 third_limits 0
+  residual 1 second 45 choices 1 survivors 0 third_limits 0
+  residual 2 second 29 choices 1 survivors 0 third_limits 0
+  residual 3 second 29 choices 1 survivors 0 third_limits 0
+  residual 4 second 82 choices 1 survivors 0 third_limits 0
+  residual 5 second 45 choices 1 survivors 0 third_limits 0
+  residual 6 second 92 choices 1 survivors 0 third_limits 0
+  residual 7 second 29 choices 1 survivors 0 third_limits 0
+  residual 8 second 36 choices 1 survivors 0 third_limits 0
+  residual 9 second 82 choices 1 survivors 0 third_limits 0
+  residual 10 second 36 choices 1 survivors 0 third_limits 0
+  residual 11 second 104 choices 2 survivors 0 third_limits 0
+  residual 12 second 36 choices 1 survivors 0 third_limits 0
+  residual 13 second 36 choices 1 survivors 0 third_limits 0
+  residual 14 second 92 choices 1 survivors 0 third_limits 0
+  residual 15 second 104 choices 2 survivors 0 third_limits 0
+  residual 16 second 82 choices 1 survivors 0 third_limits 0
+  residual 17 second 82 choices 1 survivors 0 third_limits 0
+  residual 18 second 104 choices 2 survivors 0 third_limits 0
+  residual 19 second 92 choices 1 survivors 0 third_limits 0
+  residual 20 second 92 choices 1 survivors 0 third_limits 0
+  residual 21 second 29 choices 1 survivors 0 third_limits 0
+  residual 22 second 36 choices 1 survivors 0 third_limits 0
+  residual 23 second 36 choices 3 survivors 0 third_limits 0
+  residual 24 second 45 choices 1 survivors 0 third_limits 0
+  residual 25 second 36 choices 1 survivors 0 third_limits 0
+  residual 26 second 45 choices 1 survivors 0 third_limits 0
+  residual 27 second 36 choices 1 survivors 0 third_limits 0
+  residual 28 second 36 choices 3 survivors 0 third_limits 0
+  residual 29 second 45 choices 1 survivors 0 third_limits 0
+  residual 30 second 45 choices 1 survivors 0 third_limits 0
+  residual 31 second 36 choices 1 survivors 0 third_limits 0
+  residual 32 second 82 choices 1 survivors 0 third_limits 0
+  residual 33 second 45 choices 1 survivors 0 third_limits 0
+  residual 34 second 45 choices 1 survivors 0 third_limits 0
+  residual 35 second 45 choices 1 survivors 0 third_limits 0
+  residual 36 second 36 choices 1 survivors 0 third_limits 0
+  residual 37 second 92 choices 1 survivors 0 third_limits 0
+  residual 38 second 36 choices 1 survivors 0 third_limits 0
+result 59391 primary 1040490 pairwise 39 remaining 0 verdict excluded cpu 14.2011
+mask 4311759807 named 117 meeting 124 menu 22754 first 56 covers 532230 first_nodes 4635034
+  anchor 36 532230->114240 nodes 45043944
+  anchor 94 114240->26412 nodes 9699950
+  anchor 78 26412->7296 nodes 2261516
+  anchor 81 7296->2178 nodes 653496
+  anchor 68 2178->924 nodes 182210
+  anchor 47 924->630 nodes 65783
+  anchor 110 630->468 nodes 212363
+  anchor 87 468->282 nodes 330180
+  anchor 73 282->192 nodes 205337
+  anchor 43 192->168 nodes 101458
+  anchor 100 168->144 nodes 97216
+  anchor 66 144->126 nodes 72414
+  anchor 35 126->108 nodes 69111
+  residual 0 second 36 choices 1 survivors 0 third_limits 0
+  residual 1 second 36 choices 1 survivors 0 third_limits 0
+  residual 2 second 36 choices 1 survivors 0 third_limits 0
+  residual 3 second 36 choices 1 survivors 0 third_limits 0
+  residual 4 second 36 choices 1 survivors 0 third_limits 0
+  residual 5 second 36 choices 1 survivors 0 third_limits 0
+  residual 6 second 36 choices 1 survivors 0 third_limits 0
+  residual 7 second 36 choices 2 survivors 0 third_limits 0
+  residual 8 second 36 choices 1 survivors 0 third_limits 0
+  residual 9 second 36 choices 1 survivors 0 third_limits 0
+  residual 10 second 36 choices 1 survivors 0 third_limits 0
+  residual 11 second 36 choices 1 survivors 0 third_limits 0
+  residual 12 second 36 choices 1 survivors 0 third_limits 0
+  residual 13 second 94 choices 1 survivors 0 third_limits 0
+  residual 14 second 36 choices 2 survivors 0 third_limits 0
+  residual 15 second 36 choices 1 survivors 0 third_limits 0
+  residual 16 second 36 choices 1 survivors 0 third_limits 0
+  residual 17 second 36 choices 2 survivors 0 third_limits 0
+  residual 18 second 36 choices 1 survivors 0 third_limits 0
+  residual 19 second 36 choices 1 survivors 0 third_limits 0
+  residual 20 second 36 choices 1 survivors 0 third_limits 0
+  residual 21 second 36 choices 1 survivors 0 third_limits 0
+  residual 22 second 36 choices 1 survivors 0 third_limits 0
+  residual 23 second 36 choices 1 survivors 0 third_limits 0
+  residual 24 second 36 choices 2 survivors 0 third_limits 0
+  residual 25 second 36 choices 2 survivors 0 third_limits 0
+  residual 26 second 36 choices 1 survivors 0 third_limits 0
+  residual 27 second 36 choices 1 survivors 0 third_limits 0
+  residual 28 second 36 choices 1 survivors 0 third_limits 0
+  residual 29 second 36 choices 1 survivors 0 third_limits 0
+  residual 30 second 36 choices 1 survivors 0 third_limits 0
+  residual 31 second 94 choices 1 survivors 0 third_limits 0
+  residual 32 second 36 choices 1 survivors 0 third_limits 0
+  residual 33 second 36 choices 1 survivors 0 third_limits 0
+  residual 34 second 36 choices 1 survivors 0 third_limits 0
+  residual 35 second 36 choices 2 survivors 0 third_limits 0
+  residual 36 second 36 choices 1 survivors 0 third_limits 0
+  residual 37 second 36 choices 1 survivors 0 third_limits 0
+  residual 38 second 36 choices 1 survivors 0 third_limits 0
+  residual 39 second 36 choices 1 survivors 0 third_limits 0
+  residual 40 second 36 choices 1 survivors 0 third_limits 0
+  residual 41 second 36 choices 1 survivors 0 third_limits 0
+  residual 42 second 36 choices 1 survivors 0 third_limits 0
+  residual 43 second 36 choices 1 survivors 0 third_limits 0
+  residual 44 second 36 choices 1 survivors 0 third_limits 0
+  residual 45 second 36 choices 2 survivors 0 third_limits 0
+  residual 46 second 36 choices 2 survivors 0 third_limits 0
+  residual 47 second 36 choices 1 survivors 0 third_limits 0
+  residual 48 second 36 choices 1 survivors 0 third_limits 0
+  residual 49 second 36 choices 1 survivors 0 third_limits 0
+  residual 50 second 36 choices 1 survivors 0 third_limits 0
+  residual 51 second 94 choices 1 survivors 0 third_limits 0
+  residual 52 second 36 choices 1 survivors 0 third_limits 0
+  residual 53 second 36 choices 2 survivors 0 third_limits 0
+  residual 54 second 36 choices 1 survivors 0 third_limits 0
+  residual 55 second 36 choices 1 survivors 0 third_limits 0
+  residual 56 second 36 choices 1 survivors 0 third_limits 0
+  residual 57 second 36 choices 1 survivors 0 third_limits 0
+  residual 58 second 36 choices 2 survivors 0 third_limits 0
+  residual 59 second 36 choices 2 survivors 0 third_limits 0
+  residual 60 second 36 choices 1 survivors 0 third_limits 0
+  residual 61 second 36 choices 2 survivors 0 third_limits 0
+  residual 62 second 36 choices 1 survivors 0 third_limits 0
+  residual 63 second 36 choices 1 survivors 0 third_limits 0
+  residual 64 second 94 choices 1 survivors 0 third_limits 0
+  residual 65 second 36 choices 1 survivors 0 third_limits 0
+  residual 66 second 36 choices 1 survivors 0 third_limits 0
+  residual 67 second 36 choices 1 survivors 0 third_limits 0
+  residual 68 second 36 choices 1 survivors 0 third_limits 0
+  residual 69 second 36 choices 1 survivors 0 third_limits 0
+  residual 70 second 36 choices 1 survivors 0 third_limits 0
+  residual 71 second 36 choices 1 survivors 0 third_limits 0
+  residual 72 second 36 choices 1 survivors 0 third_limits 0
+  residual 73 second 94 choices 1 survivors 0 third_limits 0
+  residual 74 second 36 choices 1 survivors 0 third_limits 0
+  residual 75 second 36 choices 2 survivors 0 third_limits 0
+  residual 76 second 36 choices 1 survivors 0 third_limits 0
+  residual 77 second 36 choices 2 survivors 0 third_limits 0
+  residual 78 second 36 choices 1 survivors 0 third_limits 0
+  residual 79 second 36 choices 1 survivors 0 third_limits 0
+  residual 80 second 36 choices 1 survivors 0 third_limits 0
+  residual 81 second 36 choices 2 survivors 0 third_limits 0
+  residual 82 second 36 choices 1 survivors 0 third_limits 0
+  residual 83 second 36 choices 1 survivors 0 third_limits 0
+  residual 84 second 36 choices 1 survivors 0 third_limits 0
+  residual 85 second 36 choices 1 survivors 0 third_limits 0
+  residual 86 second 36 choices 1 survivors 0 third_limits 0
+  residual 87 second 36 choices 1 survivors 0 third_limits 0
+  residual 88 second 36 choices 1 survivors 0 third_limits 0
+  residual 89 second 36 choices 1 survivors 0 third_limits 0
+  residual 90 second 36 choices 1 survivors 0 third_limits 0
+  residual 91 second 36 choices 1 survivors 0 third_limits 0
+  residual 92 second 36 choices 1 survivors 0 third_limits 0
+  residual 93 second 36 choices 1 survivors 0 third_limits 0
+  residual 94 second 36 choices 1 survivors 0 third_limits 0
+  residual 95 second 36 choices 2 survivors 0 third_limits 0
+  residual 96 second 36 choices 1 survivors 0 third_limits 0
+  residual 97 second 36 choices 1 survivors 0 third_limits 0
+  residual 98 second 36 choices 1 survivors 0 third_limits 0
+  residual 99 second 36 choices 1 survivors 0 third_limits 0
+  residual 100 second 36 choices 1 survivors 0 third_limits 0
+  residual 101 second 36 choices 2 survivors 0 third_limits 0
+  residual 102 second 36 choices 1 survivors 0 third_limits 0
+  residual 103 second 36 choices 1 survivors 0 third_limits 0
+  residual 104 second 36 choices 1 survivors 0 third_limits 0
+  residual 105 second 94 choices 1 survivors 0 third_limits 0
+  residual 106 second 36 choices 2 survivors 0 third_limits 0
+  residual 107 second 36 choices 1 survivors 0 third_limits 0
+result 4311759807 primary 532230 pairwise 108 remaining 0 verdict excluded cpu 5.43265
+mask 210133463 named 128 meeting 130 menu 13840 first 68 covers 90866 first_nodes 797761
+  anchor 103 90866->126 nodes 821445
+  anchor 77 126->6 nodes 1119
+  anchor 84 6->0 nodes 64
+result 210133463 primary 90866 pairwise 0 remaining 0 verdict excluded cpu 0.149268
+mask 17797095831 named 128 meeting 128 menu 13349 first 89 covers 78381 first_nodes 748462
+  anchor 66 78381->2094 nodes 811138
+  anchor 77 2094->0 nodes 21740
+result 17797095831 primary 78381 pairwise 0 remaining 0 verdict excluded cpu 0.132536
+mask 3238421911 named 128 meeting 128 menu 13524 first 98 covers 75583 first_nodes 777166
+  anchor 45 75583->133 nodes 754796
+  anchor 71 133->12 nodes 1638
+  anchor 105 12->0 nodes 167
+result 3238421911 primary 75583 pairwise 0 remaining 0 verdict excluded cpu 0.136736
+mask 109863287 named 128 meeting 128 menu 13453 first 44 covers 68902 first_nodes 719700
+  anchor 33 68902->142 nodes 662513
+  anchor 73 142->0 nodes 1575
+result 109863287 primary 68902 pairwise 0 remaining 0 verdict excluded cpu 0.121401
+mask 274897170711 named 120 meeting 126 menu 16830 first 39 covers 210480 first_nodes 2277495
+  anchor 102 210480->16654 nodes 14034473
+  anchor 30 16654->1568 nodes 1130582
+  anchor 84 1568->146 nodes 105534
+  anchor 57 146->6 nodes 10047
+  anchor 111 6->0 nodes 504
+result 274897170711 primary 210480 pairwise 0 remaining 0 verdict excluded cpu 1.29196
+mask 87509986591 named 119 meeting 127 menu 16670 first 53 covers 196172 first_nodes 1948686
+  anchor 73 196172->8076 nodes 10831930
+  anchor 48 8076->406 nodes 526207
+  anchor 94 406->28 nodes 27664
+  anchor 65 28->3 nodes 1801
+  anchor 68 3->0 nodes 233
+result 87509986591 primary 196172 pairwise 0 remaining 0 verdict excluded cpu 0.973097
+mask 154962846039 named 126 meeting 130 menu 12909 first 7 covers 105392 first_nodes 897189
+  anchor 74 105392->234 nodes 877947
+  anchor 109 234->15 nodes 2111
+  anchor 66 15->0 nodes 218
+result 154962846039 primary 105392 pairwise 0 remaining 0 verdict excluded cpu 0.148075
+mask 377577847 named 127 meeting 129 menu 13970 first 66 covers 111343 first_nodes 992993
+  anchor 49 111343->141 nodes 1133048
+  anchor 33 141->12 nodes 1796
+  anchor 22 12->6 nodes 167
+  anchor 59 6->0 nodes 107
+result 377577847 primary 111343 pairwise 0 remaining 0 verdict excluded cpu 0.19489
+mask 8967480599 named 127 meeting 129 menu 13976 first 76 covers 111343 first_nodes 967482
+  anchor 59 111343->156 nodes 1224328
+  anchor 42 156->12 nodes 2113
+  anchor 68 12->6 nodes 176
+  anchor 112 6->0 nodes 118
+result 8967480599 primary 111343 pairwise 0 remaining 0 verdict excluded cpu 0.206176
+mask 180533527 named 127 meeting 129 menu 13788 first 70 covers 95683 first_nodes 1020737
+  anchor 32 95683->91 nodes 926757
+  anchor 110 91->12 nodes 1178
+  anchor 99 12->6 nodes 162
+  anchor 19 6->6 nodes 55
+  anchor 104 6->1 nodes 85
+  anchor 76 1->0 nodes 21
+result 180533527 primary 95683 pairwise 0 remaining 0 verdict excluded cpu 0.16945
+mask 35484494103 named 128 meeting 130 menu 13761 first 80 covers 95683 first_nodes 890935
+  anchor 81 95683->2097 nodes 604821
+  anchor 67 2097->13 nodes 19937
+  anchor 7 13->6 nodes 137
+  anchor 37 6->6 nodes 57
+  anchor 40 6->0 nodes 73
+result 35484494103 primary 95683 pairwise 0 remaining 0 verdict excluded cpu 0.133929
+mask 343907852599 named 124 meeting 130 menu 11610 first 67 covers 141392 first_nodes 951084
+  anchor 12 141392->167 nodes 1080498
+  anchor 75 167->12 nodes 1645
+  anchor 57 12->6 nodes 149
+  anchor 104 6->6 nodes 62
+  anchor 82 6->0 nodes 87
+result 343907852599 primary 141392 pairwise 0 remaining 0 verdict excluded cpu 0.168558
+mask 328230199 named 126 meeting 130 menu 12611 first 40 covers 107769 first_nodes 828604
+  anchor 52 107769->62 nodes 790495
+  anchor 92 62->12 nodes 684
+  anchor 55 12->0 nodes 194
+result 328230199 primary 107769 pairwise 0 remaining 0 verdict excluded cpu 0.162813
+mask 71993155895 named 127 meeting 129 menu 13907 first 49 covers 108180 first_nodes 1011604
+  anchor 98 108180->139 nodes 1198154
+  anchor 59 139->14 nodes 1704
+  anchor 16 14->6 nodes 157
+  anchor 67 6->0 nodes 87
+result 71993155895 primary 108180 pairwise 0 remaining 0 verdict excluded cpu 0.208812
+mask 159450948895 named 127 meeting 129 menu 13996 first 104 covers 103331 first_nodes 1033109
+  anchor 98 103331->126 nodes 1018684
+  anchor 69 126->14 nodes 1522
+  anchor 78 14->6 nodes 155
+  anchor 55 6->0 nodes 94
+result 159450948895 primary 103331 pairwise 0 remaining 0 verdict excluded cpu 0.165862
+mask 103125525271 named 128 meeting 130 menu 13348 first 48 covers 105784 first_nodes 762038
+  anchor 96 105784->2087 nodes 698060
+  anchor 65 2087->12 nodes 16467
+  anchor 93 12->0 nodes 70
+result 103125525271 primary 105784 pairwise 0 remaining 0 verdict excluded cpu 0.14161
+mask 379643159 named 127 meeting 129 menu 13978 first 52 covers 111343 first_nodes 983329
+  anchor 59 111343->150 nodes 1218101
+  anchor 33 150->12 nodes 2009
+  anchor 68 12->6 nodes 169
+  anchor 110 6->0 nodes 119
+result 379643159 primary 111343 pairwise 0 remaining 0 verdict excluded cpu 0.209132
+mask 276027433783 named 128 meeting 130 menu 13348 first 68 covers 101019 first_nodes 766824
+  anchor 50 101019->2079 nodes 628216
+  anchor 63 2079->186 nodes 13764
+  anchor 41 186->6 nodes 1722
+  anchor 109 6->0 nodes 58
+result 276027433783 primary 101019 pairwise 0 remaining 0 verdict excluded cpu 0.141034
+mask 275189424439 named 127 meeting 130 menu 13646 first 104 covers 105188 first_nodes 907004
+  anchor 86 105188->66 nodes 701750
+  anchor 65 66->14 nodes 763
+  anchor 107 14->6 nodes 141
+  anchor 63 6->0 nodes 67
+result 275189424439 primary 105188 pairwise 0 remaining 0 verdict excluded cpu 0.137968
+mask 104203968791 named 128 meeting 130 menu 13893 first 105 covers 99371 first_nodes 954696
+  anchor 8 99371->79 nodes 742163
+  anchor 48 79->0 nodes 996
+result 104203968791 primary 99371 pairwise 0 remaining 0 verdict excluded cpu 0.148599
+mask 35484492183 named 126 meeting 130 menu 13270 first 108 covers 94702 first_nodes 828165
+  anchor 67 94702->166 nodes 998656
+  anchor 81 166->12 nodes 2019
+  anchor 36 12->12 nodes 114
+  anchor 63 12->6 nodes 143
+  anchor 82 6->6 nodes 60
+  anchor 39 6->6 nodes 57
+  anchor 55 6->0 nodes 132
+result 35484492183 primary 94702 pairwise 0 remaining 0 verdict excluded cpu 0.159438
+mask 2257610039 named 128 meeting 130 menu 13857 first 56 covers 95262 first_nodes 837718
+  anchor 109 95262->2079 nodes 539439
+  anchor 39 2079->12 nodes 17510
+  anchor 45 12->0 nodes 152
+result 2257610039 primary 95262 pairwise 0 remaining 0 verdict excluded cpu 0.132257
+mask 328229687 named 128 meeting 130 menu 13981 first 29 covers 111343 first_nodes 908670
+  anchor 81 111343->86 nodes 929629
+  anchor 93 86->12 nodes 851
+  anchor 75 12->0 nodes 189
+result 328229687 primary 111343 pairwise 0 remaining 0 verdict excluded cpu 0.174717
+mask 275188376375 named 126 meeting 130 menu 13213 first 99 covers 92666 first_nodes 866133
+  anchor 39 92666->113 nodes 854373
+  anchor 9 113->3 nodes 1034
+  anchor 106 3->0 nodes 20
+result 275188376375 primary 92666 pairwise 0 remaining 0 verdict excluded cpu 0.145323
+mask 39779459351 named 128 meeting 130 menu 13154 first 64 covers 116307 first_nodes 846706
+  anchor 82 116307->2099 nodes 648491
+  anchor 63 2099->186 nodes 16961
+  anchor 83 186->18 nodes 1337
+  anchor 8 18->0 nodes 224
+result 39779459351 primary 116307 pairwise 0 remaining 0 verdict excluded cpu 0.136643
+mask 155223090463 named 127 meeting 129 menu 13985 first 55 covers 111343 first_nodes 937139
+  anchor 86 111343->148 nodes 1213915
+  anchor 100 148->12 nodes 1755
+  anchor 75 12->0 nodes 203
+result 155223090463 primary 111343 pairwise 0 remaining 0 verdict excluded cpu 0.183283
+mask 69029945719 named 125 meeting 129 menu 13206 first 93 covers 92666 first_nodes 946374
+  anchor 72 92666->235 nodes 1170226
+  anchor 66 235->0 nodes 3684
+result 69029945719 primary 92666 pairwise 0 remaining 0 verdict excluded cpu 0.167357
+mask 292401799511 named 128 meeting 130 menu 14251 first 106 covers 98199 first_nodes 905474
+  anchor 102 98199->93 nodes 745480
+  anchor 51 93->3 nodes 1082
+  anchor 69 3->0 nodes 22
+result 292401799511 primary 98199 pairwise 0 remaining 0 verdict excluded cpu 0.144452
+mask 4408615703 named 128 meeting 130 menu 13681 first 102 covers 107890 first_nodes 853683
+  anchor 95 107890->2161 nodes 902854
+  anchor 37 2161->186 nodes 22109
+  anchor 39 186->18 nodes 1490
+  anchor 108 18->0 nodes 302
+result 4408615703 primary 107890 pairwise 0 remaining 0 verdict excluded cpu 0.155424
+mask 172109160759 named 126 meeting 130 menu 12773 first 76 covers 95317 first_nodes 808015
+  anchor 12 95317->2072 nodes 777726
+  anchor 98 2072->15 nodes 20462
+  anchor 65 15->6 nodes 157
+  anchor 49 6->0 nodes 83
+result 172109160759 primary 95317 pairwise 0 remaining 0 verdict excluded cpu 0.141585
+mask 34670208311 named 128 meeting 130 menu 13761 first 100 covers 95683 first_nodes 911466
+  anchor 65 95683->59 nodes 783635
+  anchor 111 59->13 nodes 339
+  anchor 48 13->6 nodes 153
+  anchor 63 6->0 nodes 67
+result 34670208311 primary 95683 pairwise 0 remaining 0 verdict excluded cpu 0.15623
+mask 52095380247 named 126 meeting 130 menu 12957 first 48 covers 96622 first_nodes 857617
+  anchor 100 96622->2072 nodes 537818
+  anchor 73 2072->186 nodes 18706
+  anchor 72 186->6 nodes 2413
+  anchor 37 6->0 nodes 71
+result 52095380247 primary 96622 pairwise 0 remaining 0 verdict excluded cpu 0.11914
+mask 353797956895 named 127 meeting 129 menu 14296 first 60 covers 113162 first_nodes 1061248
+  anchor 98 113162->2102 nodes 1503361
+  anchor 75 2102->11 nodes 31478
+  anchor 65 11->0 nodes 160
+result 353797956895 primary 113162 pairwise 0 remaining 0 verdict excluded cpu 0.223703
+mask 4911933719 named 128 meeting 129 menu 15396 first 65 covers 85776 first_nodes 1358387
+  anchor 107 85776->73 nodes 1035518
+  anchor 108 73->12 nodes 1079
+  anchor 87 12->0 nodes 243
+result 4911933719 primary 85776 pairwise 0 remaining 0 verdict excluded cpu 0.212998
+mask 76287074583 named 128 meeting 130 menu 13388 first 111 covers 97492 first_nodes 739818
+  anchor 96 97492->92 nodes 724702
+  anchor 19 92->17 nodes 664
+  anchor 60 17->6 nodes 125
+  anchor 8 6->0 nodes 22
+result 76287074583 primary 97492 pairwise 0 remaining 0 verdict excluded cpu 0.143101
+mask 54777636183 named 124 meeting 130 menu 12625 first 61 covers 81361 first_nodes 705732
+  anchor 94 81361->170 nodes 613845
+  anchor 5 170->20 nodes 1363
+  anchor 72 20->12 nodes 176
+  anchor 11 12->0 nodes 132
+result 54777636183 primary 81361 pairwise 0 remaining 0 verdict excluded cpu 0.108528
+mask 311518519 named 126 meeting 130 menu 12182 first 81 covers 103729 first_nodes 777658
+  anchor 56 103729->65 nodes 619378
+  anchor 107 65->12 nodes 617
+  anchor 110 12->6 nodes 117
+  anchor 54 6->0 nodes 64
+result 311518519 primary 103729 pairwise 0 remaining 0 verdict excluded cpu 0.128097
+mask 21655335191 named 127 meeting 129 menu 13930 first 23 covers 97248 first_nodes 947482
+  anchor 111 97248->100 nodes 994232
+  anchor 68 100->13 nodes 1364
+  anchor 99 13->6 nodes 144
+  anchor 49 6->6 nodes 63
+  anchor 109 6->0 nodes 113
+result 21655335191 primary 97248 pairwise 0 remaining 0 verdict excluded cpu 0.160119
+mask 310597280023 named 128 meeting 130 menu 13901 first 49 covers 97248 first_nodes 842192
+  anchor 93 97248->2088 nodes 690575
+  anchor 8 2088->12 nodes 18565
+  anchor 77 12->6 nodes 95
+  anchor 45 6->0 nodes 40
+result 310597280023 primary 97248 pairwise 0 remaining 0 verdict excluded cpu 0.138393
+mask 69839498007 named 125 meeting 130 menu 12612 first 88 covers 74576 first_nodes 669366
+  anchor 37 74576->55 nodes 463591
+  anchor 35 55->12 nodes 573
+  anchor 34 12->12 nodes 96
+  anchor 44 12->0 nodes 133
+result 69839498007 primary 74576 pairwise 0 remaining 0 verdict excluded cpu 0.095445
+mask 172924363031 named 126 meeting 130 menu 12964 first 66 covers 100330 first_nodes 955530
+  anchor 107 100330->225 nodes 911255
+  anchor 65 225->12 nodes 2105
+  anchor 38 12->6 nodes 110
+  anchor 45 6->0 nodes 71
+result 172924363031 primary 100330 pairwise 0 remaining 0 verdict excluded cpu 0.156164
+mask 345269559 named 125 meeting 130 menu 12962 first 86 covers 94644 first_nodes 790308
+  anchor 39 94644->54 nodes 541781
+  anchor 36 54->18 nodes 546
+  anchor 108 18->12 nodes 175
+  anchor 92 12->0 nodes 185
+result 345269559 primary 94644 pairwise 0 remaining 0 verdict excluded cpu 0.127253
+mask 22016189727 named 127 meeting 129 menu 14282 first 106 covers 126240 first_nodes 1017173
+  anchor 99 126240->183 nodes 1425649
+  anchor 50 183->14 nodes 2363
+  anchor 59 14->6 nodes 198
+  anchor 73 6->0 nodes 81
+result 22016189727 primary 126240 pairwise 0 remaining 0 verdict excluded cpu 0.212741
+mask 112222583 named 127 meeting 129 menu 13835 first 40 covers 106358 first_nodes 999122
+  anchor 85 106358->111 nodes 1202498
+  anchor 107 111->13 nodes 1407
+  anchor 49 13->6 nodes 187
+  anchor 104 6->0 nodes 101
+result 112222583 primary 106358 pairwise 0 remaining 0 verdict excluded cpu 0.207545
+mask 310362398999 named 126 meeting 130 menu 12537 first 72 covers 120280 first_nodes 855523
+  anchor 76 120280->2092 nodes 744814
+  anchor 8 2092->16 nodes 19952
+  anchor 54 16->0 nodes 246
+result 310362398999 primary 120280 pairwise 0 remaining 0 verdict excluded cpu 0.148741
+mask 17360368919 named 126 meeting 129 menu 13829 first 40 covers 94644 first_nodes 859214
+  anchor 67 94644->91 nodes 954947
+  anchor 108 91->19 nodes 1139
+  anchor 97 19->6 nodes 240
+  anchor 24 6->6 nodes 70
+  anchor 74 6->0 nodes 121
+result 17360368919 primary 94644 pairwise 0 remaining 0 verdict excluded cpu 0.157839
+mask 22092062999 named 127 meeting 129 menu 13844 first 23 covers 91371 first_nodes 893667
+  anchor 74 91371->2102 nodes 1084310
+  anchor 61 2102->15 nodes 27649
+  anchor 110 15->12 nodes 231
+  anchor 111 12->0 nodes 198
+result 22092062999 primary 91371 pairwise 0 remaining 0 verdict excluded cpu 0.190362
+mask 52227500823 named 124 meeting 130 menu 11610 first 13 covers 86189 first_nodes 726164
+  anchor 78 86189->2072 nodes 555226
+  anchor 76 2072->12 nodes 19053
+  anchor 69 12->0 nodes 143
+result 52227500823 primary 86189 pairwise 0 remaining 0 verdict excluded cpu 0.11966
+mask 276028481847 named 126 meeting 130 menu 12182 first 68 covers 78344 first_nodes 610090
+  anchor 100 78344->62 nodes 452491
+  anchor 47 62->0 nodes 659
+result 276028481847 primary 78344 pairwise 0 remaining 0 verdict excluded cpu 0.101816
+mask 413927761183 named 127 meeting 129 menu 13714 first 48 covers 107890 first_nodes 942617
+  anchor 68 107890->140 nodes 1220365
+  anchor 86 140->17 nodes 1623
+  anchor 87 17->2 nodes 248
+  anchor 96 2->0 nodes 12
+result 413927761183 primary 107890 pairwise 0 remaining 0 verdict excluded cpu 0.199867
+mask 207278449431 named 124 meeting 130 menu 11132 first 22 covers 97452 first_nodes 732072
+  anchor 47 97452->127 nodes 697242
+  anchor 48 127->12 nodes 551
+  anchor 45 12->6 nodes 102
+  anchor 109 6->0 nodes 74
+result 207278449431 primary 97452 pairwise 0 remaining 0 verdict excluded cpu 0.110342
+mask 137553387863 named 128 meeting 130 menu 14252 first 97 covers 114768 first_nodes 1063866
+  anchor 111 114768->153 nodes 1133934
+  anchor 88 153->2 nodes 1823
+  anchor 102 2->2 nodes 18
+  anchor 84 2->0 nodes 21
+result 137553387863 primary 114768 pairwise 0 remaining 0 verdict excluded cpu 0.189762
+mask 3272630743 named 126 meeting 130 menu 12704 first 81 covers 93629 first_nodes 757234
+  anchor 96 93629->167 nodes 866913
+  anchor 48 167->12 nodes 1786
+  anchor 56 12->6 nodes 141
+  anchor 12 6->0 nodes 81
+result 3272630743 primary 93629 pairwise 0 remaining 0 verdict excluded cpu 0.143172
+mask 105277579607 named 128 meeting 130 menu 13900 first 76 covers 97248 first_nodes 839937
+  anchor 107 97248->2074 nodes 903780
+  anchor 97 2074->0 nodes 18255
+result 105277579607 primary 97248 pairwise 0 remaining 0 verdict excluded cpu 0.155915
+mask 346835673399 named 125 meeting 129 menu 12692 first 74 covers 111636 first_nodes 945364
+  anchor 51 111636->2084 nodes 1079752
+  anchor 88 2084->16 nodes 31891
+  anchor 14 16->1 nodes 164
+  anchor 59 1->0 nodes 41
+result 346835673399 primary 111636 pairwise 0 remaining 0 verdict excluded cpu 0.174021
+mask 103131144535 named 126 meeting 130 menu 12669 first 36 covers 115494 first_nodes 915336
+  anchor 113 115494->2080 nodes 853660
+  anchor 76 2080->186 nodes 22051
+  anchor 93 186->0 nodes 2401
+result 103131144535 primary 115494 pairwise 0 remaining 0 verdict excluded cpu 0.155666
+mask 44074426647 named 126 meeting 130 menu 12283 first 88 covers 110388 first_nodes 792093
+  anchor 68 110388->2083 nodes 613590
+  anchor 109 2083->16 nodes 20398
+  anchor 84 16->0 nodes 72
+result 44074426647 primary 110388 pairwise 0 remaining 0 verdict excluded cpu 0.123802
+mask 181479695639 named 122 meeting 130 menu 10662 first 64 covers 152384 first_nodes 1029692
+  anchor 109 152384->879 nodes 1621461
+  anchor 7 879->24 nodes 10143
+  anchor 78 24->6 nodes 282
+  anchor 49 6->6 nodes 59
+  anchor 76 6->6 nodes 112
+  anchor 75 6->1 nodes 194
+  anchor 105 1->1 nodes 8
+  anchor 62 1->1 nodes 20
+  anchor 102 1->0 nodes 23
+result 181479695639 primary 152384 pairwise 0 remaining 0 verdict excluded cpu 0.183762
+mask 69047705911 named 126 meeting 130 menu 12789 first 57 covers 97592 first_nodes 821736
+  anchor 105 97592->65 nodes 663598
+  anchor 93 65->12 nodes 601
+  anchor 38 12->0 nodes 146
+result 69047705911 primary 97592 pairwise 0 remaining 0 verdict excluded cpu 0.127663
+mask 69840546071 named 126 meeting 130 menu 12884 first 38 covers 84572 first_nodes 647782
+  anchor 112 84572->76 nodes 581751
+  anchor 18 76->13 nodes 531
+  anchor 89 13->6 nodes 127
+  anchor 108 6->0 nodes 29
+result 69840546071 primary 84572 pairwise 0 remaining 0 verdict excluded cpu 0.110064
+mask 69839530263 named 126 meeting 130 menu 12775 first 74 covers 97592 first_nodes 809104
+  anchor 38 97592->2076 nodes 835345
+  anchor 39 2076->14 nodes 22059
+  anchor 7 14->0 nodes 166
+result 69839530263 primary 97592 pairwise 0 remaining 0 verdict excluded cpu 0.140053
+mask 3267503447 named 125 meeting 128 menu 12862 first 88 covers 72304 first_nodes 622343
+  anchor 110 72304->2070 nodes 514640
+  anchor 38 2070->12 nodes 24015
+  anchor 59 12->6 nodes 153
+  anchor 93 6->0 nodes 63
+result 3267503447 primary 72304 pairwise 0 remaining 0 verdict excluded cpu 0.101406
+mask 71991059255 named 128 meeting 129 menu 14364 first 12 covers 108015 first_nodes 1179748
+  anchor 111 108015->147 nodes 1160014
+  anchor 108 147->12 nodes 1832
+  anchor 114 12->6 nodes 136
+  anchor 67 6->0 nodes 84
+result 71991059255 primary 108015 pairwise 0 remaining 0 verdict excluded cpu 0.210016
+mask 17255721303 named 123 meeting 129 menu 12661 first 63 covers 81361 first_nodes 779670
+  anchor 87 81361->218 nodes 888465
+  anchor 97 218->15 nodes 2750
+  anchor 108 15->12 nodes 184
+  anchor 103 12->0 nodes 167
+result 17255721303 primary 81361 pairwise 0 remaining 0 verdict excluded cpu 0.142634
+mask 17523894615 named 126 meeting 130 menu 12999 first 72 covers 86573 first_nodes 765133
+  anchor 108 86573->161 nodes 707476
+  anchor 107 161->16 nodes 1839
+  anchor 65 16->0 nodes 237
+result 17523894615 primary 86573 pairwise 0 remaining 0 verdict excluded cpu 0.135161
+mask 35077107991 named 118 meeting 129 menu 18906 first 49 covers 323256 first_nodes 4464515
+  anchor 98 323256->40939 nodes 45286726
+  anchor 74 40939->5332 nodes 5756590
+  anchor 28 5332->566 nodes 1222834
+  anchor 23 566->23 nodes 156647
+  anchor 109 23->8 nodes 5231
+  anchor 102 8->4 nodes 1017
+  anchor 37 4->3 nodes 528
+  anchor 56 3->1 nodes 549
+  anchor 107 1->0 nodes 227
+result 35077107991 primary 323256 pairwise 0 remaining 0 verdict excluded cpu 5.18097
+mask 69029946167 named 126 meeting 130 menu 13213 first 88 covers 92666 first_nodes 857934
+  anchor 97 92666->113 nodes 834064
+  anchor 47 113->13 nodes 1359
+  anchor 65 13->0 nodes 150
+result 69029946167 primary 92666 pairwise 0 remaining 0 verdict excluded cpu 0.138427
+mask 35719374103 named 126 meeting 130 menu 13272 first 45 covers 88023 first_nodes 799175
+  anchor 80 88023->102 nodes 795125
+  anchor 84 102->16 nodes 930
+  anchor 66 16->6 nodes 147
+  anchor 54 6->0 nodes 40
+result 35719374103 primary 88023 pairwise 0 remaining 0 verdict excluded cpu 0.134262
+mask 23085737247 named 126 meeting 129 menu 13637 first 46 covers 105188 first_nodes 1004719
+  anchor 100 105188->95 nodes 1005545
+  anchor 112 95->17 nodes 1667
+  anchor 76 17->0 nodes 311
+result 23085737247 primary 105188 pairwise 0 remaining 0 verdict excluded cpu 0.164498
+mask 69839528727 named 126 meeting 130 menu 12308 first 93 covers 96555 first_nodes 724294
+  anchor 35 96555->2074 nodes 669690
+  anchor 111 2074->6 nodes 20060
+  anchor 37 6->0 nodes 66
+result 69839528727 primary 96555 pairwise 0 remaining 0 verdict excluded cpu 0.122039
+mask 52160391959 named 126 meeting 130 menu 13268 first 49 covers 94702 first_nodes 826119
+  anchor 101 94702->2072 nodes 542084
+  anchor 74 2072->17 nodes 24346
+  anchor 77 17->12 nodes 203
+  anchor 12 12->6 nodes 184
+  anchor 97 6->0 nodes 64
+result 52160391959 primary 94702 pairwise 0 remaining 0 verdict excluded cpu 0.116412
+mask 69839759639 named 126 meeting 130 menu 12458 first 74 covers 99726 first_nodes 832076
+  anchor 111 99726->251 nodes 882248
+  anchor 35 251->0 nodes 2632
+result 69839759639 primary 99726 pairwise 0 remaining 0 verdict excluded cpu 0.146331
+mask 76255617303 named 127 meeting 130 menu 13842 first 64 covers 94644 first_nodes 790187
+  anchor 93 94644->63 nodes 661586
+  anchor 58 63->18 nodes 668
+  anchor 19 18->6 nodes 188
+  anchor 72 6->0 nodes 20
+result 76255617303 primary 94644 pairwise 0 remaining 0 verdict excluded cpu 0.121689
+mask 137817514295 named 127 meeting 130 menu 13864 first 39 covers 94644 first_nodes 782960
+  anchor 74 94644->64 nodes 680210
+  anchor 54 64->18 nodes 685
+  anchor 27 18->12 nodes 192
+  anchor 100 12->0 nodes 46
+result 137817514295 primary 94644 pairwise 0 remaining 0 verdict excluded cpu 0.127255
+mask 69839498519 named 124 meeting 130 menu 12156 first 71 covers 94627 first_nodes 823173
+  anchor 45 94627->2075 nodes 1096977
+  anchor 88 2075->282 nodes 25342
+  anchor 37 282->2 nodes 3945
+  anchor 6 2->0 nodes 22
+result 69839498519 primary 94627 pairwise 0 remaining 0 verdict excluded cpu 0.164092
+mask 69046658359 named 126 meeting 130 menu 13020 first 48 covers 107324 first_nodes 849221
+  anchor 104 107324->60 nodes 645583
+  anchor 37 60->12 nodes 792
+  anchor 92 12->0 nodes 153
+result 69046658359 primary 107324 pairwise 0 remaining 0 verdict excluded cpu 0.128416
+mask 87019366679 named 126 meeting 130 menu 13048 first 55 covers 107324 first_nodes 839401
+  anchor 48 107324->300 nodes 1012768
+  anchor 47 300->13 nodes 3236
+  anchor 88 13->0 nodes 177
+result 87019366679 primary 107324 pairwise 0 remaining 0 verdict excluded cpu 0.152508
+mask 74134463255 named 126 meeting 130 menu 13106 first 109 covers 105293 first_nodes 836481
+  anchor 46 105293->268 nodes 1004348
+  anchor 88 268->2 nodes 3235
+  anchor 44 2->0 nodes 27
+result 74134463255 primary 105293 pairwise 0 remaining 0 verdict excluded cpu 0.149732
+mask 138588545335 named 126 meeting 130 menu 13271 first 76 covers 88023 first_nodes 802392
+  anchor 47 88023->157 nodes 770195
+  anchor 67 157->12 nodes 1436
+  anchor 38 12->0 nodes 178
+result 138588545335 primary 88023 pairwise 0 remaining 0 verdict excluded cpu 0.136853
+mask 1120805175 named 124 meeting 130 menu 11522 first 37 covers 111683 first_nodes 833538
+  anchor 30 111683->208 nodes 832182
+  anchor 99 208->13 nodes 1746
+  anchor 29 13->6 nodes 128
+  anchor 109 6->0 nodes 55
+result 1120805175 primary 111683 pairwise 0 remaining 0 verdict excluded cpu 0.131113
+mask 51657074455 named 124 meeting 130 menu 12167 first 82 covers 94627 first_nodes 841468
+  anchor 57 94627->100 nodes 772590
+  anchor 67 100->17 nodes 1347
+  anchor 104 17->0 nodes 149
+result 51657074455 primary 94627 pairwise 0 remaining 0 verdict excluded cpu 0.130768
+mask 619608154391 named 124 meeting 130 menu 11837 first 85 covers 109716 first_nodes 847413
+  anchor 23 109716->101 nodes 858804
+  anchor 39 101->16 nodes 1254
+  anchor 64 16->6 nodes 183
+  anchor 97 6->6 nodes 52
+  anchor 100 6->6 nodes 61
+  anchor 55 6->0 nodes 82
+result 619608154391 primary 109716 pairwise 0 remaining 0 verdict excluded cpu 0.135763
+mask 112223543 named 126 meeting 130 menu 13031 first 93 covers 86573 first_nodes 773925
+  anchor 110 86573->142 nodes 767751
+  anchor 82 142->8 nodes 1290
+  anchor 104 8->0 nodes 88
+result 112223543 primary 86573 pairwise 0 remaining 0 verdict excluded cpu 0.135661
+mask 312567095 named 126 meeting 130 menu 12297 first 40 covers 96555 first_nodes 725010
+  anchor 109 96555->2081 nodes 485704
+  anchor 56 2081->186 nodes 14021
+  anchor 54 186->6 nodes 1880
+  anchor 87 6->0 nodes 71
+result 312567095 primary 96555 pairwise 0 remaining 0 verdict excluded cpu 0.108343
+mask 56388250391 named 126 meeting 130 menu 12614 first 109 covers 107769 first_nodes 817658
+  anchor 100 107769->62 nodes 786296
+  anchor 73 62->12 nodes 483
+  anchor 74 12->6 nodes 118
+  anchor 77 6->6 nodes 51
+  anchor 47 6->0 nodes 91
+result 56388250391 primary 107769 pairwise 0 remaining 0 verdict excluded cpu 0.135677
+mask 328294711 named 124 meeting 130 menu 11538 first 99 covers 111683 first_nodes 840613
+  anchor 52 111683->208 nodes 852894
+  anchor 92 208->12 nodes 2382
+  anchor 55 12->0 nodes 189
+result 328294711 primary 111683 pairwise 0 remaining 0 verdict excluded cpu 0.137994
+mask 188997461335 named 126 meeting 130 menu 13301 first 72 covers 88023 first_nodes 799034
+  anchor 43 88023->157 nodes 774196
+  anchor 108 157->16 nodes 1609
+  anchor 47 16->0 nodes 154
+result 188997461335 primary 88023 pairwise 0 remaining 0 verdict excluded cpu 0.138035
+mask 349502989599 named 125 meeting 129 menu 13278 first 68 covers 88023 first_nodes 890694
+  anchor 98 88023->246 nodes 1340158
+  anchor 90 246->17 nodes 3458
+  anchor 87 17->0 nodes 168
+result 349502989599 primary 88023 pairwise 0 remaining 0 verdict excluded cpu 0.194432
+mask 274898186519 named 116 meeting 128 menu 15057 first 33 covers 220308 first_nodes 2055565
+  anchor 53 220308->14420 nodes 12652603
+  anchor 59 14420->1180 nodes 892348
+  anchor 47 1180->84 nodes 73800
+  anchor 63 84->12 nodes 4966
+  anchor 110 12->0 nodes 535
+result 274898186519 primary 220308 pairwise 0 remaining 0 verdict excluded cpu 1.04185
+mask 613179767 named 125 meeting 127 menu 12326 first 42 covers 79989 first_nodes 784081
+  anchor 106 79989->331 nodes 800174
+  anchor 109 331->12 nodes 2924
+  anchor 36 12->0 nodes 300
+result 613179767 primary 79989 pairwise 0 remaining 0 verdict excluded cpu 0.129192
+mask 567280689495 named 128 meeting 128 menu 13253 first 57 covers 71996 first_nodes 733448
+  anchor 102 71996->161 nodes 648507
+  anchor 36 161->12 nodes 2005
+  anchor 60 12->0 nodes 104
+result 567280689495 primary 71996 pairwise 0 remaining 0 verdict excluded cpu 0.124306
+mask 274924708191 named 121 meeting 129 menu 11035 first 37 covers 96882 first_nodes 874278
+  anchor 86 96882->879 nodes 1545054
+  anchor 49 879->55 nodes 23730
+  anchor 67 55->4 nodes 1436
+  anchor 77 4->0 nodes 86
+result 274924708191 primary 96882 pairwise 0 remaining 0 verdict excluded cpu 0.215218
+mask 310634775 named 127 meeting 129 menu 13512 first 39 covers 63838 first_nodes 556633
+  anchor 57 63838->2070 nodes 438430
+  anchor 110 2070->186 nodes 18523
+  anchor 105 186->18 nodes 1452
+  anchor 64 18->0 nodes 310
+result 310634775 primary 63838 pairwise 0 remaining 0 verdict excluded cpu 0.098538
+mask 68766277983 named 127 meeting 127 menu 12676 first 38 covers 73868 first_nodes 765030
+  anchor 56 73868->2070 nodes 844710
+  anchor 68 2070->8 nodes 25068
+  anchor 107 8->0 nodes 147
+result 68766277983 primary 73868 pairwise 0 remaining 0 verdict excluded cpu 0.146801
+mask 687505204503 named 123 meeting 129 menu 11444 first 66 covers 92884 first_nodes 813386
+  anchor 107 92884->996 nodes 1333671
+  anchor 69 996->34 nodes 16993
+  anchor 76 34->0 nodes 528
+result 687505204503 primary 92884 pairwise 0 remaining 0 verdict excluded cpu 0.185006
+mask 107911210271 named 126 meeting 128 menu 12826 first 65 covers 90319 first_nodes 819952
+  anchor 72 90319->146 nodes 880077
+  anchor 59 146->12 nodes 1768
+  anchor 108 12->6 nodes 124
+  anchor 85 6->0 nodes 102
+result 107911210271 primary 90319 pairwise 0 remaining 0 verdict excluded cpu 0.139554
+mask 444883319 named 126 meeting 128 menu 12579 first 74 covers 88718 first_nodes 817199
+  anchor 43 88718->127 nodes 782577
+  anchor 111 127->12 nodes 1478
+  anchor 41 12->6 nodes 133
+  anchor 82 6->0 nodes 97
+result 444883319 primary 88718 pairwise 0 remaining 0 verdict excluded cpu 0.138492
+mask 292133562711 named 125 meeting 129 menu 13696 first 64 covers 83020 first_nodes 853953
+  anchor 5 83020->2070 nodes 1145377
+  anchor 49 2070->23 nodes 32861
+  anchor 83 23->12 nodes 328
+  anchor 58 12->6 nodes 226
+  anchor 109 6->0 nodes 99
+result 292133562711 primary 83020 pairwise 0 remaining 0 verdict excluded cpu 0.181761
+mask 18329397591 named 126 meeting 128 menu 13324 first 58 covers 97354 first_nodes 908421
+  anchor 46 97354->129 nodes 1103869
+  anchor 100 129->12 nodes 1381
+  anchor 112 12->6 nodes 174
+  anchor 51 6->0 nodes 100
+result 18329397591 primary 97354 pairwise 0 remaining 0 verdict excluded cpu 0.182136
+mask 377546519 named 123 meeting 129 menu 12630 first 33 covers 81361 first_nodes 780878
+  anchor 52 81361->189 nodes 947240
+  anchor 108 189->3 nodes 2964
+  anchor 76 3->0 nodes 39
+result 377546519 primary 81361 pairwise 0 remaining 0 verdict excluded cpu 0.148597
+mask 275255452951 named 124 meeting 128 menu 12627 first 41 covers 81361 first_nodes 732016
+  anchor 86 81361->170 nodes 665096
+  anchor 60 170->12 nodes 1735
+  anchor 77 12->0 nodes 110
+result 275255452951 primary 81361 pairwise 0 remaining 0 verdict excluded cpu 0.117891
+mask 180413850903 named 126 meeting 128 menu 13290 first 86 covers 94702 first_nodes 831224
+  anchor 116 94702->278 nodes 1079535
+  anchor 7 278->15 nodes 4081
+  anchor 47 15->12 nodes 153
+  anchor 100 12->0 nodes 277
+result 180413850903 primary 94702 pairwise 0 remaining 0 verdict excluded cpu 0.159756
+mask 25845590359 named 124 meeting 129 menu 12964 first 46 covers 94644 first_nodes 881503
+  anchor 87 94644->75 nodes 770364
+  anchor 97 75->18 nodes 790
+  anchor 94 18->0 nodes 331
+result 25845590359 primary 94644 pairwise 0 remaining 0 verdict excluded cpu 0.13431
+mask 310438687 named 127 meeting 127 menu 12742 first 69 covers 83109 first_nodes 776700
+  anchor 33 83109->143 nodes 867746
+  anchor 41 143->12 nodes 1678
+  anchor 53 12->0 nodes 133
+result 310438687 primary 83109 pairwise 0 remaining 0 verdict excluded cpu 0.134177
+mask 382083863 named 127 meeting 129 menu 12982 first 30 covers 83652 first_nodes 673709
+  anchor 31 83652->2082 nodes 575244
+  anchor 39 2082->13 nodes 22929
+  anchor 59 13->0 nodes 91
+result 382083863 primary 83652 pairwise 0 remaining 0 verdict excluded cpu 0.114202
+mask 103197204823 named 128 meeting 130 menu 13818 first 77 covers 106358 first_nodes 906748
+  anchor 95 106358->75 nodes 910553
+  anchor 58 75->17 nodes 694
+  anchor 105 17->6 nodes 125
+  anchor 48 6->0 nodes 88
+result 103197204823 primary 106358 pairwise 0 remaining 0 verdict excluded cpu 0.167503
+mask 335619957015 named 127 meeting 127 menu 12812 first 108 covers 77543 first_nodes 723373
+  anchor 111 77543->2075 nodes 859234
+  anchor 70 2075->20 nodes 26847
+  anchor 110 20->6 nodes 266
+  anchor 86 6->0 nodes 88
+result 335619957015 primary 77543 pairwise 0 remaining 0 verdict excluded cpu 0.141674
+mask 140712632631 named 125 meeting 129 menu 13664 first 65 covers 83020 first_nodes 868926
+  anchor 47 83020->337 nodes 1208601
+  anchor 15 337->15 nodes 6135
+  anchor 75 15->0 nodes 136
+result 140712632631 primary 83020 pairwise 0 remaining 0 verdict excluded cpu 0.182758
+mask 110191927 named 126 meeting 130 menu 13312 first 91 covers 97354 first_nodes 854383
+  anchor 37 97354->168 nodes 1030349
+  anchor 56 168->13 nodes 2218
+  anchor 108 13->6 nodes 150
+  anchor 64 6->0 nodes 43
+result 110191927 primary 97354 pairwise 0 remaining 0 verdict excluded cpu 0.163099
+mask 274896089375 named 120 meeting 126 menu 16856 first 46 covers 174870 first_nodes 2154847
+  anchor 96 174870->13699 nodes 11336767
+  anchor 89 13699->1238 nodes 859742
+  anchor 58 1238->136 nodes 80836
+  anchor 36 136->25 nodes 8789
+  anchor 62 25->4 nodes 2035
+  anchor 111 4->0 nodes 333
+result 274896089375 primary 174870 pairwise 0 remaining 0 verdict excluded cpu 1.0826
+mask 1644455231 named 125 meeting 129 menu 13292 first 40 covers 94702 first_nodes 905405
+  anchor 66 94702->2072 nodes 806001
+  anchor 28 2072->27 nodes 33341
+  anchor 110 27->12 nodes 357
+  anchor 64 12->0 nodes 184
+result 1644455231 primary 94702 pairwise 0 remaining 0 verdict excluded cpu 0.152146
+mask 1644455711 named 127 meeting 129 menu 14262 first 66 covers 126240 first_nodes 1098497
+  anchor 73 126240->179 nodes 1524823
+  anchor 54 179->12 nodes 2200
+  anchor 98 12->0 nodes 200
+result 1644455711 primary 126240 pairwise 0 remaining 0 verdict excluded cpu 0.231195
+mask 652885909847 named 128 meeting 130 menu 12765 first 44 covers 83652 first_nodes 622146
+  anchor 91 83652->2076 nodes 632018
+  anchor 74 2076->188 nodes 17237
+  anchor 93 188->0 nodes 1784
+result 652885909847 primary 83652 pairwise 0 remaining 0 verdict excluded cpu 0.114232
+mask 550133359895 named 126 meeting 128 menu 12646 first 61 covers 81212 first_nodes 763402
+  anchor 42 81212->68 nodes 770163
+  anchor 68 68->12 nodes 798
+  anchor 78 12->6 nodes 143
+  anchor 50 6->6 nodes 49
+  anchor 109 6->0 nodes 106
+result 550133359895 primary 81212 pairwise 0 remaining 0 verdict excluded cpu 0.126584
+mask 71960650039 named 126 meeting 129 menu 13777 first 65 covers 94644 first_nodes 840222
+  anchor 58 94644->100 nodes 854584
+  anchor 94 100->18 nodes 1110
+  anchor 50 18->12 nodes 212
+  anchor 16 12->6 nodes 134
+  anchor 103 6->6 nodes 68
+  anchor 48 6->0 nodes 128
+result 71960650039 primary 94644 pairwise 0 remaining 0 verdict excluded cpu 0.144241
+mask 137816499479 named 124 meeting 129 menu 12935 first 59 covers 94644 first_nodes 877770
+  anchor 40 94644->71 nodes 711865
+  anchor 66 71->18 nodes 747
+  anchor 76 18->12 nodes 195
+  anchor 28 12->6 nodes 119
+  anchor 48 6->6 nodes 58
+  anchor 101 6->0 nodes 104
+result 137816499479 primary 94644 pairwise 0 remaining 0 verdict excluded cpu 0.128292
+mask 3238290847 named 128 meeting 128 menu 13099 first 47 covers 74105 first_nodes 753947
+  anchor 88 74105->77 nodes 755320
+  anchor 75 77->2 nodes 828
+  anchor 55 2->0 nodes 30
+result 3238290847 primary 74105 pairwise 0 remaining 0 verdict excluded cpu 0.127451
+mask 181055767 named 125 meeting 129 menu 13357 first 33 covers 88755 first_nodes 895917
+  anchor 90 88755->286 nodes 1117430
+  anchor 108 286->0 nodes 4262
+result 181055767 primary 88755 pairwise 0 remaining 0 verdict excluded cpu 0.158081
+mask 142346953047 named 125 meeting 129 menu 13358 first 77 covers 88755 first_nodes 890718
+  anchor 85 88755->212 nodes 1171883
+  anchor 59 212->17 nodes 3279
+  anchor 89 17->6 nodes 254
+  anchor 84 6->0 nodes 87
+result 142346953047 primary 88755 pairwise 0 remaining 0 verdict excluded cpu 0.182812
+mask 104170416407 named 126 meeting 130 menu 13363 first 77 covers 88755 first_nodes 804064
+  anchor 62 88755->130 nodes 786358
+  anchor 110 130->0 nodes 1499
+result 104170416407 primary 88755 pairwise 0 remaining 0 verdict excluded cpu 0.126015
+mask 378561847 named 126 meeting 130 menu 13170 first 82 covers 111201 first_nodes 891767
+  anchor 38 111201->63 nodes 997234
+  anchor 106 63->12 nodes 741
+  anchor 64 12->6 nodes 141
+  anchor 40 6->0 nodes 90
+result 378561847 primary 111201 pairwise 0 remaining 0 verdict excluded cpu 0.175625
+mask 3507511767 named 126 meeting 130 menu 13370 first 47 covers 85131 first_nodes 840851
+  anchor 63 85131->218 nodes 862745
+  anchor 108 218->12 nodes 2779
+  anchor 73 12->6 nodes 148
+  anchor 11 6->0 nodes 80
+result 3507511767 primary 85131 pairwise 0 remaining 0 verdict excluded cpu 0.147978
+mask 310439319 named 126 meeting 128 menu 12406 first 89 covers 78745 first_nodes 740872
+  anchor 32 78745->129 nodes 671837
+  anchor 41 129->12 nodes 1746
+  anchor 105 12->6 nodes 132
+  anchor 94 6->6 nodes 56
+  anchor 43 6->0 nodes 99
+result 310439319 primary 78745 pairwise 0 remaining 0 verdict excluded cpu 0.118129
+mask 180531543 named 125 meeting 129 menu 13339 first 32 covers 76276 first_nodes 730670
+  anchor 97 76276->90 nodes 769255
+  anchor 31 90->13 nodes 690
+  anchor 19 13->12 nodes 141
+  anchor 88 12->0 nodes 181
+result 180531543 primary 76276 pairwise 0 remaining 0 verdict excluded cpu 0.128922
+mask 17256178039 named 127 meeting 127 menu 13116 first 49 covers 89123 first_nodes 838279
+  anchor 73 89123->364 nodes 986204
+  anchor 106 364->13 nodes 4276
+  anchor 104 13->0 nodes 177
+result 17256178039 primary 89123 pairwise 0 remaining 0 verdict excluded cpu 0.150316
+mask 1451287831 named 121 meeting 129 menu 12037 first 89 covers 90450 first_nodes 871894
+  anchor 74 90450->764 nodes 1760809
+  anchor 41 764->18 nodes 18211
+  anchor 59 18->0 nodes 441
+result 1451287831 primary 90450 pairwise 0 remaining 0 verdict excluded cpu 0.212562
+mask 180405462359 named 125 meeting 128 menu 12560 first 50 covers 74576 first_nodes 676884
+  anchor 86 74576->138 nodes 752600
+  anchor 73 138->0 nodes 1607
+result 180405462359 primary 74576 pairwise 0 remaining 0 verdict excluded cpu 0.119025
+mask 723719316759 named 127 meeting 129 menu 13580 first 76 covers 63830 first_nodes 556630
+  anchor 71 63830->2070 nodes 395849
+  anchor 61 2070->12 nodes 18731
+  anchor 91 12->6 nodes 121
+  anchor 82 6->0 nodes 36
+result 723719316759 primary 63830 pairwise 0 remaining 0 verdict excluded cpu 0.088407
+mask 1644455263 named 128 meeting 128 menu 12653 first 38 covers 109178 first_nodes 794743
+  anchor 32 109178->302 nodes 1048714
+  anchor 67 302->0 nodes 3147
+result 1644455263 primary 109178 pairwise 0 remaining 0 verdict excluded cpu 0.152527
+mask 310329893143 named 125 meeting 129 menu 13663 first 47 covers 83020 first_nodes 858919
+  anchor 45 83020->2071 nodes 1110791
+  anchor 91 2071->16 nodes 32325
+  anchor 53 16->0 nodes 294
+result 310329893143 primary 83020 pairwise 0 remaining 0 verdict excluded cpu 0.171775
+mask 192216589591 named 125 meeting 129 menu 13325 first 73 covers 76276 first_nodes 706553
+  anchor 65 76276->2070 nodes 619833
+  anchor 57 2070->12 nodes 23052
+  anchor 107 12->12 nodes 102
+  anchor 67 12->6 nodes 164
+  anchor 104 6->0 nodes 94
+result 192216589591 primary 76276 pairwise 0 remaining 0 verdict excluded cpu 0.115949
+mask 51598615831 named 128 meeting 130 menu 13168 first 105 covers 112276 first_nodes 853329
+  anchor 36 112276->2105 nodes 631604
+  anchor 58 2105->186 nodes 12253
+  anchor 86 186->6 nodes 1719
+  anchor 83 6->0 nodes 62
+result 51598615831 primary 112276 pairwise 0 remaining 0 verdict excluded cpu 0.138917
+mask 103365503287 named 123 meeting 129 menu 13208 first 62 covers 131384 first_nodes 1155044
+  anchor 79 131384->317 nodes 2147824
+  anchor 77 317->14 nodes 6908
+  anchor 107 14->0 nodes 322
+result 103365503287 primary 131384 pairwise 0 remaining 0 verdict excluded cpu 0.31528
+mask 209871295 named 127 meeting 129 menu 13820 first 90 covers 63878 first_nodes 529933
+  anchor 78 63878->2071 nodes 359972
+  anchor 69 2071->14 nodes 16409
+  anchor 29 14->0 nodes 148
+result 209871295 primary 63878 pairwise 0 remaining 0 verdict excluded cpu 0.079476
+mask 159605151 named 127 meeting 129 menu 12738 first 72 covers 101668 first_nodes 809947
+  anchor 85 101668->85 nodes 779763
+  anchor 96 85->13 nodes 851
+  anchor 36 13->6 nodes 131
+  anchor 29 6->6 nodes 48
+  anchor 98 6->0 nodes 88
+result 159605151 primary 101668 pairwise 0 remaining 0 verdict excluded cpu 0.144059
+mask 51648749911 named 127 meeting 129 menu 14318 first 51 covers 113162 first_nodes 1130014
+  anchor 57 113162->121 nodes 1247165
+  anchor 66 121->14 nodes 1828
+  anchor 79 14->1 nodes 235
+  anchor 75 1->1 nodes 8
+  anchor 12 1->0 nodes 9
+result 51648749911 primary 113162 pairwise 0 remaining 0 verdict excluded cpu 0.206639
+mask 721571833623 named 125 meeting 129 menu 12349 first 45 covers 82657 first_nodes 707309
+  anchor 82 82657->267 nodes 922382
+  anchor 65 267->1 nodes 3348
+  anchor 76 1->0 nodes 5
+result 721571833623 primary 82657 pairwise 0 remaining 0 verdict excluded cpu 0.140687
+mask 240828571959 named 122 meeting 130 menu 11796 first 67 covers 90450 first_nodes 787373
+  anchor 85 90450->427 nodes 1123210
+  anchor 57 427->12 nodes 6241
+  anchor 74 12->0 nodes 140
+result 240828571959 primary 90450 pairwise 0 remaining 0 verdict excluded cpu 0.144277
+mask 1691494679 named 126 meeting 128 menu 13606 first 42 covers 83020 first_nodes 822758
+  anchor 34 83020->107 nodes 860434
+  anchor 102 107->12 nodes 1506
+  anchor 31 12->12 nodes 110
+  anchor 32 12->6 nodes 90
+  anchor 90 6->0 nodes 133
+result 1691494679 primary 83020 pairwise 0 remaining 0 verdict excluded cpu 0.14626
+mask 275440038679 named 128 meeting 128 menu 13269 first 110 covers 77358 first_nodes 738437
+  anchor 58 77358->183 nodes 781541
+  anchor 88 183->12 nodes 2466
+  anchor 74 12->0 nodes 182
+result 275440038679 primary 77358 pairwise 0 remaining 0 verdict excluded cpu 0.132413
+mask 378594583 named 125 meeting 129 menu 13134 first 85 covers 111201 first_nodes 966706
+  anchor 40 111201->97 nodes 1313353
+  anchor 42 97->13 nodes 1372
+  anchor 67 13->6 nodes 143
+  anchor 58 6->0 nodes 66
+result 378594583 primary 111201 pairwise 0 remaining 0 verdict excluded cpu 0.221046
+mask 103683351839 named 127 meeting 127 menu 12678 first 67 covers 81251 first_nodes 742257
+  anchor 95 81251->171 nodes 890429
+  anchor 75 171->2 nodes 2200
+  anchor 107 2->0 nodes 44
+result 103683351839 primary 81251 pairwise 0 remaining 0 verdict excluded cpu 0.142738
+mask 51858661719 named 126 meeting 130 menu 13910 first 14 covers 127631 first_nodes 1098853
+  anchor 53 127631->2078 nodes 1269062
+  anchor 86 2078->13 nodes 25040
+  anchor 109 13->6 nodes 95
+  anchor 57 6->0 nodes 31
+result 51858661719 primary 127631 pairwise 0 remaining 0 verdict excluded cpu 0.242022
+mask 276003119511 named 121 meeting 130 menu 12618 first 56 covers 129696 first_nodes 1155841
+  anchor 66 129696->606 nodes 2414629
+  anchor 36 606->36 nodes 19699
+  anchor 75 36->12 nodes 677
+  anchor 103 12->0 nodes 442
+result 276003119511 primary 129696 pairwise 0 remaining 0 verdict excluded cpu 0.366826
+mask 35743949111 named 126 meeting 130 menu 13032 first 73 covers 96622 first_nodes 856169
+  anchor 11 96622->125 nodes 931455
+  anchor 112 125->12 nodes 1481
+  anchor 106 12->6 nodes 151
+  anchor 101 6->0 nodes 46
+result 35743949111 primary 96622 pairwise 0 remaining 0 verdict excluded cpu 0.162007
+mask 3238294423 named 128 meeting 128 menu 13221 first 47 covers 78382 first_nodes 748120
+  anchor 112 78382->84 nodes 792140
+  anchor 73 84->0 nodes 1043
+result 3238294423 primary 78382 pairwise 0 remaining 0 verdict excluded cpu 0.14208
+mask 8612079895 named 127 meeting 127 menu 13049 first 64 covers 94644 first_nodes 910602
+  anchor 103 94644->319 nodes 1154781
+  anchor 48 319->2 nodes 4575
+  anchor 100 2->0 nodes 83
+result 8612079895 primary 94644 pairwise 0 remaining 0 verdict excluded cpu 0.180077
+mask 311189879 named 126 meeting 128 menu 12569 first 82 covers 74912 first_nodes 742717
+  anchor 43 74912->73 nodes 670903
+  anchor 40 73->12 nodes 899
+  anchor 111 12->6 nodes 135
+  anchor 33 6->0 nodes 105
+result 311189879 primary 74912 pairwise 0 remaining 0 verdict excluded cpu 0.12436
+mask 34378673559 named 126 meeting 128 menu 12379 first 72 covers 80958 first_nodes 722490
+  anchor 47 80958->82 nodes 713418
+  anchor 80 82->12 nodes 889
+  anchor 103 12->6 nodes 146
+  anchor 53 6->6 nodes 54
+  anchor 40 6->0 nodes 72
+result 34378673559 primary 80958 pairwise 0 remaining 0 verdict excluded cpu 0.121353
+mask 275255484727 named 126 meeting 130 menu 13366 first 73 covers 88755 first_nodes 815224
+  anchor 105 88755->162 nodes 861157
+  anchor 47 162->12 nodes 1600
+  anchor 39 12->6 nodes 138
+  anchor 55 6->6 nodes 51
+  anchor 85 6->0 nodes 65
+result 275255484727 primary 88755 pairwise 0 remaining 0 verdict excluded cpu 0.158426
+mask 9739493687 named 128 meeting 128 menu 13267 first 110 covers 77974 first_nodes 815416
+  anchor 39 77974->97 nodes 827820
+  anchor 65 97->12 nodes 1145
+  anchor 47 12->0 nodes 167
+result 9739493687 primary 77974 pairwise 0 remaining 0 verdict excluded cpu 0.146651
+mask 34737284375 named 125 meeting 129 menu 13356 first 96 covers 88755 first_nodes 885742
+  anchor 87 88755->248 nodes 1130421
+  anchor 67 248->1 nodes 4346
+  anchor 41 1->0 nodes 15
+result 34737284375 primary 88755 pairwise 0 remaining 0 verdict excluded cpu 0.18126
+mask 463875368215 named 128 meeting 130 menu 14389 first 59 covers 111635 first_nodes 1042010
+  anchor 93 111635->166 nodes 1256652
+  anchor 96 166->12 nodes 1829
+  anchor 73 12->6 nodes 152
+  anchor 110 6->0 nodes 103
+result 463875368215 primary 111635 pairwise 0 remaining 0 verdict excluded cpu 0.212197
+mask 444655927 named 127 meeting 127 menu 12864 first 43 covers 79012 first_nodes 747654
+  anchor 45 79012->2093 nodes 932429
+  anchor 53 2093->23 nodes 25905
+  anchor 59 23->0 nodes 342
+result 444655927 primary 79012 pairwise 0 remaining 0 verdict excluded cpu 0.15096
+mask 90731472159 named 125 meeting 129 menu 13378 first 103 covers 99071 first_nodes 1032983
+  anchor 77 99071->207 nodes 1308527
+  anchor 73 207->17 nodes 2867
+  anchor 97 17->0 nodes 239
+result 90731472159 primary 99071 pairwise 0 remaining 0 verdict excluded cpu 0.200929
+mask 69407369015 named 125 meeting 129 menu 11911 first 39 covers 87470 first_nodes 778880
+  anchor 40 87470->2079 nodes 1033644
+  anchor 76 2079->16 nodes 29374
+  anchor 64 16->0 nodes 256
+result 69407369015 primary 87470 pairwise 0 remaining 0 verdict excluded cpu 0.161602
+mask 103130096087 named 128 meeting 130 menu 12825 first 46 covers 82718 first_nodes 631523
+  anchor 48 82718->2081 nodes 443533
+  anchor 80 2081->14 nodes 18266
+  anchor 64 14->6 nodes 141
+  anchor 94 6->0 nodes 70
+result 103130096087 primary 82718 pairwise 0 remaining 0 verdict excluded cpu 0.099241
+mask 17255655799 named 127 meeting 127 menu 12919 first 56 covers 84107 first_nodes 738018
+  anchor 74 84107->341 nodes 920554
+  anchor 79 341->12 nodes 4455
+  anchor 104 12->6 nodes 155
+  anchor 83 6->0 nodes 71
+result 17255655799 primary 84107 pairwise 0 remaining 0 verdict excluded cpu 0.144641
+mask 550473183511 named 119 meeting 128 menu 18852 first 50 covers 323256 first_nodes 3764566
+  anchor 28 323256->19824 nodes 45512235
+  anchor 86 19824->4094 nodes 2465084
+  anchor 115 4094->863 nodes 533290
+  anchor 78 863->264 nodes 127638
+  anchor 111 264->54 nodes 34164
+  anchor 38 54->13 nodes 6836
+  anchor 102 13->0 nodes 2364
+result 550473183511 primary 323256 pairwise 0 remaining 0 verdict excluded cpu 6.77419
+mask 189064570135 named 128 meeting 130 menu 13366 first 67 covers 97492 first_nodes 743999
+  anchor 86 97492->92 nodes 719156
+  anchor 78 92->12 nodes 827
+  anchor 106 12->0 nodes 171
+result 189064570135 primary 97492 pairwise 0 remaining 0 verdict excluded cpu 0.144955
+mask 35182174519 named 126 meeting 130 menu 13578 first 39 covers 128020 first_nodes 1003189
+  anchor 73 128020->215 nodes 1234646
+  anchor 54 215->12 nodes 2168
+  anchor 31 12->6 nodes 129
+  anchor 46 6->6 nodes 59
+  anchor 47 6->0 nodes 30
+result 35182174519 primary 128020 pairwise 0 remaining 0 verdict excluded cpu 0.20533
+mask 51825238359 named 124 meeting 130 menu 13176 first 101 covers 131384 first_nodes 1026447
+  anchor 55 131384->219 nodes 1503259
+  anchor 58 219->22 nodes 3518
+  anchor 83 22->6 nodes 289
+  anchor 54 6->0 nodes 111
+result 51825238359 primary 131384 pairwise 0 remaining 0 verdict excluded cpu 0.242564
+mask 3837927711 named 125 meeting 125 menu 21069 first 41 covers 282357 first_nodes 3360513
+  anchor 112 282357->8572 nodes 14085750
+  anchor 67 8572->316 nodes 465634
+  anchor 98 316->21 nodes 17517
+  anchor 69 21->1 nodes 1333
+  anchor 109 1->0 nodes 47
+result 3837927711 primary 282357 pairwise 0 remaining 0 verdict excluded cpu 1.6612
+mask 634530071 named 128 meeting 128 menu 13726 first 32 covers 72726 first_nodes 664016
+  anchor 98 72726->2071 nodes 612013
+  anchor 53 2071->16 nodes 22561
+  anchor 77 16->0 nodes 232
+result 634530071 primary 72726 pairwise 0 remaining 0 verdict excluded cpu 0.117853
+mask 174500373783 named 127 meeting 129 menu 13409 first 68 covers 72158 first_nodes 606561
+  anchor 64 72158->2070 nodes 495009
+  anchor 46 2070->186 nodes 16062
+  anchor 54 186->6 nodes 2424
+  anchor 83 6->6 nodes 48
+  anchor 108 6->0 nodes 52
+result 174500373783 primary 72158 pairwise 0 remaining 0 verdict excluded cpu 0.106716
+mask 111720030551 named 128 meeting 130 menu 13776 first 94 covers 95683 first_nodes 910978
+  anchor 108 95683->64 nodes 679190
+  anchor 77 64->12 nodes 742
+  anchor 84 12->6 nodes 129
+  anchor 62 6->6 nodes 55
+  anchor 7 6->0 nodes 65
+result 111720030551 primary 95683 pairwise 0 remaining 0 verdict excluded cpu 0.138213
+mask 45390782871 named 122 meeting 130 menu 12128 first 15 covers 124518 first_nodes 954829
+  anchor 73 124518->724 nodes 1474150
+  anchor 87 724->16 nodes 9278
+  anchor 65 16->6 nodes 216
+  anchor 54 6->0 nodes 137
+result 45390782871 primary 124518 pairwise 0 remaining 0 verdict excluded cpu 0.178072
+mask 44308717879 named 124 meeting 130 menu 11820 first 65 covers 145661 first_nodes 985294
+  anchor 69 145661->2095 nodes 817076
+  anchor 89 2095->186 nodes 25974
+  anchor 85 186->18 nodes 2090
+  anchor 14 18->0 nodes 277
+result 44308717879 primary 145661 pairwise 0 remaining 0 verdict excluded cpu 0.153298
+mask 586875543839 named 125 meeting 125 menu 20261 first 61 covers 279004 first_nodes 2694877
+  anchor 112 279004->7130 nodes 10613259
+  anchor 92 7130->237 nodes 294626
+  anchor 73 237->7 nodes 14162
+  anchor 70 7->0 nodes 412
+result 586875543839 primary 279004 pairwise 0 remaining 0 verdict excluded cpu 1.09612
+mask 1644457247 named 127 meeting 129 menu 13143 first 66 covers 85908 first_nodes 754675
+  anchor 40 85908->2070 nodes 604455
+  anchor 104 2070->14 nodes 21364
+  anchor 30 14->6 nodes 152
+  anchor 83 6->0 nodes 78
+result 1644457247 primary 85908 pairwise 0 remaining 0 verdict excluded cpu 0.116732
+mask 634004759 named 128 meeting 128 menu 13059 first 33 covers 85746 first_nodes 709569
+  anchor 53 85746->134 nodes 808259
+  anchor 109 134->13 nodes 1374
+  anchor 50 13->0 nodes 106
+result 634004759 primary 85746 pairwise 0 remaining 0 verdict excluded cpu 0.127663
+mask 137883574647 named 127 meeting 127 menu 12769 first 59 covers 74533 first_nodes 733912
+  anchor 76 74533->165 nodes 785629
+  anchor 97 165->14 nodes 1834
+  anchor 51 14->6 nodes 151
+  anchor 86 6->0 nodes 35
+result 137883574647 primary 74533 pairwise 0 remaining 0 verdict excluded cpu 0.133257
+mask 617227575 named 127 meeting 129 menu 13251 first 47 covers 72078 first_nodes 603310
+  anchor 105 72078->73 nodes 624292
+  anchor 75 73->0 nodes 577
+result 617227575 primary 72078 pairwise 0 remaining 0 verdict excluded cpu 0.106395
+mask 140945416663 named 126 meeting 130 menu 13648 first 61 covers 83020 first_nodes 784008
+  anchor 54 83020->2070 nodes 805034
+  anchor 71 2070->6 nodes 27139
+  anchor 64 6->0 nodes 53
+result 140945416663 primary 83020 pairwise 0 remaining 0 verdict excluded cpu 0.140354
+mask 2168481631 named 120 meeting 127 menu 17071 first 35 covers 167387 first_nodes 2185680
+  anchor 72 167387->6115 nodes 8710725
+  anchor 48 6115->643 nodes 486451
+  anchor 86 643->38 nodes 49905
+  anchor 61 38->6 nodes 2880
+  anchor 96 6->0 nodes 517
+result 2168481631 primary 167387 pairwise 0 remaining 0 verdict excluded cpu 0.819953
+mask 2525029655 named 125 meeting 129 menu 13655 first 87 covers 83020 first_nodes 883486
+  anchor 29 83020->2070 nodes 1161410
+  anchor 74 2070->19 nodes 35480
+  anchor 95 19->12 nodes 270
+  anchor 58 12->0 nodes 195
+result 2525029655 primary 83020 pairwise 0 remaining 0 verdict excluded cpu 0.176675
+mask 344142800159 named 126 meeting 128 menu 12659 first 72 covers 75037 first_nodes 742460
+  anchor 64 75037->69 nodes 731331
+  anchor 98 69->12 nodes 810
+  anchor 109 12->6 nodes 158
+  anchor 49 6->6 nodes 57
+  anchor 95 6->0 nodes 84
+result 344142800159 primary 75037 pairwise 0 remaining 0 verdict excluded cpu 0.115947
+mask 344201520415 named 121 meeting 129 menu 12037 first 83 covers 90450 first_nodes 859974
+  anchor 69 90450->830 nodes 1612032
+  anchor 93 830->18 nodes 16003
+  anchor 104 18->0 nodes 446
+result 344201520415 primary 90450 pairwise 0 remaining 0 verdict excluded cpu 0.192099
+mask 103369697559 named 124 meeting 130 menu 13179 first 66 covers 131384 first_nodes 1020541
+  anchor 76 131384->219 nodes 1527810
+  anchor 113 219->15 nodes 3261
+  anchor 74 15->7 nodes 220
+  anchor 83 7->0 nodes 106
+result 103369697559 primary 131384 pairwise 0 remaining 0 verdict excluded cpu 0.222301
+mask 17525989719 named 128 meeting 130 menu 13490 first 48 covers 106896 first_nodes 851456
+  anchor 27 106896->2098 nodes 790844
+  anchor 102 2098->13 nodes 17677
+  anchor 89 13->6 nodes 130
+  anchor 77 6->0 nodes 70
+result 17525989719 primary 106896 pairwise 0 remaining 0 verdict excluded cpu 0.153523
+mask 43369195799 named 127 meeting 130 menu 15606 first 7 covers 175442 first_nodes 1458569
+  anchor 97 175442->862 nodes 2771039
+  anchor 80 862->14 nodes 15675
+  anchor 60 14->0 nodes 152
+result 43369195799 primary 175442 pairwise 0 remaining 0 verdict excluded cpu 0.327731
+mask 137481169879 named 120 meeting 127 menu 19979 first 48 covers 388692 first_nodes 3871006
+  anchor 97 388692->35128 nodes 46335911
+  anchor 100 35128->7137 nodes 4622734
+  anchor 108 7137->684 nodes 868276
+  anchor 68 684->112 nodes 93474
+  anchor 70 112->22 nodes 17730
+  anchor 89 22->6 nodes 3292
+  anchor 38 6->1 nodes 674
+  anchor 113 1->0 nodes 89
+result 137481169879 primary 388692 pairwise 0 remaining 0 verdict excluded cpu 4.88642
+mask 343618381175 named 125 meeting 129 menu 11880 first 10 covers 102970 first_nodes 898489
+  anchor 51 102970->105 nodes 797705
+  anchor 49 105->12 nodes 964
+  anchor 50 12->6 nodes 126
+  anchor 52 6->6 nodes 56
+  anchor 103 6->0 nodes 54
+result 343618381175 primary 102970 pairwise 0 remaining 0 verdict excluded cpu 0.142135
+mask 68765756215 named 125 meeting 129 menu 12353 first 56 covers 87424 first_nodes 781210
+  anchor 88 87424->2085 nodes 947143
+  anchor 111 2085->14 nodes 28121
+  anchor 84 14->0 nodes 200
+result 68765756215 primary 87424 pairwise 0 remaining 0 verdict excluded cpu 0.148961
+mask 292613873943 named 114 meeting 130 menu 12252 first 8 covers 310140 first_nodes 2087857
+  anchor 45 310140->26284 nodes 12460386
+  anchor 82 26284->2218 nodes 1049161
+  anchor 63 2218->274 nodes 91181
+  anchor 65 274->56 nodes 11714
+  anchor 99 56->4 nodes 4680
+  anchor 37 4->4 nodes 121
+  anchor 56 4->4 nodes 420
+  anchor 103 4->4 nodes 145
+  anchor 55 4->2 nodes 475
+  anchor 80 2->2 nodes 39
+  anchor 108 2->0 nodes 433
+result 292613873943 primary 310140 pairwise 0 remaining 0 verdict excluded cpu 1.14054
+mask 209871799 named 125 meeting 129 menu 12252 first 29 covers 74426 first_nodes 612786
+  anchor 88 74426->69 nodes 389318
+  anchor 89 69->12 nodes 623
+  anchor 93 12->6 nodes 103
+  anchor 96 6->6 nodes 54
+  anchor 63 6->0 nodes 67
+result 209871799 primary 74426 pairwise 0 remaining 0 verdict excluded cpu 0.07899
+mask 511763735 named 127 meeting 127 menu 12946 first 54 covers 82864 first_nodes 788325
+  anchor 78 82864->290 nodes 888409
+  anchor 89 290->1 nodes 3873
+  anchor 70 1->0 nodes 19
+result 511763735 primary 82864 pairwise 0 remaining 0 verdict excluded cpu 0.139595
+mask 2357354815 named 128 meeting 129 menu 13863 first 69 covers 69180 first_nodes 686874
+  anchor 102 69180->68 nodes 459265
+  anchor 95 68->0 nodes 806
+result 2357354815 primary 69180 pairwise 0 remaining 0 verdict excluded cpu 0.090936
+mask 3196199191 named 123 meeting 127 menu 19595 first 69 covers 232483 first_nodes 3091756
+  anchor 99 232483->4787 nodes 13136346
+  anchor 62 4787->115 nodes 284179
+  anchor 41 115->11 nodes 6813
+  anchor 50 11->1 nodes 734
+  anchor 89 1->0 nodes 32
+result 3196199191 primary 232483 pairwise 0 remaining 0 verdict excluded cpu 1.47543
+mask 274928496919 named 124 meeting 126 menu 20125 first 56 covers 235125 first_nodes 3110146
+  anchor 100 235125->2550 nodes 8502129
+  anchor 74 2550->52 nodes 98284
+  anchor 83 52->6 nodes 1890
+  anchor 110 6->6 nodes 97
+  anchor 48 6->6 nodes 90
+  anchor 113 6->0 nodes 367
+result 274928496919 primary 235125 pairwise 0 remaining 0 verdict excluded cpu 0.968893
+mask 893404668183 named 121 meeting 130 menu 12618 first 76 covers 129696 first_nodes 1151589
+  anchor 86 129696->606 nodes 2409449
+  anchor 96 606->36 nodes 16893
+  anchor 81 36->0 nodes 1202
+result 893404668183 primary 129696 pairwise 0 remaining 0 verdict excluded cpu 0.340266
+mask 274929378711 named 120 meeting 129 menu 12618 first 55 covers 129696 first_nodes 1316294
+  anchor 66 129696->888 nodes 3503815
+  anchor 44 888->56 nodes 37679
+  anchor 36 56->22 nodes 2167
+  anchor 64 22->1 nodes 987
+  anchor 62 1->0 nodes 52
+result 274929378711 primary 129696 pairwise 0 remaining 0 verdict excluded cpu 0.468045
+mask 824685192471 named 121 meeting 130 menu 12618 first 67 covers 129696 first_nodes 1155420
+  anchor 74 129696->606 nodes 2423262
+  anchor 44 606->36 nodes 19657
+  anchor 84 36->12 nodes 703
+  anchor 52 12->6 nodes 298
+  anchor 108 6->0 nodes 250
+result 824685192471 primary 129696 pairwise 0 remaining 0 verdict excluded cpu 0.340037
+mask 579167519 named 127 meeting 129 menu 12954 first 95 covers 83652 first_nodes 659780
+  anchor 96 83652->2082 nodes 547410
+  anchor 45 2082->16 nodes 23468
+  anchor 52 16->12 nodes 169
+  anchor 84 12->0 nodes 46
+result 579167519 primary 83652 pairwise 0 remaining 0 verdict excluded cpu 0.10347
+mask 209398554935 named 125 meeting 129 menu 13324 first 75 covers 85131 first_nodes 950693
+  anchor 49 85131->132 nodes 1211165
+  anchor 94 132->1 nodes 2184
+  anchor 67 1->0 nodes 15
+result 209398554935 primary 85131 pairwise 0 remaining 0 verdict excluded cpu 0.17969
+mask 209936823 named 128 meeting 130 menu 13422 first 60 covers 90742 first_nodes 698254
+  anchor 87 90742->86 nodes 556141
+  anchor 92 86->13 nodes 593
+  anchor 104 13->0 nodes 111
+result 209936823 primary 90742 pairwise 0 remaining 0 verdict excluded cpu 0.113441
+mask 34376770903 named 125 meeting 129 menu 12020 first 52 covers 81212 first_nodes 762392
+  anchor 68 81212->287 nodes 763199
+  anchor 85 287->12 nodes 3610
+  anchor 111 12->0 nodes 165
+result 34376770903 primary 81212 pairwise 0 remaining 0 verdict excluded cpu 0.127295
+mask 87510017311 named 119 meeting 127 menu 16302 first 70 covers 208450 first_nodes 2147346
+  anchor 78 208450->11088 nodes 12300380
+  anchor 94 11088->671 nodes 745244
+  anchor 76 671->33 nodes 36485
+  anchor 58 33->2 nodes 2197
+  anchor 83 2->0 nodes 170
+result 87510017311 primary 208450 pairwise 0 remaining 0 verdict excluded cpu 1.18648
+mask 275964518871 named 122 meeting 130 menu 12140 first 38 covers 102450 first_nodes 868889
+  anchor 54 102450->534 nodes 1150591
+  anchor 98 534->16 nodes 7151
+  anchor 51 16->6 nodes 201
+  anchor 82 6->0 nodes 167
+result 275964518871 primary 102450 pairwise 0 remaining 0 verdict excluded cpu 0.15278
+mask 52899112215 named 125 meeting 129 menu 12286 first 75 covers 95290 first_nodes 862090
+  anchor 85 95290->467 nodes 1069799
+  anchor 49 467->14 nodes 5989
+  anchor 81 14->6 nodes 206
+  anchor 64 6->0 nodes 121
+result 52899112215 primary 95290 pairwise 0 remaining 0 verdict excluded cpu 0.157186
+mask 653121317143 named 124 meeting 130 menu 13208 first 78 covers 131384 first_nodes 1023479
+  anchor 88 131384->219 nodes 1527403
+  anchor 7 219->14 nodes 3398
+  anchor 86 14->0 nodes 241
+result 653121317143 primary 131384 pairwise 0 remaining 0 verdict excluded cpu 0.22143
+mask 137457969055 named 124 meeting 126 menu 19695 first 46 covers 228126 first_nodes 2747299
+  anchor 108 228126->2615 nodes 9175514
+  anchor 41 2615->54 nodes 118496
+  anchor 72 54->8 nodes 2298
+  anchor 57 8->0 nodes 467
+result 137457969055 primary 228126 pairwise 0 remaining 0 verdict excluded cpu 1.0864
+mask 378242492695 named 126 meeting 130 menu 13600 first 46 covers 128020 first_nodes 995774
+  anchor 58 128020->215 nodes 1206196
+  anchor 97 215->12 nodes 2551
+  anchor 110 12->6 nodes 104
+  anchor 86 6->0 nodes 97
+result 378242492695 primary 128020 pairwise 0 remaining 0 verdict excluded cpu 0.179814
+mask 584402166039 named 122 meeting 130 menu 12156 first 8 covers 102450 first_nodes 858664
+  anchor 75 102450->2084 nodes 1295161
+  anchor 58 2084->186 nodes 27844
+  anchor 105 186->6 nodes 2830
+  anchor 83 6->6 nodes 54
+  anchor 87 6->0 nodes 123
+result 584402166039 primary 102450 pairwise 0 remaining 0 verdict excluded cpu 0.163574
+mask 275415197023 named 125 meeting 128 menu 12149 first 55 covers 72260 first_nodes 600242
+  anchor 85 72260->201 nodes 674488
+  anchor 77 201->0 nodes 2070
+result 275415197023 primary 72260 pairwise 0 remaining 0 verdict excluded cpu 0.103629
+mask 141784396095 named 122 meeting 128 menu 22987 first 52 covers 768546 first_nodes 9919972
+  anchor 112 768546->66465 nodes 103456002
+  anchor 109 66465->5840 nodes 9025859
+  anchor 102 5840->604 nodes 827529
+  anchor 58 604->60 nodes 85575
+  anchor 98 60->2 nodes 10359
+  anchor 111 2->0 nodes 246
+result 141784396095 primary 768546 pairwise 0 remaining 0 verdict excluded cpu 10.9512
+mask 275717055775 named 125 meeting 129 menu 11750 first 57 covers 99834 first_nodes 849481
+  anchor 98 99834->351 nodes 1078066
+  anchor 73 351->14 nodes 4655
+  anchor 38 14->0 nodes 174
+result 275717055775 primary 99834 pairwise 0 remaining 0 verdict excluded cpu 0.151502
+mask 44577743127 named 124 meeting 130 menu 11441 first 52 covers 154002 first_nodes 1072999
+  anchor 46 154002->800 nodes 1804111
+  anchor 81 800->13 nodes 10231
+  anchor 8 13->0 nodes 152
+result 44577743127 primary 154002 pairwise 0 remaining 0 verdict excluded cpu 0.221895
+mask 584425955703 named 128 meeting 129 menu 13538 first 107 covers 92675 first_nodes 919718
+  anchor 68 92675->95 nodes 832440
+  anchor 65 95->12 nodes 1154
+  anchor 66 12->6 nodes 134
+  anchor 51 6->0 nodes 109
+result 584425955703 primary 92675 pairwise 0 remaining 0 verdict excluded cpu 0.152327
+mask 9950028087 named 125 meeting 130 menu 13506 first 83 covers 77272 first_nodes 748665
+  anchor 32 77272->56 nodes 564191
+  anchor 49 56->12 nodes 646
+  anchor 85 12->6 nodes 94
+  anchor 93 6->0 nodes 68
+result 9950028087 primary 77272 pairwise 0 remaining 0 verdict excluded cpu 0.114281
+mask 37597770047 named 126 meeting 126 menu 12807 first 52 covers 89923 first_nodes 780088
+  anchor 109 89923->701 nodes 1063411
+  anchor 66 701->18 nodes 10322
+  anchor 113 18->0 nodes 330
+result 37597770047 primary 89923 pairwise 0 remaining 0 verdict excluded cpu 0.149789
+mask 189591068959 named 127 meeting 127 menu 12812 first 63 covers 84795 first_nodes 798967
+  anchor 100 84795->335 nodes 944681
+  anchor 90 335->12 nodes 4562
+  anchor 85 12->0 nodes 188
+result 189591068959 primary 84795 pairwise 0 remaining 0 verdict excluded cpu 0.139951
+mask 51850010999 named 128 meeting 129 menu 14033 first 12 covers 102290 first_nodes 882809
+  anchor 75 102290->160 nodes 1175721
+  anchor 69 160->14 nodes 2109
+  anchor 103 14->0 nodes 120
+result 51850010999 primary 102290 pairwise 0 remaining 0 verdict excluded cpu 0.187797
+mask 69839513879 named 126 meeting 130 menu 11662 first 87 covers 76495 first_nodes 610854
+  anchor 39 76495->61 nodes 436239
+  anchor 70 61->12 nodes 390
+  anchor 62 12->0 nodes 125
+result 69839513879 primary 76495 pairwise 0 remaining 0 verdict excluded cpu 0.085646
+mask 86516048663 named 125 meeting 129 menu 12764 first 22 covers 76212 first_nodes 730263
+  anchor 77 76212->60 nodes 511034
+  anchor 76 60->14 nodes 610
+  anchor 75 14->6 nodes 136
+  anchor 90 6->6 nodes 57
+  anchor 99 6->0 nodes 83
+result 86516048663 primary 76212 pairwise 0 remaining 0 verdict excluded cpu 0.105177
+mask 278652805591 named 128 meeting 130 menu 12724 first 92 covers 88720 first_nodes 687639
+  anchor 72 88720->2080 nodes 505635
+  anchor 84 2080->13 nodes 14396
+  anchor 64 13->13 nodes 104
+  anchor 104 13->0 nodes 75
+result 278652805591 primary 88720 pairwise 0 remaining 0 verdict excluded cpu 0.112521
+mask 295295803863 named 126 meeting 130 menu 12252 first 91 covers 97790 first_nodes 788262
+  anchor 83 97790->105 nodes 740460
+  anchor 74 105->0 nodes 988
+result 295295803863 primary 97790 pairwise 0 remaining 0 verdict excluded cpu 0.126231
+mask 394420535 named 122 meeting 130 menu 12358 first 29 covers 105108 first_nodes 884139
+  anchor 98 105108->2106 nodes 1307879
+  anchor 53 2106->21 nodes 31952
+  anchor 80 21->0 nodes 256
+result 394420535 primary 105108 pairwise 0 remaining 0 verdict excluded cpu 0.180419
+mask 180793623 named 125 meeting 129 menu 13127 first 43 covers 111201 first_nodes 946364
+  anchor 97 111201->100 nodes 1342729
+  anchor 87 100->12 nodes 1464
+  anchor 75 12->6 nodes 149
+  anchor 108 6->0 nodes 91
+result 180793623 primary 111201 pairwise 0 remaining 0 verdict excluded cpu 0.199194
+mask 154996334903 named 127 meeting 130 menu 15383 first 48 covers 175442 first_nodes 1471706
+  anchor 73 175442->188 nodes 2010391
+  anchor 63 188->18 nodes 2455
+  anchor 47 18->6 nodes 386
+  anchor 55 6->6 nodes 54
+  anchor 81 6->0 nodes 31
+result 154996334903 primary 175442 pairwise 0 remaining 0 verdict excluded cpu 0.309566
+mask 554126340383 named 125 meeting 125 menu 20034 first 56 covers 254773 first_nodes 2679615
+  anchor 73 254773->6439 nodes 9678461
+  anchor 70 6439->155 nodes 259637
+  anchor 118 155->18 nodes 7771
+  anchor 82 18->0 nodes 709
+result 554126340383 primary 254773 pairwise 0 remaining 0 verdict excluded cpu 1.08984
+mask 4504838463 named 128 meeting 128 menu 12857 first 41 covers 77836 first_nodes 650852
+  anchor 72 77836->195 nodes 548159
+  anchor 42 195->21 nodes 1557
+  anchor 51 21->0 nodes 161
+result 4504838463 primary 77836 pairwise 0 remaining 0 verdict excluded cpu 0.09117
+mask 137767182647 named 126 meeting 130 menu 13340 first 98 covers 85131 first_nodes 842709
+  anchor 27 85131->2070 nodes 807524
+  anchor 53 2070->29 nodes 24477
+  anchor 72 29->12 nodes 291
+  anchor 60 12->0 nodes 181
+result 137767182647 primary 85131 pairwise 0 remaining 0 verdict excluded cpu 0.144865
+mask 76790391063 named 128 meeting 130 menu 12700 first 65 covers 95038 first_nodes 704361
+  anchor 75 95038->2084 nodes 625848
+  anchor 82 2084->283 nodes 17440
+  anchor 93 283->0 nodes 2819
+result 76790391063 primary 95038 pairwise 0 remaining 0 verdict excluded cpu 0.110739
+mask 2864853271 named 120 meeting 128 menu 17376 first 42 covers 277140 first_nodes 3623902
+  anchor 91 277140->32880 nodes 23735893
+  anchor 109 32880->3964 nodes 2892397
+  anchor 100 3964->573 nodes 375730
+  anchor 111 573->81 nodes 52856
+  anchor 69 81->11 nodes 7851
+  anchor 76 11->0 nodes 971
+result 2864853271 primary 277140 pairwise 0 remaining 0 verdict excluded cpu 2.42425
+mask 68872595255 named 126 meeting 129 menu 12637 first 67 covers 103080 first_nodes 919788
+  anchor 49 103080->2106 nodes 813110
+  anchor 39 2106->13 nodes 19130
+  anchor 58 13->12 nodes 127
+  anchor 72 12->6 nodes 142
+  anchor 97 6->0 nodes 117
+result 68872595255 primary 103080 pairwise 0 remaining 0 verdict excluded cpu 0.13909
+mask 17716804895 named 125 meeting 125 menu 20988 first 60 covers 325979 first_nodes 3366403
+  anchor 73 325979->10549 nodes 13653065
+  anchor 66 10549->548 nodes 475773
+  anchor 64 548->34 nodes 28910
+  anchor 88 34->1 nodes 1706
+  anchor 100 1->0 nodes 48
+result 17716804895 primary 325979 pairwise 0 remaining 0 verdict excluded cpu 1.52414
+mask 328233271 named 125 meeting 129 menu 11749 first 42 covers 99247 first_nodes 915929
+  anchor 93 99247->432 nodes 995747
+  anchor 47 432->3 nodes 5469
+  anchor 54 3->0 nodes 22
+result 328233271 primary 99247 pairwise 0 remaining 0 verdict excluded cpu 0.153411
+mask 719466775 named 120 meeting 128 menu 18222 first 43 covers 187007 first_nodes 2738405
+  anchor 104 187007->22250 nodes 16109762
+  anchor 91 22250->2937 nodes 1931004
+  anchor 109 2937->443 nodes 266141
+  anchor 111 443->93 nodes 39390
+  anchor 69 93->23 nodes 7907
+  anchor 31 23->16 nodes 1346
+  anchor 22 16->10 nodes 935
+  anchor 113 10->2 nodes 1535
+  anchor 67 2->1 nodes 199
+  anchor 33 1->1 nodes 31
+  anchor 60 1->1 nodes 26
+  anchor 99 1->1 nodes 42
+  anchor 50 1->1 nodes 59
+  anchor 77 1->0 nodes 337
+result 719466775 primary 187007 pairwise 0 remaining 0 verdict excluded cpu 1.8378
+mask 327250231 named 127 meeting 129 menu 12833 first 39 covers 74235 first_nodes 761601
+  anchor 55 74235->84 nodes 756296
+  anchor 107 84->12 nodes 1077
+  anchor 85 12->0 nodes 172
+result 327250231 primary 74235 pairwise 0 remaining 0 verdict excluded cpu 0.138122
+mask 154695394615 named 128 meeting 130 menu 12534 first 90 covers 80482 first_nodes 644625
+  anchor 53 80482->2070 nodes 441038
+  anchor 54 2070->12 nodes 17090
+  anchor 49 12->0 nodes 74
+result 154695394615 primary 80482 pairwise 0 remaining 0 verdict excluded cpu 0.106181
+mask 35207014711 named 127 meeting 129 menu 13371 first 100 covers 76879 first_nodes 763994
+  anchor 83 76879->98 nodes 758425
+  anchor 108 98->12 nodes 1177
+  anchor 65 12->0 nodes 165
+result 35207014711 primary 76879 pairwise 0 remaining 0 verdict excluded cpu 0.132398
+mask 34378736983 named 126 meeting 129 menu 13782 first 52 covers 94644 first_nodes 852057
+  anchor 111 94644->90 nodes 902983
+  anchor 28 90->18 nodes 947
+  anchor 100 18->12 nodes 227
+  anchor 68 12->0 nodes 258
+result 34378736983 primary 94644 pairwise 0 remaining 0 verdict excluded cpu 0.155151
+mask 17473823063 named 125 meeting 130 menu 13514 first 43 covers 77272 first_nodes 749992
+  anchor 37 77272->2072 nodes 549747
+  anchor 108 2072->12 nodes 17644
+  anchor 10 12->6 nodes 119
+  anchor 87 6->0 nodes 71
+result 17473823063 primary 77272 pairwise 0 remaining 0 verdict excluded cpu 0.129168
+mask 137816596791 named 127 meeting 130 menu 15383 first 39 covers 175442 first_nodes 1460278
+  anchor 54 175442->188 nodes 2005401
+  anchor 73 188->18 nodes 2439
+  anchor 38 18->6 nodes 383
+  anchor 92 6->0 nodes 34
+result 137816596791 primary 175442 pairwise 0 remaining 0 verdict excluded cpu 0.322448
+mask 17742193951 named 127 meeting 129 menu 12848 first 56 covers 96878 first_nodes 806565
+  anchor 72 96878->113 nodes 953045
+  anchor 55 113->15 nodes 1171
+  anchor 87 15->6 nodes 176
+  anchor 50 6->0 nodes 80
+result 17742193951 primary 96878 pairwise 0 remaining 0 verdict excluded cpu 0.164019
+mask 155235524895 named 126 meeting 128 menu 12266 first 64 covers 81726 first_nodes 719495
+  anchor 51 81726->199 nodes 703288
+  anchor 53 199->12 nodes 2092
+  anchor 52 12->6 nodes 129
+  anchor 70 6->0 nodes 100
+result 155235524895 primary 81726 pairwise 0 remaining 0 verdict excluded cpu 0.123241
+mask 68799259095 named 126 meeting 130 menu 12116 first 37 covers 92708 first_nodes 731111
+  anchor 106 92708->161 nodes 653452
+  anchor 45 161->13 nodes 1279
+  anchor 94 13->0 nodes 133
+result 68799259095 primary 92708 pairwise 0 remaining 0 verdict excluded cpu 0.122917
+mask 283518398743 named 119 meeting 128 menu 16702 first 75 covers 158590 first_nodes 2284566
+  anchor 35 158590->5776 nodes 9818166
+  anchor 97 5776->263 nodes 367288
+  anchor 111 263->15 nodes 16598
+  anchor 63 15->0 nodes 1099
+result 283518398743 primary 158590 pairwise 0 remaining 0 verdict excluded cpu 1.06166
+mask 17259848151 named 127 meeting 129 menu 13300 first 85 covers 83652 first_nodes 662347
+  anchor 61 83652->118 nodes 867706
+  anchor 94 118->2 nodes 915
+  anchor 64 2->0 nodes 23
+result 17259848151 primary 83652 pairwise 0 remaining 0 verdict excluded cpu 0.14809
+mask 586892321047 named 124 meeting 126 menu 19601 first 60 covers 277987 first_nodes 3174398
+  anchor 110 277987->3722 nodes 12401594
+  anchor 98 3722->56 nodes 165742
+  anchor 87 56->7 nodes 2222
+  anchor 113 7->0 nodes 424
+result 586892321047 primary 277987 pairwise 0 remaining 0 verdict excluded cpu 1.52458
+mask 35182240087 named 128 meeting 130 menu 14746 first 56 covers 148270 first_nodes 1316571
+  anchor 87 148270->458 nodes 1575259
+  anchor 44 458->15 nodes 5433
+  anchor 41 15->0 nodes 114
+result 35182240087 primary 148270 pairwise 0 remaining 0 verdict excluded cpu 0.259459
+mask 51850076471 named 128 meeting 129 menu 13645 first 99 covers 96048 first_nodes 803331
+  anchor 102 96048->2152 nodes 853692
+  anchor 73 2152->18 nodes 25085
+  anchor 106 18->0 nodes 311
+result 51850076471 primary 96048 pairwise 0 remaining 0 verdict excluded cpu 0.164225
+mask 17926611287 named 127 meeting 129 menu 13124 first 41 covers 83652 first_nodes 754305
+  anchor 98 83652->102 nodes 843408
+  anchor 47 102->12 nodes 1173
+  anchor 96 12->0 nodes 162
+result 17926611287 primary 83652 pairwise 0 remaining 0 verdict excluded cpu 0.152038
+mask 8799805855 named 128 meeting 129 menu 13464 first 94 covers 95977 first_nodes 861130
+  anchor 107 95977->130 nodes 866382
+  anchor 78 130->0 nodes 1673
+result 8799805855 primary 95977 pairwise 0 remaining 0 verdict excluded cpu 0.154975
+mask 137489429311 named 120 meeting 128 menu 19980 first 46 covers 388692 first_nodes 3893995
+  anchor 39 388692->35128 nodes 46939381
+  anchor 107 35128->3238 nodes 4260916
+  anchor 63 3238->320 nodes 402751
+  anchor 94 320->28 nodes 39680
+  anchor 69 28->4 nodes 4822
+  anchor 76 4->0 nodes 700
+result 137489429311 primary 388692 pairwise 0 remaining 0 verdict excluded cpu 5.22238
+mask 26315351327 named 128 meeting 129 menu 13555 first 100 covers 98138 first_nodes 839600
+  anchor 85 98138->118 nodes 893485
+  anchor 68 118->13 nodes 1389
+  anchor 83 13->6 nodes 160
+  anchor 73 6->0 nodes 85
+result 26315351327 primary 98138 pairwise 0 remaining 0 verdict excluded cpu 0.157898
+mask 43234945431 named 127 meeting 127 menu 13261 first 39 covers 100366 first_nodes 878407
+  anchor 93 100366->354 nodes 1279972
+  anchor 107 354->6 nodes 5989
+  anchor 63 6->0 nodes 104
+result 43234945431 primary 100366 pairwise 0 remaining 0 verdict excluded cpu 0.180699
+mask 9429083423 named 128 meeting 129 menu 13251 first 99 covers 97028 first_nodes 834344
+  anchor 64 97028->129 nodes 864278
+  anchor 67 129->18 nodes 1601
+  anchor 41 18->0 nodes 259
+result 9429083423 primary 97028 pairwise 0 remaining 0 verdict excluded cpu 0.146246
+mask 140190704927 named 128 meeting 129 menu 13393 first 58 covers 85072 first_nodes 893402
+  anchor 109 85072->119 nodes 783608
+  anchor 106 119->13 nodes 1209
+  anchor 105 13->6 nodes 112
+  anchor 99 6->0 nodes 92
+result 140190704927 primary 85072 pairwise 0 remaining 0 verdict excluded cpu 0.134603
+mask 34670928183 named 126 meeting 128 menu 12734 first 94 covers 93105 first_nodes 875649
+  anchor 112 93105->202 nodes 786971
+  anchor 50 202->12 nodes 2581
+  anchor 48 12->6 nodes 134
+  anchor 51 6->6 nodes 61
+  anchor 77 6->0 nodes 94
+result 34670928183 primary 93105 pairwise 0 remaining 0 verdict excluded cpu 0.13873
+mask 2474795319 named 126 meeting 129 menu 13127 first 56 covers 102842 first_nodes 975483
+  anchor 93 102842->89 nodes 809237
+  anchor 71 89->18 nodes 884
+  anchor 81 18->6 nodes 218
+  anchor 97 6->0 nodes 99
+result 2474795319 primary 102842 pairwise 0 remaining 0 verdict excluded cpu 0.14815
+mask 43369163031 named 127 meeting 127 menu 13007 first 53 covers 108262 first_nodes 869040
+  anchor 88 108262->337 nodes 1283665
+  anchor 78 337->12 nodes 4440
+  anchor 100 12->0 nodes 190
+result 43369163031 primary 108262 pairwise 0 remaining 0 verdict excluded cpu 0.171077
+mask 3775161631 named 128 meeting 129 menu 13738 first 84 covers 72213 first_nodes 796341
+  anchor 105 72213->59 nodes 665731
+  anchor 98 59->0 nodes 824
+result 3775161631 primary 72213 pairwise 0 remaining 0 verdict excluded cpu 0.13103
+mask 584425957687 named 127 meeting 129 menu 12942 first 106 covers 85005 first_nodes 900116
+  anchor 11 85005->92 nodes 733851
+  anchor 87 92->13 nodes 1113
+  anchor 82 13->0 nodes 238
+result 584425957687 primary 85005 pairwise 0 remaining 0 verdict excluded cpu 0.139145
+mask 19931620639 named 127 meeting 129 menu 12889 first 45 covers 72558 first_nodes 695104
+  anchor 99 72558->82 nodes 605374
+  anchor 75 82->12 nodes 919
+  anchor 109 12->6 nodes 163
+  anchor 59 6->0 nodes 97
+result 19931620639 primary 72558 pairwise 0 remaining 0 verdict excluded cpu 0.108988
+mask 28454446367 named 128 meeting 129 menu 13498 first 63 covers 90533 first_nodes 938539
+  anchor 98 90533->96 nodes 829736
+  anchor 99 96->12 nodes 994
+  anchor 57 12->0 nodes 195
+result 28454446367 primary 90533 pairwise 0 remaining 0 verdict excluded cpu 0.150838
+mask 89139470647 named 125 meeting 129 menu 12203 first 76 covers 81212 first_nodes 782065
+  anchor 93 81212->208 nodes 906877
+  anchor 65 208->13 nodes 2882
+  anchor 94 13->0 nodes 165
+result 89139470647 primary 81212 pairwise 0 remaining 0 verdict excluded cpu 0.136812
+mask 3854704919 named 125 meeting 125 menu 20912 first 69 covers 268387 first_nodes 3143493
+  anchor 113 268387->8417 nodes 12407924
+  anchor 8 8417->390 nodes 444788
+  anchor 79 390->16 nodes 19943
+  anchor 101 16->1 nodes 753
+  anchor 41 1->0 nodes 21
+result 3854704919 primary 268387 pairwise 0 remaining 0 verdict excluded cpu 1.43355
+mask 193292428567 named 128 meeting 130 menu 12430 first 74 covers 87201 first_nodes 687748
+  anchor 85 87201->89 nodes 492511
+  anchor 107 89->0 nodes 862
+result 193292428567 primary 87201 pairwise 0 remaining 0 verdict excluded cpu 0.111413
+mask 283518267679 named 120 meeting 127 menu 16427 first 49 covers 228704 first_nodes 2466575
+  anchor 89 228704->9556 nodes 12689462
+  anchor 66 9556->1082 nodes 716116
+  anchor 77 1082->16 nodes 88109
+  anchor 99 16->4 nodes 1194
+  anchor 60 4->0 nodes 319
+result 283518267679 primary 228704 pairwise 0 remaining 0 verdict excluded cpu 1.20995
+mask 17716802911 named 125 meeting 125 menu 20353 first 49 covers 228480 first_nodes 2400857
+  anchor 77 228480->5590 nodes 9685524
+  anchor 90 5590->170 nodes 258630
+  anchor 73 170->11 nodes 8089
+  anchor 61 11->0 nodes 511
+result 17716802911 primary 228480 pairwise 0 remaining 0 verdict excluded cpu 1.14099
+mask 17792528727 named 125 meeting 127 menu 11924 first 111 covers 76286 first_nodes 706989
+  anchor 68 76286->264 nodes 753737
+  anchor 86 264->12 nodes 3079
+  anchor 105 12->0 nodes 167
+result 17792528727 primary 76286 pairwise 0 remaining 0 verdict excluded cpu 0.116364
+mask 292674478423 named 128 meeting 129 menu 13279 first 23 covers 102452 first_nodes 920066
+  anchor 107 102452->121 nodes 838445
+  anchor 50 121->1 nodes 1541
+  anchor 109 1->0 nodes 4
+result 292674478423 primary 102452 pairwise 0 remaining 0 verdict excluded cpu 0.158816
+mask 77599957271 named 125 meeting 130 menu 13506 first 83 covers 77272 first_nodes 739211
+  anchor 8 77272->56 nodes 549109
+  anchor 108 56->12 nodes 543
+  anchor 56 12->6 nodes 125
+  anchor 54 6->0 nodes 79
+result 77599957271 primary 77272 pairwise 0 remaining 0 verdict excluded cpu 0.115785
+mask 2164320095 named 120 meeting 127 menu 16736 first 35 covers 208931 first_nodes 2147437
+  anchor 72 208931->7890 nodes 9492578
+  anchor 96 7890->148 nodes 542058
+  anchor 55 148->15 nodes 9614
+  anchor 86 15->8 nodes 692
+  anchor 61 8->0 nodes 595
+result 2164320095 primary 208931 pairwise 0 remaining 0 verdict excluded cpu 0.923208
+mask 274928660767 named 122 meeting 128 menu 22993 first 57 covers 768546 first_nodes 10083794
+  anchor 41 768546->66465 nodes 105865889
+  anchor 85 66465->8024 nodes 10058035
+  anchor 52 8024->729 nodes 1149841
+  anchor 112 729->88 nodes 109026
+  anchor 91 88->11 nodes 13409
+  anchor 102 11->2 nodes 1747
+  anchor 96 2->0 nodes 426
+result 274928660767 primary 768546 pairwise 0 remaining 0 verdict excluded cpu 12.3438
+mask 617227551 named 128 meeting 128 menu 14190 first 39 covers 83626 first_nodes 697298
+  anchor 29 83626->96 nodes 698674
+  anchor 106 96->14 nodes 741
+  anchor 66 14->6 nodes 141
+  anchor 87 6->0 nodes 73
+result 617227551 primary 83626 pairwise 0 remaining 0 verdict excluded cpu 0.12033
+mask 35209142551 named 127 meeting 129 menu 12607 first 49 covers 95962 first_nodes 852441
+  anchor 73 95962->2112 nodes 902693
+  anchor 83 2112->187 nodes 22535
+  anchor 106 187->8 nodes 2325
+  anchor 94 8->7 nodes 115
+  anchor 64 7->6 nodes 58
+  anchor 84 6->0 nodes 75
+result 35209142551 primary 95962 pairwise 0 remaining 0 verdict excluded cpu 0.167737
+mask 172109619511 named 125 meeting 129 menu 11946 first 58 covers 81866 first_nodes 770560
+  anchor 48 81866->318 nodes 972601
+  anchor 35 318->12 nodes 4467
+  anchor 74 12->0 nodes 173
+result 172109619511 primary 81866 pairwise 0 remaining 0 verdict excluded cpu 0.147559
+mask 274930626847 named 123 meeting 128 menu 22484 first 40 covers 490010 first_nodes 6457410
+  anchor 96 490010->23487 nodes 42568160
+  anchor 52 23487->1321 nodes 2103050
+  anchor 91 1321->43 nodes 126509
+  anchor 78 43->2 nodes 5345
+  anchor 109 2->1 nodes 170
+  anchor 98 1->0 nodes 84
+result 274930626847 primary 490010 pairwise 0 remaining 0 verdict excluded cpu 4.89966
+mask 177184858391 named 126 meeting 130 menu 12280 first 72 covers 110909 first_nodes 809209
+  anchor 61 110909->196 nodes 888032
+  anchor 63 196->13 nodes 1890
+  anchor 46 13->0 nodes 146
+result 177184858391 primary 110909 pairwise 0 remaining 0 verdict excluded cpu 0.138364
+mask 17796620567 named 126 meeting 128 menu 12377 first 108 covers 75878 first_nodes 733284
+  anchor 50 75878->139 nodes 699488
+  anchor 58 139->13 nodes 1723
+  anchor 8 13->6 nodes 137
+  anchor 104 6->0 nodes 77
+result 17796620567 primary 75878 pairwise 0 remaining 0 verdict excluded cpu 0.120622
+mask 26386506135 named 128 meeting 129 menu 13470 first 77 covers 75130 first_nodes 859234
+  anchor 108 75130->63 nodes 620543
+  anchor 106 63->12 nodes 739
+  anchor 64 12->0 nodes 189
+result 26386506135 primary 75130 pairwise 0 remaining 0 verdict excluded cpu 0.126406
+mask 738753275159 named 128 meeting 130 menu 12799 first 84 covers 82718 first_nodes 620052
+  anchor 83 82718->2074 nodes 521615
+  anchor 67 2074->5 nodes 18340
+  anchor 66 5->0 nodes 40
+result 738753275159 primary 82718 pairwise 0 remaining 0 verdict excluded cpu 0.096923
+mask 104689853759 named 120 meeting 128 menu 17692 first 68 covers 237777 first_nodes 2978031
+  anchor 110 237777->23467 nodes 24560395
+  anchor 76 23467->3104 nodes 2449465
+  anchor 45 3104->223 nodes 317441
+  anchor 56 223->33 nodes 22276
+  anchor 95 33->5 nodes 3268
+  anchor 93 5->2 nodes 500
+  anchor 58 2->2 nodes 155
+  anchor 82 2->0 nodes 284
+result 104689853759 primary 237777 pairwise 0 remaining 0 verdict excluded cpu 2.49897
+mask 188997494039 named 128 meeting 129 menu 13141 first 49 covers 105786 first_nodes 940340
+  anchor 85 105786->140 nodes 938102
+  anchor 84 140->16 nodes 1506
+  anchor 67 16->0 nodes 238
+result 188997494039 primary 105786 pairwise 0 remaining 0 verdict excluded cpu 0.159418
+mask 344717404439 named 126 meeting 130 menu 11536 first 55 covers 97815 first_nodes 707387
+  anchor 44 97815->135 nodes 725701
+  anchor 47 135->12 nodes 1185
+  anchor 100 12->0 nodes 137
+result 344717404439 primary 97815 pairwise 0 remaining 0 verdict excluded cpu 0.116638
+mask 69281670431 named 128 meeting 129 menu 13409 first 50 covers 95513 first_nodes 892155
+  anchor 93 95513->150 nodes 994269
+  anchor 97 150->12 nodes 1647
+  anchor 39 12->0 nodes 191
+result 69281670431 primary 95513 pairwise 0 remaining 0 verdict excluded cpu 0.16861
+mask 103635509591 named 128 meeting 130 menu 13200 first 47 covers 82400 first_nodes 777144
+  anchor 73 82400->101 nodes 653032
+  anchor 110 101->13 nodes 1121
+  anchor 78 13->0 nodes 173
+result 103635509591 primary 82400 pairwise 0 remaining 0 verdict excluded cpu 0.135187
+mask 52630676823 named 126 meeting 130 menu 11532 first 52 covers 92592 first_nodes 696560
+  anchor 79 92592->151 nodes 668471
+  anchor 5 151->14 nodes 1380
+  anchor 38 14->0 nodes 151
+result 52630676823 primary 92592 pairwise 0 remaining 0 verdict excluded cpu 0.115973
+mask 120309965143 named 127 meeting 129 menu 12915 first 64 covers 94541 first_nodes 874301
+  anchor 106 94541->103 nodes 774930
+  anchor 68 103->15 nodes 1119
+  anchor 82 15->0 nodes 279
+result 120309965143 primary 94541 pairwise 0 remaining 0 verdict excluded cpu 0.141645
+mask 103130227031 named 128 meeting 129 menu 13602 first 105 covers 85957 first_nodes 854021
+  anchor 76 85957->102 nodes 886930
+  anchor 54 102->0 nodes 1193
+result 103130227031 primary 85957 pairwise 0 remaining 0 verdict excluded cpu 0.147294
+mask 551946314079 named 127 meeting 129 menu 13003 first 58 covers 82718 first_nodes 707560
+  anchor 76 82718->102 nodes 774840
+  anchor 67 102->12 nodes 1334
+  anchor 54 12->0 nodes 99
+result 551946314079 primary 82718 pairwise 0 remaining 0 verdict excluded cpu 0.122198
+mask 19370369375 named 127 meeting 129 menu 12755 first 59 covers 92394 first_nodes 853673
+  anchor 67 92394->103 nodes 834772
+  anchor 108 103->15 nodes 1016
+  anchor 84 15->6 nodes 132
+  anchor 47 6->0 nodes 67
+result 19370369375 primary 92394 pairwise 0 remaining 0 verdict excluded cpu 0.140074
+mask 69839561495 named 124 meeting 130 menu 11179 first 54 covers 130251 first_nodes 888550
+  anchor 8 130251->745 nodes 1511603
+  anchor 37 745->18 nodes 8893
+  anchor 110 18->1 nodes 255
+  anchor 35 1->0 nodes 8
+result 69839561495 primary 130251 pairwise 0 remaining 0 verdict excluded cpu 0.189107
+mask 17289995575 named 128 meeting 130 menu 12541 first 92 covers 75705 first_nodes 629634
+  anchor 97 75705->2097 nodes 545791
+  anchor 48 2097->12 nodes 17253
+  anchor 45 12->6 nodes 125
+  anchor 47 6->0 nodes 73
+result 17289995575 primary 75705 pairwise 0 remaining 0 verdict excluded cpu 0.112614
+mask 9806438815 named 128 meeting 129 menu 13751 first 64 covers 94443 first_nodes 848772
+  anchor 86 94443->127 nodes 883762
+  anchor 81 127->13 nodes 1281
+  anchor 109 13->0 nodes 156
+result 9806438815 primary 94443 pairwise 0 remaining 0 verdict excluded cpu 0.144222
+mask 51724184855 named 124 meeting 130 menu 11197 first 14 covers 130251 first_nodes 878400
+  anchor 57 130251->2105 nodes 1400179
+  anchor 84 2105->20 nodes 23616
+  anchor 58 20->0 nodes 278
+result 51724184855 primary 130251 pairwise 0 remaining 0 verdict excluded cpu 0.195724
+mask 842350748959 named 127 meeting 129 menu 12843 first 55 covers 93990 first_nodes 790724
+  anchor 111 93990->102 nodes 850956
+  anchor 75 102->13 nodes 1188
+  anchor 92 13->6 nodes 151
+  anchor 94 6->0 nodes 76
+result 842350748959 primary 93990 pairwise 0 remaining 0 verdict excluded cpu 0.130048
+mask 8875272599 named 128 meeting 128 menu 13060 first 48 covers 103777 first_nodes 852104
+  anchor 103 103777->137 nodes 973911
+  anchor 59 137->0 nodes 1586
+result 8875272599 primary 103777 pairwise 0 remaining 0 verdict excluded cpu 0.152244
+mask 9009490199 named 128 meeting 128 menu 12951 first 88 covers 85496 first_nodes 771504
+  anchor 7 85496->105 nodes 893414
+  anchor 41 105->0 nodes 1278
+result 9009490199 primary 85496 pairwise 0 remaining 0 verdict excluded cpu 0.14437
+mask 17796604215 named 127 meeting 129 menu 12849 first 108 covers 80351 first_nodes 755803
+  anchor 94 80351->208 nodes 812563
+  anchor 48 208->13 nodes 2150
+  anchor 72 13->0 nodes 186
+result 17796604215 primary 80351 pairwise 0 remaining 0 verdict excluded cpu 0.142853
+mask 601614214423 named 127 meeting 129 menu 13428 first 78 covers 84392 first_nodes 801579
+  anchor 68 84392->2080 nodes 788442
+  anchor 43 2080->12 nodes 27936
+  anchor 97 12->6 nodes 128
+  anchor 56 6->0 nodes 94
+result 601614214423 primary 84392 pairwise 0 remaining 0 verdict excluded cpu 0.153697
+mask 275725246775 named 126 meeting 130 menu 11587 first 80 covers 98383 first_nodes 719959
+  anchor 84 98383->2090 nodes 676243
+  anchor 11 2090->14 nodes 19659
+  anchor 54 14->0 nodes 148
+result 275725246775 primary 98383 pairwise 0 remaining 0 verdict excluded cpu 0.130603
+mask 619029095711 named 128 meeting 129 menu 13675 first 61 covers 110007 first_nodes 989663
+  anchor 85 110007->143 nodes 1212923
+  anchor 88 143->12 nodes 1678
+  anchor 74 12->0 nodes 182
+result 619029095711 primary 110007 pairwise 0 remaining 0 verdict excluded cpu 0.198939
+mask 70330148159 named 123 meeting 127 menu 18862 first 65 covers 260806 first_nodes 3249619
+  anchor 49 260806->4877 nodes 12687794
+  anchor 85 4877->121 nodes 282894
+  anchor 78 121->6 nodes 7217
+  anchor 113 6->0 nodes 369
+result 70330148159 primary 260806 pairwise 0 remaining 0 verdict excluded cpu 1.40759
+mask 70598550847 named 120 meeting 128 menu 16960 first 64 covers 293287 first_nodes 3082604
+  anchor 58 293287->28355 nodes 23876799
+  anchor 38 28355->1520 nodes 2530751
+  anchor 84 1520->142 nodes 134154
+  anchor 86 142->18 nodes 13790
+  anchor 49 18->3 nodes 1772
+  anchor 96 3->0 nodes 170
+result 70598550847 primary 293287 pairwise 0 remaining 0 verdict excluded cpu 2.39535
+mask 293207302455 named 124 meeting 130 menu 10474 first 57 covers 108226 first_nodes 758028
+  anchor 65 108226->2094 nodes 590000
+  anchor 99 2094->285 nodes 13659
+  anchor 109 285->0 nodes 1749
+result 293207302455 primary 108226 pairwise 0 remaining 0 verdict excluded cpu 0.111872
+mask 20453548343 named 125 meeting 129 menu 12010 first 66 covers 81212 first_nodes 763148
+  anchor 55 81212->398 nodes 798876
+  anchor 93 398->13 nodes 5106
+  anchor 49 13->0 nodes 179
+result 20453548343 primary 81212 pairwise 0 remaining 0 verdict excluded cpu 0.13605
+mask 9806438871 named 128 meeting 130 menu 12429 first 57 covers 107964 first_nodes 769516
+  anchor 95 107964->78 nodes 709301
+  anchor 63 78->13 nodes 750
+  anchor 73 13->6 nodes 120
+  anchor 108 6->6 nodes 57
+  anchor 36 6->0 nodes 68
+result 9806438871 primary 107964 pairwise 0 remaining 0 verdict excluded cpu 0.133574
+mask 34678923607 named 126 meeting 130 menu 13906 first 71 covers 127631 first_nodes 1096206
+  anchor 49 127631->2089 nodes 1443302
+  anchor 44 2089->186 nodes 21100
+  anchor 7 186->0 nodes 2480
+result 34678923607 primary 127631 pairwise 0 remaining 0 verdict excluded cpu 0.208345
+mask 51883630935 named 128 meeting 130 menu 13901 first 12 covers 91371 first_nodes 812066
+  anchor 66 91371->80 nodes 800181
+  anchor 109 80->2 nodes 563
+  anchor 106 2->0 nodes 32
+result 51883630935 primary 91371 pairwise 0 remaining 0 verdict excluded cpu 0.144447
+mask 4313985503 named 120 meeting 126 menu 16582 first 39 covers 154041 first_nodes 1882234
+  anchor 81 154041->12459 nodes 10883854
+  anchor 84 12459->1047 nodes 883099
+  anchor 107 1047->115 nodes 76153
+  anchor 111 115->5 nodes 9327
+  anchor 74 5->0 nodes 446
+result 4313985503 primary 154041 pairwise 0 remaining 0 verdict excluded cpu 0.968926
+mask 137457971679 named 119 meeting 127 menu 16370 first 38 covers 161458 first_nodes 2032244
+  anchor 49 161458->8582 nodes 9910385
+  anchor 105 8582->528 nodes 536393
+  anchor 87 528->45 nodes 34435
+  anchor 42 45->5 nodes 2854
+  anchor 83 5->1 nodes 286
+  anchor 77 1->0 nodes 76
+result 137457971679 primary 161458 pairwise 0 remaining 0 verdict excluded cpu 1.01767
+mask 292110496023 named 124 meeting 129 menu 24837 first 49 covers 611389 first_nodes 8074849
+  anchor 95 611389->22789 nodes 61518086
+  anchor 61 22789->950 nodes 2294261
+  anchor 86 950->58 nodes 94261
+  anchor 77 58->6 nodes 7667
+  anchor 108 6->6 nodes 240
+  anchor 50 6->6 nodes 187
+  anchor 112 6->2 nodes 716
+  anchor 103 2->0 nodes 348
+result 292110496023 primary 611389 pairwise 0 remaining 0 verdict excluded cpu 7.9485
+mask 275467497751 named 125 meeting 128 menu 24855 first 42 covers 611389 first_nodes 7186371
+  anchor 98 611389->30661 nodes 50181262
+  anchor 89 30661->1458 nodes 2494686
+  anchor 53 1458->140 nodes 118685
+  anchor 43 140->10 nodes 14250
+  anchor 92 10->1 nodes 844
+  anchor 105 1->0 nodes 173
+result 275467497751 primary 611389 pairwise 0 remaining 0 verdict excluded cpu 5.63277
+mask 188997465367 named 128 meeting 129 menu 13254 first 75 covers 93538 first_nodes 820491
+  anchor 102 93538->131 nodes 901261
+  anchor 105 131->2 nodes 1455
+  anchor 84 2->0 nodes 17
+result 188997465367 primary 93538 pairwise 0 remaining 0 verdict excluded cpu 0.141586
+mask 292110491935 named 122 meeting 129 menu 22502 first 65 covers 707857 first_nodes 8371386
+  anchor 49 707857->60741 nodes 100104455
+  anchor 46 60741->3143 nodes 8563183
+  anchor 76 3143->262 nodes 430393
+  anchor 94 262->27 nodes 36377
+  anchor 74 27->3 nodes 3981
+  anchor 100 3->0 nodes 559
+result 292110491935 primary 707857 pairwise 0 remaining 0 verdict excluded cpu 10.9045
+mask 567548207447 named 128 meeting 128 menu 12918 first 51 covers 96766 first_nodes 819521
+  anchor 117 96766->2099 nodes 979064
+  anchor 61 2099->283 nodes 23057
+  anchor 91 283->48 nodes 3600
+  anchor 87 48->0 nodes 810
+result 567548207447 primary 96766 pairwise 0 remaining 0 verdict excluded cpu 0.159161
+mask 3238289887 named 125 meeting 129 menu 12218 first 43 covers 81212 first_nodes 814239
+  anchor 79 81212->199 nodes 972306
+  anchor 92 199->13 nodes 2579
+  anchor 96 13->0 nodes 191
+result 3238289887 primary 81212 pairwise 0 remaining 0 verdict excluded cpu 0.144417
+mask 172679635287 named 126 meeting 128 menu 11995 first 88 covers 102370 first_nodes 839543
+  anchor 71 102370->238 nodes 1002926
+  anchor 23 238->12 nodes 2659
+  anchor 60 12->6 nodes 150
+  anchor 72 6->0 nodes 118
+result 172679635287 primary 102370 pairwise 0 remaining 0 verdict excluded cpu 0.147828
+mask 377677079 named 125 meeting 129 menu 12134 first 75 covers 108591 first_nodes 849327
+  anchor 67 108591->262 nodes 1198343
+  anchor 95 262->19 nodes 2995
+  anchor 33 19->0 nodes 251
+result 377677079 primary 108591 pairwise 0 remaining 0 verdict excluded cpu 0.165517
+mask 43239170839 named 126 meeting 130 menu 13945 first 94 covers 127631 first_nodes 1104475
+  anchor 12 127631->2078 nodes 1295990
+  anchor 110 2078->14 nodes 27457
+  anchor 109 14->6 nodes 149
+  anchor 77 6->0 nodes 26
+result 43239170839 primary 127631 pairwise 0 remaining 0 verdict excluded cpu 0.23002
+mask 34670272887 named 128 meeting 129 menu 13436 first 95 covers 109305 first_nodes 951135
+  anchor 73 109305->2174 nodes 1044613
+  anchor 77 2174->14 nodes 23849
+  anchor 59 14->6 nodes 157
+  anchor 72 6->0 nodes 74
+result 34670272887 primary 109305 pairwise 0 remaining 0 verdict excluded cpu 0.18202
+mask 17507050295 named 126 meeting 130 menu 12301 first 85 covers 109972 first_nodes 818126
+  anchor 79 109972->2096 nodes 723678
+  anchor 102 2096->16 nodes 20050
+  anchor 91 16->13 nodes 147
+  anchor 73 13->0 nodes 145
+result 17507050295 primary 109972 pairwise 0 remaining 0 verdict excluded cpu 0.137834
+mask 2164322135 named 116 meeting 129 menu 16278 first 69 covers 135006 first_nodes 2059116
+  anchor 45 135006->8799 nodes 9610796
+  anchor 58 8799->686 nodes 646018
+  anchor 108 686->92 nodes 53316
+  anchor 100 92->24 nodes 6965
+  anchor 34 24->20 nodes 1358
+  anchor 77 20->12 nodes 850
+  anchor 24 12->12 nodes 485
+  anchor 26 12->6 nodes 409
+  anchor 48 6->6 nodes 179
+  anchor 85 6->6 nodes 245
+  anchor 40 6->6 nodes 234
+  anchor 36 6->6 nodes 216
+  anchor 93 6->6 nodes 186
+  anchor 52 6->0 nodes 2717
+result 2164322135 primary 135006 pairwise 0 remaining 0 verdict excluded cpu 0.921805
+mask 17255655775 named 126 meeting 128 menu 12338 first 63 covers 76266 first_nodes 710471
+  anchor 97 76266->64 nodes 615422
+  anchor 87 64->12 nodes 761
+  anchor 109 12->12 nodes 146
+  anchor 43 12->6 nodes 150
+  anchor 77 6->0 nodes 98
+result 17255655775 primary 76266 pairwise 0 remaining 0 verdict excluded cpu 0.116398
+mask 34670668087 named 125 meeting 129 menu 12268 first 94 covers 99251 first_nodes 904047
+  anchor 59 99251->273 nodes 1033610
+  anchor 66 273->14 nodes 3296
+  anchor 83 14->0 nodes 220
+result 34670668087 primary 99251 pairwise 0 remaining 0 verdict excluded cpu 0.154467
+mask 782381335 named 126 meeting 126 menu 21748 first 35 covers 377172 first_nodes 3635117
+  anchor 116 377172->5988 nodes 13796832
+  anchor 72 5988->498 nodes 232634
+  anchor 94 498->24 nodes 20436
+  anchor 82 24->3 nodes 1292
+  anchor 114 3->2 nodes 69
+  anchor 62 2->0 nodes 178
+result 782381335 primary 377172 pairwise 0 remaining 0 verdict excluded cpu 1.70609
+mask 2927767831 named 125 meeting 127 menu 20860 first 69 covers 303696 first_nodes 4168443
+  anchor 23 303696->3084 nodes 13220845
+  anchor 101 3084->36 nodes 136246
+  anchor 53 36->2 nodes 2328
+  anchor 114 2->0 nodes 83
+result 2927767831 primary 303696 pairwise 0 remaining 0 verdict excluded cpu 1.6958
+mask 34670274871 named 127 meeting 129 menu 13323 first 99 covers 82241 first_nodes 808007
+  anchor 109 82241->92 nodes 891942
+  anchor 67 92->12 nodes 1105
+  anchor 84 12->6 nodes 141
+  anchor 72 6->0 nodes 93
+result 34670274871 primary 82241 pairwise 0 remaining 0 verdict excluded cpu 0.15364
+mask 35744047383 named 125 meeting 129 menu 11713 first 87 covers 103791 first_nodes 835619
+  anchor 8 103791->91 nodes 815587
+  anchor 101 91->12 nodes 1215
+  anchor 95 12->6 nodes 120
+  anchor 112 6->0 nodes 89
+result 35744047383 primary 103791 pairwise 0 remaining 0 verdict excluded cpu 0.142591
+mask 275725181303 named 127 meeting 129 menu 13256 first 39 covers 76470 first_nodes 831004
+  anchor 12 76470->87 nodes 764755
+  anchor 109 87->12 nodes 1095
+  anchor 87 12->6 nodes 127
+  anchor 83 6->0 nodes 104
+result 275725181303 primary 76470 pairwise 0 remaining 0 verdict excluded cpu 0.137022
+mask 309548572983 named 124 meeting 130 menu 11420 first 49 covers 154002 first_nodes 1082670
+  anchor 110 154002->800 nodes 1841425
+  anchor 86 800->13 nodes 11039
+  anchor 59 13->0 nodes 147
+result 309548572983 primary 154002 pairwise 0 remaining 0 verdict excluded cpu 0.232199
+mask 310865715479 named 126 meeting 130 menu 11774 first 8 covers 82718 first_nodes 617635
+  anchor 46 82718->2083 nodes 544601
+  anchor 107 2083->12 nodes 14497
+  anchor 79 12->0 nodes 143
+result 310865715479 primary 82718 pairwise 0 remaining 0 verdict excluded cpu 0.099509
+mask 17524023639 named 128 meeting 130 menu 12650 first 72 covers 89031 first_nodes 723053
+  anchor 105 89031->2087 nodes 573845
+  anchor 93 2087->13 nodes 16003
+  anchor 40 13->6 nodes 120
+  anchor 71 6->0 nodes 21
+result 17524023639 primary 89031 pairwise 0 remaining 0 verdict excluded cpu 0.122643
+mask 9839993239 named 126 meeting 130 menu 12320 first 64 covers 109972 first_nodes 819928
+  anchor 80 109972->157 nodes 903523
+  anchor 99 157->0 nodes 1615
+result 9839993239 primary 109972 pairwise 0 remaining 0 verdict excluded cpu 0.14843
+mask 172923445527 named 126 meeting 130 menu 12268 first 80 covers 110909 first_nodes 807022
+  anchor 63 110909->196 nodes 882091
+  anchor 8 196->0 nodes 2133
+result 172923445527 primary 110909 pairwise 0 remaining 0 verdict excluded cpu 0.147402
+mask 34942902583 named 124 meeting 130 menu 12616 first 98 covers 111942 first_nodes 982001
+  anchor 91 111942->2099 nodes 1396813
+  anchor 103 2099->26 nodes 37293
+  anchor 35 26->1 nodes 318
+  anchor 51 1->0 nodes 13
+result 34942902583 primary 111942 pairwise 0 remaining 0 verdict excluded cpu 0.208822
+mask 171815658839 named 127 meeting 129 menu 12510 first 68 covers 107287 first_nodes 801954
+  anchor 39 107287->2157 nodes 1003181
+  anchor 63 2157->188 nodes 23832
+  anchor 102 188->1 nodes 2447
+  anchor 113 1->0 nodes 10
+result 171815658839 primary 107287 pairwise 0 remaining 0 verdict excluded cpu 0.169266
+mask 138319897431 named 125 meeting 129 menu 11866 first 41 covers 100467 first_nodes 845328
+  anchor 17 100467->180 nodes 995656
+  anchor 96 180->14 nodes 1987
+  anchor 58 14->0 nodes 136
+result 138319897431 primary 100467 pairwise 0 remaining 0 verdict excluded cpu 0.151485
+mask 51858400567 named 127 meeting 129 menu 13507 first 57 covers 72592 first_nodes 699525
+  anchor 84 72592->69 nodes 631423
+  anchor 56 69->12 nodes 595
+  anchor 63 12->0 nodes 154
+result 51858400567 primary 72592 pairwise 0 remaining 0 verdict excluded cpu 0.128095
+mask 2474668343 named 125 meeting 128 menu 12151 first 67 covers 98983 first_nodes 873601
+  anchor 73 98983->200 nodes 830083
+  anchor 95 200->18 nodes 1722
+  anchor 56 18->6 nodes 201
+  anchor 29 6->6 nodes 69
+  anchor 83 6->6 nodes 65
+  anchor 112 6->0 nodes 96
+result 2474668343 primary 98983 pairwise 0 remaining 0 verdict excluded cpu 0.142831
+mask 38134637015 named 124 meeting 130 menu 10627 first 80 covers 87496 first_nodes 672492
+  anchor 97 87496->122 nodes 530572
+  anchor 53 122->0 nodes 1086
+result 38134637015 primary 87496 pairwise 0 remaining 0 verdict excluded cpu 0.096623
+mask 313059607 named 125 meeting 129 menu 12380 first 33 covers 74447 first_nodes 654097
+  anchor 109 74447->176 nodes 546716
+  anchor 40 176->15 nodes 1224
+  anchor 38 15->6 nodes 129
+  anchor 57 6->0 nodes 38
+result 313059607 primary 74447 pairwise 0 remaining 0 verdict excluded cpu 0.106484
+mask 344784511255 named 125 meeting 129 menu 11990 first 8 covers 72000 first_nodes 626794
+  anchor 47 72000->82 nodes 514074
+  anchor 49 82->12 nodes 795
+  anchor 48 12->6 nodes 104
+  anchor 25 6->0 nodes 18
+result 344784511255 primary 72000 pairwise 0 remaining 0 verdict excluded cpu 0.09631
+mask 147218903 named 128 meeting 130 menu 12436 first 27 covers 125026 first_nodes 894201
+  anchor 61 125026->2153 nodes 954378
+  anchor 85 2153->16 nodes 17075
+  anchor 83 16->0 nodes 173
+result 147218903 primary 125026 pairwise 0 remaining 0 verdict excluded cpu 0.173138
+mask 172889825687 named 123 meeting 129 menu 11436 first 45 covers 152726 first_nodes 1203744
+  anchor 40 152726->1213 nodes 2452332
+  anchor 65 1213->17 nodes 21844
+  anchor 67 17->0 nodes 321
+result 172889825687 primary 152726 pairwise 0 remaining 0 verdict excluded cpu 0.296954
+mask 9806963095 named 128 meeting 130 menu 12180 first 58 covers 113559 first_nodes 793521
+  anchor 40 113559->2125 nodes 666972
+  anchor 104 2125->19 nodes 15677
+  anchor 84 19->1 nodes 74
+  anchor 70 1->0 nodes 23
+result 9806963095 primary 113559 pairwise 0 remaining 0 verdict excluded cpu 0.135106
+mask 172352627999 named 128 meeting 128 menu 12885 first 62 covers 103715 first_nodes 790786
+  anchor 101 103715->348 nodes 900572
+  anchor 87 348->0 nodes 3744
+result 172352627999 primary 103715 pairwise 0 remaining 0 verdict excluded cpu 0.146631
+mask 292674740503 named 128 meeting 129 menu 13950 first 99 covers 94612 first_nodes 845455
+  anchor 107 94612->137 nodes 950304
+  anchor 109 137->15 nodes 1321
+  anchor 84 15->0 nodes 224
+result 292674740503 primary 94612 pairwise 0 remaining 0 verdict excluded cpu 0.170727
+mask 275167670551 named 126 meeting 128 menu 11846 first 65 covers 98011 first_nodes 773110
+  anchor 39 98011->119 nodes 920024
+  anchor 111 119->12 nodes 1207
+  anchor 57 12->6 nodes 132
+  anchor 11 6->6 nodes 64
+  anchor 48 6->0 nodes 95
+result 275167670551 primary 98011 pairwise 0 remaining 0 verdict excluded cpu 0.143648
+mask 51851059511 named 128 meeting 130 menu 12886 first 58 covers 105800 first_nodes 836304
+  anchor 63 105800->125 nodes 753589
+  anchor 100 125->0 nodes 1167
+result 51851059511 primary 105800 pairwise 0 remaining 0 verdict excluded cpu 0.148228
+mask 51992618263 named 127 meeting 129 menu 12817 first 98 covers 81990 first_nodes 794464
+  anchor 85 81990->2076 nodes 725061
+  anchor 49 2076->14 nodes 26344
+  anchor 58 14->6 nodes 150
+  anchor 83 6->0 nodes 84
+result 51992618263 primary 81990 pairwise 0 remaining 0 verdict excluded cpu 0.131069
+mask 4408419095 named 128 meeting 130 menu 12376 first 37 covers 106798 first_nodes 765119
+  anchor 49 106798->89 nodes 660118
+  anchor 64 89->0 nodes 570
+result 4408419095 primary 106798 pairwise 0 remaining 0 verdict excluded cpu 0.122552
+mask 275700278559 named 127 meeting 129 menu 12863 first 58 covers 89194 first_nodes 769510
+  anchor 74 89194->99 nodes 806600
+  anchor 99 99->12 nodes 1130
+  anchor 65 12->0 nodes 187
+result 275700278559 primary 89194 pairwise 0 remaining 0 verdict excluded cpu 0.126264
+mask 276262117687 named 126 meeting 130 menu 12714 first 84 covers 114070 first_nodes 863185
+  anchor 12 114070->57 nodes 804756
+  anchor 100 57->12 nodes 620
+  anchor 96 12->6 nodes 155
+  anchor 67 6->0 nodes 91
+result 276262117687 primary 114070 pairwise 0 remaining 0 verdict excluded cpu 0.139965
+mask 283520557343 named 125 meeting 129 menu 30144 first 58 covers 1181316 first_nodes 13778745
+  anchor 50 1181316->160513 nodes 183009496
+  anchor 101 160513->23633 nodes 25383117
+  anchor 75 23633->3409 nodes 3689918
+  anchor 86 3409->592 nodes 536224
+  anchor 60 592->6 nodes 133267
+  anchor 95 6->2 nodes 1002
+  anchor 111 2->0 nodes 398
+result 283520557343 primary 1181316 pairwise 0 remaining 0 verdict excluded cpu 25.6832
+mask 17796637463 named 127 meeting 129 menu 12857 first 67 covers 85389 first_nodes 816409
+  anchor 48 85389->2089 nodes 765158
+  anchor 49 2089->17 nodes 27393
+  anchor 57 17->6 nodes 220
+  anchor 73 6->0 nodes 94
+result 17796637463 primary 85389 pairwise 0 remaining 0 verdict excluded cpu 0.146548
+mask 17796588311 named 127 meeting 129 menu 12907 first 90 covers 96084 first_nodes 881546
+  anchor 74 96084->94 nodes 901979
+  anchor 48 94->12 nodes 954
+  anchor 99 12->6 nodes 135
+  anchor 78 6->0 nodes 93
+result 17796588311 primary 96084 pairwise 0 remaining 0 verdict excluded cpu 0.157684
+mask 71420765471 named 128 meeting 129 menu 13317 first 99 covers 101479 first_nodes 819532
+  anchor 47 101479->2156 nodes 1103486
+  anchor 56 2156->13 nodes 22057
+  anchor 64 13->0 nodes 181
+result 71420765471 primary 101479 pairwise 0 remaining 0 verdict excluded cpu 0.171665
+mask 17796587863 named 128 meeting 129 menu 13355 first 67 covers 115269 first_nodes 980158
+  anchor 106 115269->125 nodes 968733
+  anchor 108 125->15 nodes 1195
+  anchor 102 15->0 nodes 242
+result 17796587863 primary 115269 pairwise 0 remaining 0 verdict excluded cpu 0.171063
+mask 35459328279 named 128 meeting 130 menu 12608 first 106 covers 83229 first_nodes 711089
+  anchor 66 83229->64 nodes 511905
+  anchor 7 64->12 nodes 596
+  anchor 94 12->0 nodes 68
+result 35459328279 primary 83229 pairwise 0 remaining 0 verdict excluded cpu 0.110679
+mask 35484492119 named 128 meeting 130 menu 12347 first 110 covers 81601 first_nodes 677820
+  anchor 67 81601->2077 nodes 429667
+  anchor 81 2077->13 nodes 13912
+  anchor 104 13->0 nodes 73
+result 35484492119 primary 81601 pairwise 0 remaining 0 verdict excluded cpu 0.105677
+mask 34672271767 named 127 meeting 129 menu 12895 first 56 covers 95038 first_nodes 793438
+  anchor 28 95038->88 nodes 917281
+  anchor 82 88->12 nodes 1042
+  anchor 105 12->6 nodes 148
+  anchor 94 6->0 nodes 101
+result 34672271767 primary 95038 pairwise 0 remaining 0 verdict excluded cpu 0.156757
+mask 1120297271 named 126 meeting 130 menu 11739 first 56 covers 88299 first_nodes 681502
+  anchor 98 88299->60 nodes 481371
+  anchor 29 60->13 nodes 645
+  anchor 28 13->6 nodes 169
+  anchor 85 6->0 nodes 62
+result 1120297271 primary 88299 pairwise 0 remaining 0 verdict excluded cpu 0.102799
+mask 73127830295 named 128 meeting 130 menu 12996 first 67 covers 106450 first_nodes 820647
+  anchor 104 106450->145 nodes 756870
+  anchor 106 145->12 nodes 1583
+  anchor 88 12->0 nodes 116
+result 73127830295 primary 106450 pairwise 0 remaining 0 verdict excluded cpu 0.137388
+mask 377546015 named 126 meeting 128 menu 12524 first 75 covers 90889 first_nodes 791380
+  anchor 67 90889->101 nodes 739085
+  anchor 58 101->12 nodes 1080
+  anchor 32 12->6 nodes 123
+  anchor 88 6->0 nodes 78
+result 377546015 primary 90889 pairwise 0 remaining 0 verdict excluded cpu 0.123448
+mask 103666966871 named 128 meeting 129 menu 13354 first 49 covers 108354 first_nodes 940121
+  anchor 114 108354->124 nodes 1028677
+  anchor 68 124->0 nodes 1614
+result 103666966871 primary 108354 pairwise 0 remaining 0 verdict excluded cpu 0.179968
+mask 847536503 named 127 meeting 129 menu 13039 first 73 covers 79982 first_nodes 758627
+  anchor 41 79982->75 nodes 657710
+  anchor 111 75->12 nodes 796
+  anchor 40 12->6 nodes 156
+  anchor 106 6->0 nodes 80
+result 847536503 primary 79982 pairwise 0 remaining 0 verdict excluded cpu 0.12943
+mask 142346494295 named 127 meeting 129 menu 12680 first 78 covers 76322 first_nodes 726369
+  anchor 58 76322->100 nodes 676715
+  anchor 70 100->1 nodes 1138
+  anchor 98 1->0 nodes 9
+result 142346494295 primary 76322 pairwise 0 remaining 0 verdict excluded cpu 0.130029
+mask 553262277079 named 128 meeting 130 menu 12462 first 61 covers 73514 first_nodes 606551
+  anchor 64 73514->2070 nodes 393668
+  anchor 103 2070->186 nodes 15898
+  anchor 72 186->0 nodes 1295
+result 553262277079 primary 73514 pairwise 0 remaining 0 verdict excluded cpu 0.096088
+mask 327312183 named 126 meeting 130 menu 12256 first 28 covers 110909 first_nodes 824069
+  anchor 43 110909->2100 nodes 984405
+  anchor 80 2100->8 nodes 20880
+  anchor 46 8->0 nodes 79
+result 327312183 primary 110909 pairwise 0 remaining 0 verdict excluded cpu 0.170801
+mask 18329395575 named 126 meeting 128 menu 12883 first 43 covers 95142 first_nodes 789359
+  anchor 49 95142->99 nodes 783553
+  anchor 69 99->12 nodes 904
+  anchor 85 12->6 nodes 131
+  anchor 58 6->0 nodes 108
+result 18329395575 primary 95142 pairwise 0 remaining 0 verdict excluded cpu 0.135989
+mask 155235525015 named 127 meeting 129 menu 13155 first 88 covers 73867 first_nodes 688749
+  anchor 50 73867->80 nodes 662308
+  anchor 48 80->12 nodes 968
+  anchor 109 12->0 nodes 174
+result 155235525015 primary 73867 pairwise 0 remaining 0 verdict excluded cpu 0.121181
+mask 51850012983 named 127 meeting 129 menu 13499 first 98 covers 76345 first_nodes 714784
+  anchor 83 76345->91 nodes 774834
+  anchor 108 91->12 nodes 1198
+  anchor 11 12->6 nodes 97
+  anchor 67 6->0 nodes 48
+result 51850012983 primary 76345 pairwise 0 remaining 0 verdict excluded cpu 0.133306
+mask 71958028759 named 128 meeting 130 menu 12473 first 52 covers 85681 first_nodes 690286
+  anchor 71 85681->2072 nodes 468332
+  anchor 88 2072->186 nodes 15415
+  anchor 74 186->6 nodes 2070
+  anchor 41 6->0 nodes 75
+result 71958028759 primary 85681 pairwise 0 remaining 0 verdict excluded cpu 0.110789
+mask 114434423 named 128 meeting 129 menu 13291 first 39 covers 77684 first_nodes 770138
+  anchor 110 77684->2079 nodes 634241
+  anchor 106 2079->186 nodes 20184
+  anchor 66 186->2 nodes 2551
+  anchor 88 2->0 nodes 21
+result 114434423 primary 77684 pairwise 0 remaining 0 verdict excluded cpu 0.127809
+mask 68767884055 named 128 meeting 129 menu 13485 first 74 covers 84918 first_nodes 866013
+  anchor 93 84918->2100 nodes 661724
+  anchor 98 2100->187 nodes 21244
+  anchor 105 187->3 nodes 3185
+  anchor 47 3->0 nodes 79
+result 68767884055 primary 84918 pairwise 0 remaining 0 verdict excluded cpu 0.146289
+mask 279223558551 named 124 meeting 130 menu 12616 first 105 covers 114127 first_nodes 1030106
+  anchor 9 114127->410 nodes 1529628
+  anchor 106 410->22 nodes 5587
+  anchor 53 22->6 nodes 403
+  anchor 44 6->0 nodes 112
+result 279223558551 primary 114127 pairwise 0 remaining 0 verdict excluded cpu 0.227234
+mask 34942886327 named 124 meeting 130 menu 12616 first 72 covers 111942 first_nodes 993003
+  anchor 16 111942->2099 nodes 1382845
+  anchor 51 2099->18 nodes 38950
+  anchor 90 18->1 nodes 318
+  anchor 79 1->0 nodes 26
+result 34942886327 primary 111942 pairwise 0 remaining 0 verdict excluded cpu 0.206449
+mask 8732762583 named 128 meeting 130 menu 12815 first 98 covers 82718 first_nodes 625537
+  anchor 36 82718->2074 nodes 497735
+  anchor 106 2074->0 nodes 16895
+result 8732762583 primary 82718 pairwise 0 remaining 0 verdict excluded cpu 0.103951
+mask 243622199 named 125 meeting 129 menu 12558 first 95 covers 74630 first_nodes 637878
+  anchor 70 74630->60 nodes 469398
+  anchor 71 60->12 nodes 580
+  anchor 98 12->6 nodes 100
+  anchor 74 6->6 nodes 67
+  anchor 80 6->0 nodes 91
+result 243622199 primary 74630 pairwise 0 remaining 0 verdict excluded cpu 0.100715
+mask 293953887 named 124 meeting 129 menu 13516 first 34 covers 77272 first_nodes 821156
+  anchor 108 77272->75 nodes 756395
+  anchor 52 75->12 nodes 906
+  anchor 28 12->6 nodes 157
+  anchor 82 6->0 nodes 105
+result 293953887 primary 77272 pairwise 0 remaining 0 verdict excluded cpu 0.142209
+mask 8876288311 named 126 meeting 129 menu 15417 first 29 covers 175442 first_nodes 1567080
+  anchor 85 175442->315 nodes 2631357
+  anchor 78 315->18 nodes 5255
+  anchor 100 18->0 nodes 386
+result 8876288311 primary 175442 pairwise 0 remaining 0 verdict excluded cpu 0.392991
+mask 43237269911 named 127 meeting 130 menu 15468 first 40 covers 175442 first_nodes 1457559
+  anchor 69 175442->188 nodes 2087898
+  anchor 86 188->18 nodes 2509
+  anchor 103 18->0 nodes 163
+result 43237269911 primary 175442 pairwise 0 remaining 0 verdict excluded cpu 0.338383
+mask 26919330103 named 125 meeting 129 menu 12034 first 48 covers 104908 first_nodes 910462
+  anchor 88 104908->259 nodes 1143155
+  anchor 109 259->12 nodes 3187
+  anchor 68 12->0 nodes 155
+result 26919330103 primary 104908 pairwise 0 remaining 0 verdict excluded cpu 0.172978
+mask 17796833687 named 128 meeting 129 menu 13686 first 67 covers 97707 first_nodes 1074721
+  anchor 107 97707->119 nodes 870483
+  anchor 109 119->12 nodes 1312
+  anchor 57 12->0 nodes 186
+result 17796833687 primary 97707 pairwise 0 remaining 0 verdict excluded cpu 0.171058
+mask 43243331991 named 128 meeting 128 menu 12836 first 56 covers 101634 first_nodes 818492
+  anchor 90 101634->216 nodes 983654
+  anchor 96 216->2 nodes 2109
+  anchor 89 2->0 nodes 39
+result 43243331991 primary 101634 pairwise 0 remaining 0 verdict excluded cpu 0.158058
+mask 52630807831 named 126 meeting 130 menu 12306 first 51 covers 109972 first_nodes 821150
+  anchor 60 109972->2096 nodes 712817
+  anchor 78 2096->14 nodes 20596
+  anchor 106 14->0 nodes 171
+result 52630807831 primary 109972 pairwise 0 remaining 0 verdict excluded cpu 0.138847
+mask 76253520279 named 128 meeting 130 menu 12678 first 64 covers 83652 first_nodes 621062
+  anchor 93 83652->71 nodes 548355
+  anchor 15 71->12 nodes 679
+  anchor 58 12->6 nodes 105
+  anchor 104 6->0 nodes 65
+result 76253520279 primary 83652 pairwise 0 remaining 0 verdict excluded cpu 0.105447
+mask 52664361239 named 124 meeting 130 menu 11188 first 63 covers 133877 first_nodes 882835
+  anchor 8 133877->839 nodes 1366696
+  anchor 107 839->12 nodes 9942
+  anchor 80 12->0 nodes 150
+result 52664361239 primary 133877 pairwise 0 remaining 0 verdict excluded cpu 0.180315
+mask 275432435991 named 126 meeting 126 menu 20680 first 50 covers 324931 first_nodes 3546931
+  anchor 105 324931->5467 nodes 12919464
+  anchor 70 5467->113 nodes 228719
+  anchor 61 113->2 nodes 5013
+  anchor 113 2->0 nodes 141
+result 275432435991 primary 324931 pairwise 0 remaining 0 verdict excluded cpu 1.49472
+mask 550084043063 named 126 meeting 130 menu 11402 first 85 covers 104789 first_nodes 818487
+  anchor 104 104789->222 nodes 709890
+  anchor 92 222->12 nodes 1532
+  anchor 62 12->0 nodes 138
+result 550084043063 primary 104789 pairwise 0 remaining 0 verdict excluded cpu 0.132696
+mask 584427004215 named 128 meeting 130 menu 12028 first 82 covers 97430 first_nodes 757580
+  anchor 86 97430->2093 nodes 659941
+  anchor 58 2093->22 nodes 16826
+  anchor 112 22->1 nodes 125
+  anchor 109 1->0 nodes 3
+result 584427004215 primary 97430 pairwise 0 remaining 0 verdict excluded cpu 0.131579
+mask 51858531607 named 125 meeting 129 menu 11897 first 99 covers 94132 first_nodes 853912
+  anchor 86 94132->2091 nodes 932521
+  anchor 35 2091->18 nodes 27689
+  anchor 73 18->0 nodes 225
+result 51858531607 primary 94132 pairwise 0 remaining 0 verdict excluded cpu 0.148436
+mask 138068239191 named 125 meeting 129 menu 11658 first 88 covers 116986 first_nodes 1005727
+  anchor 17 116986->334 nodes 1207533
+  anchor 56 334->4 nodes 4292
+  anchor 47 4->0 nodes 78
+result 138068239191 primary 116986 pairwise 0 remaining 0 verdict excluded cpu 0.185021
+mask 51858400543 named 126 meeting 128 menu 12130 first 69 covers 90595 first_nodes 817154
+  anchor 87 90595->83 nodes 722842
+  anchor 111 83->14 nodes 995
+  anchor 107 14->0 nodes 202
+result 51858400543 primary 90595 pairwise 0 remaining 0 verdict excluded cpu 0.133808
+mask 824944124279 named 127 meeting 129 menu 12773 first 49 covers 82643 first_nodes 761309
+  anchor 76 82643->84 nodes 668335
+  anchor 13 84->13 nodes 1016
+  anchor 99 13->6 nodes 137
+  anchor 48 6->0 nodes 38
+result 824944124279 primary 82643 pairwise 0 remaining 0 verdict excluded cpu 0.131921
+mask 275188834679 named 127 meeting 129 menu 13164 first 99 covers 97455 first_nodes 874326
+  anchor 67 97455->97 nodes 835893
+  anchor 107 97->13 nodes 1220
+  anchor 87 13->6 nodes 159
+  anchor 41 6->0 nodes 105
+result 275188834679 primary 97455 pairwise 0 remaining 0 verdict excluded cpu 0.151117
+mask 550066479479 named 127 meeting 129 menu 12797 first 113 covers 85534 first_nodes 813327
+  anchor 50 85534->82 nodes 704816
+  anchor 49 82->12 nodes 902
+  anchor 48 12->6 nodes 159
+  anchor 47 6->6 nodes 60
+  anchor 83 6->0 nodes 63
+result 550066479479 primary 85534 pairwise 0 remaining 0 verdict excluded cpu 0.140468
+mask 3272106455 named 126 meeting 130 menu 12252 first 57 covers 110909 first_nodes 806236
+  anchor 72 110909->196 nodes 874006
+  anchor 94 196->13 nodes 1831
+  anchor 91 13->0 nodes 156
+result 3272106455 primary 110909 pairwise 0 remaining 0 verdict excluded cpu 0.145724
+mask 181479694647 named 122 meeting 130 menu 10662 first 61 covers 152384 first_nodes 1035787
+  anchor 75 152384->879 nodes 1669475
+  anchor 106 879->16 nodes 9769
+  anchor 47 16->6 nodes 228
+  anchor 102 6->6 nodes 97
+  anchor 79 6->1 nodes 210
+  anchor 51 1->0 nodes 28
+result 181479694647 primary 152384 pairwise 0 remaining 0 verdict excluded cpu 0.199268
+mask 310337233175 named 126 meeting 130 menu 11636 first 47 covers 100354 first_nodes 730950
+  anchor 61 100354->123 nodes 737133
+  anchor 75 123->12 nodes 1202
+  anchor 109 12->0 nodes 123
+result 310337233175 primary 100354 pairwise 0 remaining 0 verdict excluded cpu 0.127818
+mask 893890225439 named 127 meeting 129 menu 12644 first 63 covers 86985 first_nodes 824236
+  anchor 59 86985->93 nodes 792883
+  anchor 75 93->12 nodes 1066
+  anchor 60 12->0 nodes 191
+result 893890225439 primary 86985 pairwise 0 remaining 0 verdict excluded cpu 0.138796
+mask 616980823 named 128 meeting 129 menu 13317 first 65 covers 93542 first_nodes 864928
+  anchor 109 93542->99 nodes 773295
+  anchor 85 99->0 nodes 1235
+result 616980823 primary 93542 pairwise 0 remaining 0 verdict excluded cpu 0.149035
+mask 309523276119 named 127 meeting 130 menu 15606 first 7 covers 175442 first_nodes 1459740
+  anchor 84 175442->862 nodes 2782827
+  anchor 90 862->18 nodes 14359
+  anchor 50 18->0 nodes 361
+result 309523276119 primary 175442 pairwise 0 remaining 0 verdict excluded cpu 0.367833
+mask 43234912671 named 124 meeting 129 menu 13726 first 48 covers 156086 first_nodes 1509359
+  anchor 87 156086->322 nodes 2696265
+  anchor 74 322->16 nodes 6256
+  anchor 61 16->12 nodes 224
+  anchor 70 12->0 nodes 314
+result 43234912671 primary 156086 pairwise 0 remaining 0 verdict excluded cpu 0.391783
+mask 34670176543 named 127 meeting 127 menu 12753 first 98 covers 83674 first_nodes 756010
+  anchor 70 83674->468 nodes 926270
+  anchor 113 468->14 nodes 5726
+  anchor 90 14->0 nodes 200
+result 34670176543 primary 83674 pairwise 0 remaining 0 verdict excluded cpu 0.142856
+mask 8801902999 named 127 meeting 129 menu 13018 first 93 covers 78367 first_nodes 741750
+  anchor 81 78367->2071 nodes 701239
+  anchor 39 2071->13 nodes 19977
+  anchor 77 13->6 nodes 191
+  anchor 100 6->0 nodes 40
+result 8801902999 primary 78367 pairwise 0 remaining 0 verdict excluded cpu 0.130945
+mask 114320695 named 128 meeting 130 menu 12503 first 83 covers 93877 first_nodes 731862
+  anchor 35 93877->76 nodes 597482
+  anchor 108 76->12 nodes 665
+  anchor 96 12->0 nodes 64
+result 114320695 primary 93877 pairwise 0 remaining 0 verdict excluded cpu 0.137053
+mask 8876288407 named 127 meeting 130 menu 15468 first 57 covers 175442 first_nodes 1460993
+  anchor 77 175442->188 nodes 2106920
+  anchor 84 188->18 nodes 2507
+  anchor 105 18->0 nodes 168
+result 8876288407 primary 175442 pairwise 0 remaining 0 verdict excluded cpu 0.337897
+mask 17796571607 named 128 meeting 129 menu 13599 first 47 covers 89264 first_nodes 883599
+  anchor 106 89264->91 nodes 850359
+  anchor 101 91->1 nodes 1181
+  anchor 105 1->0 nodes 14
+result 17796571607 primary 89264 pairwise 0 remaining 0 verdict excluded cpu 0.157671
+mask 188997461279 named 128 meeting 129 menu 13108 first 84 covers 103125 first_nodes 851856
+  anchor 73 103125->109 nodes 832733
+  anchor 98 109->0 nodes 1153
+result 188997461279 primary 103125 pairwise 0 remaining 0 verdict excluded cpu 0.143856
+mask 619607908631 named 126 meeting 130 menu 11664 first 107 covers 74074 first_nodes 572425
+  anchor 8 74074->2070 nodes 293500
+  anchor 99 2070->12 nodes 12942
+  anchor 48 12->0 nodes 129
+result 619607908631 primary 74074 pairwise 0 remaining 0 verdict excluded cpu 0.074092
+mask 20686332375 named 124 meeting 130 menu 11186 first 82 covers 133877 first_nodes 876789
+  anchor 103 133877->862 nodes 1328005
+  anchor 62 862->9 nodes 9550
+  anchor 54 9->0 nodes 107
+result 20686332375 primary 133877 pairwise 0 remaining 0 verdict excluded cpu 0.184251
+mask 155503960343 named 125 meeting 129 menu 12194 first 102 covers 72658 first_nodes 642331
+  anchor 69 72658->65 nodes 583267
+  anchor 60 65->12 nodes 639
+  anchor 88 12->6 nodes 106
+  anchor 99 6->6 nodes 62
+  anchor 67 6->0 nodes 77
+result 155503960343 primary 72658 pairwise 0 remaining 0 verdict excluded cpu 0.112654
+mask 8737415575 named 128 meeting 130 menu 12556 first 90 covers 108179 first_nodes 840979
+  anchor 98 108179->2135 nodes 682642
+  anchor 74 2135->13 nodes 17858
+  anchor 82 13->0 nodes 159
+result 8737415575 primary 108179 pairwise 0 remaining 0 verdict excluded cpu 0.150117
+mask 171823916375 named 125 meeting 129 menu 12927 first 65 covers 103340 first_nodes 976632
+  anchor 114 103340->100 nodes 957957
+  anchor 60 100->14 nodes 1528
+  anchor 59 14->6 nodes 184
+  anchor 39 6->0 nodes 98
+result 171823916375 primary 103340 pairwise 0 remaining 0 verdict excluded cpu 0.171441
+mask 51615457591 named 120 meeting 130 menu 11104 first 64 covers 126320 first_nodes 1104162
+  anchor 96 126320->556 nodes 1439200
+  anchor 46 556->14 nodes 7195
+  anchor 54 14->0 nodes 249
+result 51615457591 primary 126320 pairwise 0 remaining 0 verdict excluded cpu 0.197653
+mask 114499927 named 128 meeting 130 menu 13176 first 30 covers 97974 first_nodes 842047
+  anchor 108 97974->108 nodes 827722
+  anchor 37 108->14 nodes 1198
+  anchor 72 14->0 nodes 207
+result 114499927 primary 97974 pairwise 0 remaining 0 verdict excluded cpu 0.156782
+mask 17926595031 named 127 meeting 129 menu 12763 first 77 covers 88393 first_nodes 826112
+  anchor 39 88393->136 nodes 887337
+  anchor 98 136->12 nodes 1579
+  anchor 46 12->6 nodes 130
+  anchor 17 6->0 nodes 88
+result 17926595031 primary 88393 pairwise 0 remaining 0 verdict excluded cpu 0.155814
+mask 8799805911 named 128 meeting 130 menu 12900 first 91 covers 82718 first_nodes 626666
+  anchor 63 82718->56 nodes 612425
+  anchor 84 56->12 nodes 558
+  anchor 105 12->6 nodes 114
+  anchor 39 6->0 nodes 57
+result 8799805911 primary 82718 pairwise 0 remaining 0 verdict excluded cpu 0.122707
+mask 592999115031 named 125 meeting 130 menu 13680 first 69 covers 143558 first_nodes 1245208
+  anchor 7 143558->459 nodes 1818756
+  anchor 77 459->16 nodes 6357
+  anchor 64 16->13 nodes 175
+  anchor 100 13->7 nodes 128
+  anchor 15 7->0 nodes 128
+result 592999115031 primary 143558 pairwise 0 remaining 0 verdict excluded cpu 0.24787
+mask 68832895767 named 128 meeting 130 menu 13235 first 68 covers 102419 first_nodes 882365
+  anchor 92 102419->99 nodes 793806
+  anchor 103 99->12 nodes 915
+  anchor 46 12->0 nodes 162
+result 68832895767 primary 102419 pairwise 0 remaining 0 verdict excluded cpu 0.146881
+mask 69839495991 named 124 meeting 130 menu 11182 first 65 covers 130251 first_nodes 877702
+  anchor 107 130251->562 nodes 1346582
+  anchor 87 562->1 nodes 6897
+  anchor 84 1->0 nodes 23
+result 69839495991 primary 130251 pairwise 0 remaining 0 verdict excluded cpu 0.189936
+mask 103800660311 named 128 meeting 129 menu 13176 first 68 covers 89596 first_nodes 826337
+  anchor 86 89596->2137 nodes 789539
+  anchor 84 2137->13 nodes 23506
+  anchor 82 13->12 nodes 124
+  anchor 107 12->0 nodes 164
+result 103800660311 primary 89596 pairwise 0 remaining 0 verdict excluded cpu 0.157735
+mask 26575398175 named 128 meeting 128 menu 12955 first 89 covers 78280 first_nodes 716455
+  anchor 111 78280->154 nodes 701938
+  anchor 60 154->13 nodes 1925
+  anchor 87 13->0 nodes 118
+result 26575398175 primary 78280 pairwise 0 remaining 0 verdict excluded cpu 0.119931
+mask 71960125751 named 127 meeting 129 menu 12873 first 64 covers 77551 first_nodes 770537
+  anchor 48 77551->67 nodes 695280
+  anchor 94 67->12 nodes 730
+  anchor 56 12->6 nodes 118
+  anchor 71 6->0 nodes 105
+result 71960125751 primary 77551 pairwise 0 remaining 0 verdict excluded cpu 0.134011
+mask 34804361527 named 126 meeting 128 menu 12478 first 100 covers 76462 first_nodes 776720
+  anchor 12 76462->2070 nodes 770522
+  anchor 69 2070->19 nodes 29504
+  anchor 86 19->6 nodes 221
+  anchor 76 6->0 nodes 102
+result 34804361527 primary 76462 pairwise 0 remaining 0 verdict excluded cpu 0.13835
+mask 35005866391 named 128 meeting 128 menu 13660 first 46 covers 83980 first_nodes 636200
+  anchor 54 83980->2077 nodes 591159
+  anchor 97 2077->16 nodes 17099
+  anchor 100 16->0 nodes 164
+result 35005866391 primary 83980 pairwise 0 remaining 0 verdict excluded cpu 0.10624
+mask 847309591 named 127 meeting 129 menu 13112 first 89 covers 63913 first_nodes 627330
+  anchor 51 63913->2070 nodes 523802
+  anchor 68 2070->282 nodes 18863
+  anchor 98 282->1 nodes 2551
+  anchor 32 1->0 nodes 3
+result 847309591 primary 63913 pairwise 0 remaining 0 verdict excluded cpu 0.105865
+mask 172890808727 named 124 meeting 130 menu 11410 first 81 covers 154002 first_nodes 1064143
+  anchor 36 154002->800 nodes 1761580
+  anchor 63 800->25 nodes 9975
+  anchor 46 25->0 nodes 306
+result 172890808727 primary 154002 pairwise 0 remaining 0 verdict excluded cpu 0.228793
+mask 130425623 named 127 meeting 129 menu 12743 first 30 covers 101378 first_nodes 820647
+  anchor 60 101378->95 nodes 874284
+  anchor 110 95->12 nodes 965
+  anchor 87 12->6 nodes 138
+  anchor 68 6->6 nodes 48
+  anchor 31 6->0 nodes 41
+result 130425623 primary 101378 pairwise 0 remaining 0 verdict excluded cpu 0.154566
+mask 275750610207 named 125 meeting 129 menu 12127 first 48 covers 90257 first_nodes 834693
+  anchor 73 90257->226 nodes 943092
+  anchor 63 226->17 nodes 2804
+  anchor 84 17->12 nodes 189
+  anchor 108 12->6 nodes 157
+  anchor 82 6->0 nodes 75
+result 275750610207 primary 90257 pairwise 0 remaining 0 verdict excluded cpu 0.160481
+mask 20938253599 named 127 meeting 129 menu 12654 first 85 covers 77633 first_nodes 768690
+  anchor 98 77633->73 nodes 644170
+  anchor 104 73->0 nodes 1026
+result 20938253599 primary 77633 pairwise 0 remaining 0 verdict excluded cpu 0.119707
+mask 43243301271 named 125 meeting 130 menu 13634 first 58 covers 143558 first_nodes 1271893
+  anchor 88 143558->2076 nodes 1878141
+  anchor 66 2076->21 nodes 28592
+  anchor 53 21->7 nodes 266
+  anchor 11 7->0 nodes 143
+result 43243301271 primary 143558 pairwise 0 remaining 0 verdict excluded cpu 0.275478
+mask 17255786839 named 127 meeting 129 menu 12823 first 62 covers 82718 first_nodes 667498
+  anchor 108 82718->2093 nodes 638102
+  anchor 86 2093->13 nodes 22808
+  anchor 43 13->6 nodes 163
+  anchor 96 6->6 nodes 54
+  anchor 54 6->0 nodes 80
+result 17255786839 primary 82718 pairwise 0 remaining 0 verdict excluded cpu 0.123168
+mask 137516049719 named 128 meeting 130 menu 12792 first 97 covers 82667 first_nodes 695851
+  anchor 42 82667->66 nodes 506480
+  anchor 89 66->1 nodes 422
+  anchor 46 1->0 nodes 12
+result 137516049719 primary 82667 pairwise 0 remaining 0 verdict excluded cpu 0.114364
+mask 51827204439 named 126 meeting 130 menu 13912 first 75 covers 127631 first_nodes 1111951
+  anchor 109 127631->234 nodes 1467940
+  anchor 84 234->15 nodes 2593
+  anchor 78 15->6 nodes 156
+  anchor 58 6->0 nodes 65
+result 51827204439 primary 127631 pairwise 0 remaining 0 verdict excluded cpu 0.221851
+mask 36801374487 named 124 meeting 130 menu 13148 first 55 covers 131384 first_nodes 1013279
+  anchor 45 131384->219 nodes 1533642
+  anchor 81 219->22 nodes 3500
+  anchor 108 22->0 nodes 377
+result 36801374487 primary 131384 pairwise 0 remaining 0 verdict excluded cpu 0.244893
+mask 43369193879 named 128 meeting 130 menu 14746 first 88 covers 148270 first_nodes 1310221
+  anchor 68 148270->2100 nodes 1615362
+  anchor 103 2100->0 nodes 25320
+result 43369193879 primary 148270 pairwise 0 remaining 0 verdict excluded cpu 0.266134
+mask 13430449439 named 128 meeting 128 menu 13225 first 87 covers 75810 first_nodes 771900
+  anchor 73 75810->289 nodes 763799
+  anchor 48 289->0 nodes 3474
+result 13430449439 primary 75810 pairwise 0 remaining 0 verdict excluded cpu 0.138488
+mask 36800850327 named 124 meeting 130 menu 13148 first 53 covers 131384 first_nodes 1013218
+  anchor 43 131384->219 nodes 1541414
+  anchor 109 219->15 nodes 3270
+  anchor 83 15->0 nodes 266
+result 36800850327 primary 131384 pairwise 0 remaining 0 verdict excluded cpu 0.246104
+mask 71959732535 named 127 meeting 127 menu 12496 first 86 covers 82661 first_nodes 737662
+  anchor 77 82661->275 nodes 936117
+  anchor 96 275->0 nodes 3601
+result 71959732535 primary 82661 pairwise 0 remaining 0 verdict excluded cpu 0.150175
+mask 24159479071 named 127 meeting 129 menu 12593 first 57 covers 85703 first_nodes 834958
+  anchor 97 85703->77 nodes 657904
+  anchor 109 77->14 nodes 973
+  anchor 87 14->6 nodes 186
+  anchor 59 6->0 nodes 47
+result 24159479071 primary 85703 pairwise 0 remaining 0 verdict excluded cpu 0.147087
+mask 51598484759 named 126 meeting 130 menu 11104 first 55 covers 112166 first_nodes 795662
+  anchor 85 112166->206 nodes 794562
+  anchor 72 206->0 nodes 1936
+result 51598484759 primary 112166 pairwise 0 remaining 0 verdict excluded cpu 0.153374
+mask 275062745431 named 126 meeting 130 menu 13902 first 46 covers 127631 first_nodes 1073889
+  anchor 44 127631->2078 nodes 1309861
+  anchor 87 2078->190 nodes 22952
+  anchor 108 190->0 nodes 2678
+result 275062745431 primary 127631 pairwise 0 remaining 0 verdict excluded cpu 0.254111
+mask 377546135 named 124 meeting 128 menu 11791 first 88 covers 84224 first_nodes 756665
+  anchor 96 84224->432 nodes 929663
+  anchor 102 432->14 nodes 5368
+  anchor 60 14->0 nodes 183
+result 377546135 primary 84224 pairwise 0 remaining 0 verdict excluded cpu 0.154155
+mask 275566060831 named 127 meeting 129 menu 12939 first 40 covers 82718 first_nodes 691679
+  anchor 75 82718->93 nodes 734209
+  anchor 58 93->1 nodes 683
+  anchor 108 1->0 nodes 10
+result 275566060831 primary 82718 pairwise 0 remaining 0 verdict excluded cpu 0.130639
+mask 586573439287 named 127 meeting 129 menu 12494 first 106 covers 105976 first_nodes 794986
+  anchor 82 105976->132 nodes 946478
+  anchor 44 132->12 nodes 1450
+  anchor 74 12->0 nodes 168
+result 586573439287 primary 105976 pairwise 0 remaining 0 verdict excluded cpu 0.158876
+mask 35987810583 named 128 meeting 130 menu 12460 first 105 covers 81589 first_nodes 639086
+  anchor 53 81589->65 nodes 464288
+  anchor 7 65->12 nodes 351
+  anchor 36 12->6 nodes 115
+  anchor 78 6->6 nodes 52
+  anchor 94 6->0 nodes 67
+result 35987810583 primary 81589 pairwise 0 remaining 0 verdict excluded cpu 0.098723
+mask 311583095 named 128 meeting 128 menu 13128 first 33 covers 70062 first_nodes 695560
+  anchor 96 70062->231 nodes 665646
+  anchor 49 231->20 nodes 2282
+  anchor 44 20->0 nodes 253
+result 311583095 primary 70062 pairwise 0 remaining 0 verdict excluded cpu 0.124862
+mask 36792852823 named 126 meeting 130 menu 13572 first 37 covers 127211 first_nodes 1023415
+  anchor 7 127211->2100 nodes 1215174
+  anchor 110 2100->186 nodes 19972
+  anchor 74 186->6 nodes 2356
+  anchor 87 6->6 nodes 48
+  anchor 43 6->6 nodes 54
+  anchor 47 6->0 nodes 41
+result 36792852823 primary 127211 pairwise 0 remaining 0 verdict excluded cpu 0.213589
+mask 34645369303 named 128 meeting 130 menu 14746 first 39 covers 148270 first_nodes 1308242
+  anchor 40 148270->2099 nodes 1578684
+  anchor 77 2099->8 nodes 25105
+  anchor 81 8->0 nodes 116
+result 34645369303 primary 148270 pairwise 0 remaining 0 verdict excluded cpu 0.258393
+mask 8800067991 named 128 meeting 130 menu 13781 first 37 covers 84443 first_nodes 815918
+  anchor 90 84443->84 nodes 686692
+  anchor 103 84->0 nodes 937
+result 8800067991 primary 84443 pairwise 0 remaining 0 verdict excluded cpu 0.143494
+mask 3506987479 named 126 meeting 130 menu 12292 first 36 covers 109972 first_nodes 816835
+  anchor 73 109972->2096 nodes 719601
+  anchor 63 2096->16 nodes 20664
+  anchor 103 16->0 nodes 185
+result 3506987479 primary 109972 pairwise 0 remaining 0 verdict excluded cpu 0.146067
+mask 74625148191 named 127 meeting 129 menu 12698 first 98 covers 84694 first_nodes 815314
+  anchor 109 84694->90 nodes 730913
+  anchor 73 90->0 nodes 1137
+result 74625148191 primary 84694 pairwise 0 remaining 0 verdict excluded cpu 0.138786
+mask 444686711 named 128 meeting 128 menu 13052 first 52 covers 74896 first_nodes 729053
+  anchor 102 74896->120 nodes 742910
+  anchor 75 120->16 nodes 1218
+  anchor 74 16->6 nodes 158
+  anchor 107 6->0 nodes 87
+result 444686711 primary 74896 pairwise 0 remaining 0 verdict excluded cpu 0.14017
+mask 551383491871 named 128 meeting 128 menu 13323 first 97 covers 83161 first_nodes 824997
+  anchor 41 83161->82 nodes 868112
+  anchor 45 82->0 nodes 898
+result 551383491871 primary 83161 pairwise 0 remaining 0 verdict excluded cpu 0.149662
+mask 275188835639 named 128 meeting 130 menu 12120 first 37 covers 95874 first_nodes 727205
+  anchor 55 95874->212 nodes 681818
+  anchor 63 212->0 nodes 2022
+result 275188835639 primary 95874 pairwise 0 remaining 0 verdict excluded cpu 0.128211
+mask 9739591991 named 128 meeting 129 menu 13928 first 37 covers 89428 first_nodes 894604
+  anchor 107 89428->79 nodes 826873
+  anchor 109 79->12 nodes 851
+  anchor 85 12->0 nodes 193
+result 9739591991 primary 89428 pairwise 0 remaining 0 verdict excluded cpu 0.164912
+mask 52764370263 named 125 meeting 129 menu 12381 first 55 covers 82324 first_nodes 731363
+  anchor 5 82324->194 nodes 816232
+  anchor 64 194->17 nodes 1959
+  anchor 81 17->12 nodes 157
+  anchor 104 12->6 nodes 152
+  anchor 12 6->0 nodes 88
+result 52764370263 primary 82324 pairwise 0 remaining 0 verdict excluded cpu 0.143063
+mask 17918354719 named 127 meeting 129 menu 12713 first 49 covers 84036 first_nodes 741234
+  anchor 38 84036->78 nodes 629302
+  anchor 98 78->12 nodes 854
+  anchor 75 12->12 nodes 141
+  anchor 83 12->0 nodes 93
+result 17918354719 primary 84036 pairwise 0 remaining 0 verdict excluded cpu 0.119811
+mask 617816855 named 128 meeting 129 menu 13624 first 88 covers 76406 first_nodes 918760
+  anchor 109 76406->2087 nodes 641134
+  anchor 106 2087->12 nodes 21839
+  anchor 104 12->6 nodes 116
+  anchor 60 6->0 nodes 81
+result 617816855 primary 76406 pairwise 0 remaining 0 verdict excluded cpu 0.149338
+mask 110650679 named 128 meeting 130 menu 12730 first 63 covers 77850 first_nodes 618702
+  anchor 107 77850->71 nodes 534629
+  anchor 98 71->12 nodes 791
+  anchor 38 12->0 nodes 144
+result 110650679 primary 77850 pairwise 0 remaining 0 verdict excluded cpu 0.111427
+mask 17796637975 named 128 meeting 129 menu 13778 first 97 covers 83721 first_nodes 789670
+  anchor 106 83721->103 nodes 734308
+  anchor 105 103->12 nodes 1070
+  anchor 40 12->0 nodes 185
+result 17796637975 primary 83721 pairwise 0 remaining 0 verdict excluded cpu 0.139839
+mask 43377518871 named 124 meeting 129 menu 13634 first 61 covers 143558 first_nodes 1406587
+  anchor 7 143558->760 nodes 2655844
+  anchor 112 760->24 nodes 18703
+  anchor 57 24->12 nodes 364
+  anchor 15 12->6 nodes 218
+  anchor 90 6->0 nodes 141
+result 43377518871 primary 143558 pairwise 0 remaining 0 verdict excluded cpu 0.32894
+mask 69029884279 named 127 meeting 127 menu 12749 first 57 covers 83174 first_nodes 772497
+  anchor 42 83174->152 nodes 907099
+  anchor 83 152->3 nodes 1703
+  anchor 95 3->0 nodes 52
+result 69029884279 primary 83174 pairwise 0 remaining 0 verdict excluded cpu 0.150556
+mask 9328420127 named 128 meeting 129 menu 13372 first 83 covers 73838 first_nodes 794026
+  anchor 105 73838->2087 nodes 681112
+  anchor 75 2087->282 nodes 22776
+  anchor 104 282->30 nodes 2591
+  anchor 108 30->0 nodes 520
+result 9328420127 primary 73838 pairwise 0 remaining 0 verdict excluded cpu 0.141013
+mask 103364780343 named 126 meeting 130 menu 13575 first 113 covers 128020 first_nodes 991414
+  anchor 63 128020->228 nodes 1243719
+  anchor 104 228->14 nodes 2159
+  anchor 47 14->6 nodes 137
+  anchor 64 6->0 nodes 83
+result 103364780343 primary 128020 pairwise 0 remaining 0 verdict excluded cpu 0.202703
+mask 113648087 named 128 meeting 130 menu 12850 first 40 covers 104726 first_nodes 904815
+  anchor 85 104726->129 nodes 877321
+  anchor 105 129->0 nodes 1206
+result 113648087 primary 104726 pairwise 0 remaining 0 verdict excluded cpu 0.1671
+mask 43234976183 named 126 meeting 130 menu 13600 first 64 covers 128020 first_nodes 1008477
+  anchor 78 128020->215 nodes 1222928
+  anchor 86 215->12 nodes 2178
+  anchor 11 12->6 nodes 136
+  anchor 45 6->6 nodes 59
+  anchor 66 6->0 nodes 27
+result 43234976183 primary 128020 pairwise 0 remaining 0 verdict excluded cpu 0.206591
+mask 3238814615 named 128 meeting 128 menu 13505 first 46 covers 69396 first_nodes 737239
+  anchor 67 69396->157 nodes 642234
+  anchor 74 157->0 nodes 1683
+result 3238814615 primary 69396 pairwise 0 remaining 0 verdict excluded cpu 0.127104
+mask 377550103 named 126 meeting 128 menu 12133 first 53 covers 75058 first_nodes 685044
+  anchor 69 75058->86 nodes 623669
+  anchor 60 86->12 nodes 932
+  anchor 34 12->6 nodes 138
+  anchor 88 6->0 nodes 92
+result 377550103 primary 75058 pairwise 0 remaining 0 verdict excluded cpu 0.111706
+mask 51825172823 named 126 meeting 130 menu 13906 first 48 covers 127631 first_nodes 1108262
+  anchor 56 127631->2078 nodes 1286054
+  anchor 57 2078->13 nodes 25133
+  anchor 54 13->6 nodes 153
+  anchor 64 6->0 nodes 35
+result 51825172823 primary 127631 pairwise 0 remaining 0 verdict excluded cpu 0.254
+mask 43235176855 named 125 meeting 129 menu 13980 first 76 covers 127631 first_nodes 1187724
+  anchor 80 127631->2081 nodes 1918620
+  anchor 88 2081->24 nodes 37272
+  anchor 102 24->0 nodes 384
+result 43235176855 primary 127631 pairwise 0 remaining 0 verdict excluded cpu 0.313772
+mask 592990790423 named 126 meeting 130 menu 13978 first 78 covers 127631 first_nodes 1107115
+  anchor 13 127631->2078 nodes 1297788
+  anchor 90 2078->13 nodes 26255
+  anchor 57 13->6 nodes 141
+  anchor 79 6->0 nodes 87
+result 592990790423 primary 127631 pairwise 0 remaining 0 verdict excluded cpu 0.248466
+mask 71420896543 named 128 meeting 129 menu 13539 first 46 covers 75124 first_nodes 778058
+  anchor 107 75124->72 nodes 839743
+  anchor 58 72->0 nodes 969
+result 71420896543 primary 75124 pairwise 0 remaining 0 verdict excluded cpu 0.155118
+mask 318113079703 named 126 meeting 130 menu 13476 first 48 covers 130724 first_nodes 937448
+  anchor 87 130724->1190 nodes 1371157
+  anchor 102 1190->57 nodes 12616
+  anchor 108 57->2 nodes 908
+  anchor 71 2->0 nodes 27
+result 318113079703 primary 130724 pairwise 0 remaining 0 verdict excluded cpu 0.202671
+mask 479225143 named 127 meeting 129 menu 13144 first 33 covers 73655 first_nodes 725361
+  anchor 41 73655->2071 nodes 531938
+  anchor 109 2071->13 nodes 20761
+  anchor 39 13->12 nodes 101
+  anchor 49 12->0 nodes 66
+result 479225143 primary 73655 pairwise 0 remaining 0 verdict excluded cpu 0.120588
+mask 35140022551 named 126 meeting 126 menu 20978 first 113 covers 342474 first_nodes 3697885
+  anchor 107 342474->5504 nodes 14675739
+  anchor 51 5504->111 nodes 243575
+  anchor 79 111->0 nodes 5031
+result 35140022551 primary 342474 pairwise 0 remaining 0 verdict excluded cpu 1.7645
+mask 37287502103 named 125 meeting 127 menu 20698 first 50 covers 331075 first_nodes 4343506
+  anchor 112 331075->3783 nodes 13606885
+  anchor 113 3783->57 nodes 157363
+  anchor 103 57->2 nodes 3466
+  anchor 28 2->0 nodes 177
+result 37287502103 primary 331075 pairwise 0 remaining 0 verdict excluded cpu 1.86484
+mask 312535327 named 126 meeting 128 menu 12657 first 33 covers 83202 first_nodes 711722
+  anchor 40 83202->2071 nodes 637350
+  anchor 38 2071->12 nodes 17504
+  anchor 39 12->6 nodes 133
+  anchor 41 6->6 nodes 62
+  anchor 66 6->0 nodes 95
+result 312535327 primary 83202 pairwise 0 remaining 0 verdict excluded cpu 0.126421
+mask 1149559159 named 128 meeting 128 menu 13165 first 34 covers 84535 first_nodes 760447
+  anchor 49 84535->181 nodes 832154
+  anchor 84 181->0 nodes 2094
+result 1149559159 primary 84535 pairwise 0 remaining 0 verdict excluded cpu 0.142465
+mask 71961829687 named 127 meeting 127 menu 12305 first 91 covers 94644 first_nodes 866890
+  anchor 46 94644->295 nodes 1037421
+  anchor 69 295->3 nodes 3877
+  anchor 73 3->0 nodes 104
+result 71961829687 primary 94644 pairwise 0 remaining 0 verdict excluded cpu 0.172522
+mask 8607885623 named 126 meeting 126 menu 12881 first 29 covers 99403 first_nodes 863823
+  anchor 73 99403->591 nodes 1341468
+  anchor 94 591->18 nodes 8870
+  anchor 38 18->1 nodes 286
+  anchor 56 1->0 nodes 9
+result 8607885623 primary 99403 pairwise 0 remaining 0 verdict excluded cpu 0.193557
+mask 3273679287 named 127 meeting 129 menu 12829 first 57 covers 84927 first_nodes 780430
+  anchor 94 84927->92 nodes 713966
+  anchor 49 92->12 nodes 992
+  anchor 12 12->6 nodes 139
+  anchor 104 6->6 nodes 64
+  anchor 88 6->0 nodes 128
+result 3273679287 primary 84927 pairwise 0 remaining 0 verdict excluded cpu 0.144711
+mask 378070295 named 127 meeting 129 menu 12944 first 51 covers 81418 first_nodes 712828
+  anchor 67 81418->82 nodes 603080
+  anchor 32 82->13 nodes 802
+  anchor 85 13->0 nodes 165
+result 378070295 primary 81418 pairwise 0 remaining 0 verdict excluded cpu 0.12316
+mask 43234976567 named 126 meeting 130 menu 13942 first 38 covers 127631 first_nodes 1104058
+  anchor 109 127631->211 nodes 1390474
+  anchor 62 211->12 nodes 2883
+  anchor 77 12->0 nodes 143
+result 43234976567 primary 127631 pairwise 0 remaining 0 verdict excluded cpu 0.22678
+mask 9808535959 named 127 meeting 129 menu 13002 first 67 covers 100015 first_nodes 821262
+  anchor 38 100015->100 nodes 808275
+  anchor 47 100->13 nodes 1089
+  anchor 59 13->0 nodes 109
+result 9808535959 primary 100015 pairwise 0 remaining 0 verdict excluded cpu 0.14612
+mask 17492404503 named 127 meeting 129 menu 13510 first 58 covers 77004 first_nodes 783381
+  anchor 47 77004->84 nodes 815461
+  anchor 88 84->0 nodes 955
+result 17492404503 primary 77004 pairwise 0 remaining 0 verdict excluded cpu 0.161557
+mask 1384276343 named 127 meeting 129 menu 12627 first 95 covers 85029 first_nodes 726018
+  anchor 88 85029->93 nodes 682436
+  anchor 111 93->12 nodes 925
+  anchor 101 12->12 nodes 126
+  anchor 33 12->0 nodes 149
+result 1384276343 primary 85029 pairwise 0 remaining 0 verdict excluded cpu 0.136559
+mask 8800330135 named 128 meeting 130 menu 13401 first 82 covers 91098 first_nodes 779116
+  anchor 103 91098->2114 nodes 641116
+  anchor 90 2114->3 nodes 19766
+  anchor 101 3->0 nodes 21
+result 8800330135 primary 91098 pairwise 0 remaining 0 verdict excluded cpu 0.140294
+mask 4672513303 named 126 meeting 128 menu 12793 first 91 covers 94975 first_nodes 772621
+  anchor 41 94975->99 nodes 807251
+  anchor 68 99->12 nodes 844
+  anchor 59 12->6 nodes 114
+  anchor 100 6->0 nodes 79
+result 4672513303 primary 94975 pairwise 0 remaining 0 verdict excluded cpu 0.144473
+mask 278250152407 named 125 meeting 129 menu 12028 first 45 covers 89061 first_nodes 806370
+  anchor 63 89061->2071 nodes 967683
+  anchor 109 2071->7 nodes 25797
+  anchor 83 7->0 nodes 102
+result 278250152407 primary 89061 pairwise 0 remaining 0 verdict excluded cpu 0.16481
+mask 847340855 named 126 meeting 130 menu 12252 first 31 covers 110909 first_nodes 820128
+  anchor 107 110909->218 nodes 979095
+  anchor 47 218->0 nodes 2173
+result 847340855 primary 110909 pairwise 0 remaining 0 verdict excluded cpu 0.177775
+mask 43236024631 named 127 meeting 130 menu 15417 first 37 covers 175442 first_nodes 1458044
+  anchor 86 175442->188 nodes 2005454
+  anchor 78 188->18 nodes 2446
+  anchor 84 18->0 nodes 281
+result 43236024631 primary 175442 pairwise 0 remaining 0 verdict excluded cpu 0.346815
+mask 53980719383 named 124 meeting 130 menu 13144 first 64 covers 131384 first_nodes 1012075
+  anchor 54 131384->219 nodes 1530600
+  anchor 109 219->15 nodes 3298
+  anchor 75 15->7 nodes 226
+  anchor 15 7->0 nodes 120
+result 53980719383 primary 131384 pairwise 0 remaining 0 verdict excluded cpu 0.250074
+mask 8880482583 named 127 meeting 130 menu 15417 first 7 covers 175442 first_nodes 1452075
+  anchor 84 175442->188 nodes 2034881
+  anchor 109 188->14 nodes 2694
+  anchor 77 14->6 nodes 171
+  anchor 56 6->0 nodes 90
+result 8880482583 primary 175442 pairwise 0 remaining 0 verdict excluded cpu 0.339206
+mask 1644455327 named 128 meeting 128 menu 13578 first 68 covers 84952 first_nodes 678122
+  anchor 96 84952->2072 nodes 661558
+  anchor 99 2072->17 nodes 22780
+  anchor 66 17->0 nodes 132
+result 1644455327 primary 84952 pairwise 0 remaining 0 verdict excluded cpu 0.130724
+mask 69030045975 named 127 meeting 129 menu 13048 first 39 covers 64357 first_nodes 632320
+  anchor 86 64357->2070 nodes 591600
+  anchor 98 2070->12 nodes 21384
+  anchor 64 12->0 nodes 153
+result 69030045975 primary 64357 pairwise 0 remaining 0 verdict excluded cpu 0.114643
+mask 8770433335 named 126 meeting 128 menu 12263 first 51 covers 80005 first_nodes 734803
+  anchor 67 80005->91 nodes 694215
+  anchor 109 91->12 nodes 1083
+  anchor 40 12->12 nodes 130
+  anchor 87 12->0 nodes 191
+result 8770433335 primary 80005 pairwise 0 remaining 0 verdict excluded cpu 0.129247
+mask 624380896543 named 127 meeting 129 menu 12606 first 79 covers 88226 first_nodes 741943
+  anchor 56 88226->107 nodes 814799
+  anchor 97 107->12 nodes 1168
+  anchor 106 12->0 nodes 171
+result 624380896543 primary 88226 pairwise 0 remaining 0 verdict excluded cpu 0.136432
+mask 171816019767 named 126 meeting 128 menu 12646 first 67 covers 72040 first_nodes 578989
+  anchor 52 72040->101 nodes 618974
+  anchor 34 101->0 nodes 1128
+result 171816019767 primary 72040 pairwise 0 remaining 0 verdict excluded cpu 0.11091
+mask 43239170455 named 126 meeting 130 menu 13575 first 39 covers 128020 first_nodes 1004145
+  anchor 85 128020->215 nodes 1237442
+  anchor 77 215->12 nodes 2143
+  anchor 67 12->6 nodes 150
+  anchor 13 6->6 nodes 72
+  anchor 46 6->0 nodes 88
+result 43239170455 primary 128020 pairwise 0 remaining 0 verdict excluded cpu 0.211966
+CHECKED 500

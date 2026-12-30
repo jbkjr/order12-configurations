@@ -1,0 +1,4 @@
+137482218327 extra [10, 30, 33, 35] layers [1, 3] independent True
+26048868699 extra [7, 11, 27, 38] layers [2, 2] independent True
+8599646039 extra [25, 30, 35, 37] layers [0, 4] independent False
+checked 2659 masks {'also_ordinary': 21, 'outside': 2532, 'raw': 553, 'repeat': 13, 'switched': 71, 'unswitched-1': 10, 'unswitched-2': 3, 'zero': 30}

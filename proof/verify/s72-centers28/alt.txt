@@ -1,0 +1,16 @@
+2793546007 1145044996 tables 12 invalid degrees 4
+4311754111 2244 tables 8 invalid degrees 0
+4311754111 4674 tables 8 invalid degrees 0
+4311755135 4674 tables 8 invalid degrees 0
+4311755583 1352 tables 8 invalid degrees 0
+4311755583 2244 tables 8 invalid degrees 0
+4311755583 4674 tables 8 invalid degrees 0
+4311759263 113 tables 16 invalid degrees 0
+4311759263 1352 tables 16 invalid degrees 0
+4311759263 4674 tables 16 invalid degrees 0
+8606773535 113 tables 8 invalid degrees 0
+8606773535 1146884 tables 8 invalid degrees 0
+25786802455 1146884 tables 12 invalid degrees 20
+103616111903 7169 tables 8 invalid degrees 0
+PASS 144 tables, 108 distinct within cases, 14 lines across 8 masks
+Degree failures 24 omitted masks 4311757279 554126303519
